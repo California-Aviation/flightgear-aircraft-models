@@ -1,8 +1,9 @@
  
-Cavalon 915iS (autgyro)
+Cavalon 915iS (autogyro)
 For FlightGear   
 Release 0.80 (Alpha) 
-Upstream tested on FG v2020.3.13. See readme.md for local controls and assessment.
+Upstream tested on FlightGear 2020.3.13; local revision checked on 2020.3.18.
+See readme.md for the local fidelity changes and measured simulator performance.
 
 Author: Sergei "Skydive" Solyshko
 
@@ -15,6 +16,8 @@ The aircraft is supplied as a complete ready-to-fly-aircraft
 
 _____________________________________________________________________________________________________
 GENERAL SPECIFICATIONS
+
+Specifications and performance figures below describe the reference aircraft.
 
 Seats: ....................................... Two/Side by Side
 Empty Weight: ................................ 661 lb (300 kg nominal)
@@ -47,14 +50,14 @@ DIMENSIONS
 Length ....................................... 4.73 m
 Height ....................................... 2.77 m
 Width ........................................ 1.77 m
-Rotor Diameter ............................... 27 feet 7 inches / 28 feet 3 inches
+Rotor Diameter (modeled) ..................... 8.4 m (27 feet 7 inches)
 Airframe Construction Material ............... Composite / 4130 Chromoly Steel
 Hull ......................................... Composite Monocoque
 Tail ......................................... Carbon Fiber
 Propeller Material ........................... Composite
 Power Outlet Voltage ......................... 12 volt
 Nav/Strobe/Recognition Lights ................ Yes
-High Intensity Landing Light ................. Optional (not implemented)
+High Intensity Landing Light ................. Optional
 _____________________________________________________________________________________________________
 WEIGHT
 
@@ -128,7 +131,14 @@ Optional: .................................... Garmin Flight Deck Suites (Single
 
 
 INSTALLATION
-Extact and copy to data/Aircraft folder in FlightGear. 
+From the directory containing Cavalon-915IS, run:
+  fgfs --fg-aircraft="$PWD" --aircraft=Cavalon-915IS
+
+SIMULATOR CONTROLS
+Hold lowercase s to crank with ignition ON. With the engine running,
+the aircraft stationary, and the stick forward, hold Shift+R or either
+cockpit stick button to pre-rotate. Hold lowercase r to brake the rotor.
+See readme.md for the full startup and pre-rotation sequence.
 
 LINKS
 http://en.wikipedia.org/wiki/Autogyro
