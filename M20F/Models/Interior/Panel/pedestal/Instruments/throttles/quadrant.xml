@@ -1,0 +1,99 @@
+<?xml version="1.0"?>
+
+<PropertyList>
+  <path>quadrant.ac</path>
+
+  <text>
+    <name>ThrottleLabel</name>
+    <type type="string">literal</type>
+    <text type="string">THROTTLE</text>
+    <font>Helvetica.txf</font>
+    <character-size type="double">0.009</character-size>
+    <axis-alignment>yz-plane</axis-alignment>
+    <alignment>center-center</alignment>
+    <offsets><x-m>0.155</x-m><y-m>-0.048</y-m><z-m>-0.104</z-m></offsets>
+  </text>
+  <text>
+    <name>PropLabel</name>
+    <type type="string">literal</type>
+    <text type="string">PROP</text>
+    <font>Helvetica.txf</font>
+    <character-size type="double">0.009</character-size>
+    <axis-alignment>yz-plane</axis-alignment>
+    <alignment>center-center</alignment>
+    <offsets><x-m>0.155</x-m><z-m>-0.104</z-m></offsets>
+  </text>
+  <text>
+    <name>MixtureLabel</name>
+    <type type="string">literal</type>
+    <text type="string">MIXTURE</text>
+    <font>Helvetica.txf</font>
+    <character-size type="double">0.009</character-size>
+    <axis-alignment>yz-plane</axis-alignment>
+    <alignment>center-center</alignment>
+    <offsets><x-m>0.155</x-m><y-m>0.048</y-m><z-m>-0.104</z-m></offsets>
+  </text>
+
+  <animation>
+    <type>material</type>
+    <object-name>ThrottleLabel</object-name>
+    <object-name>PropLabel</object-name>
+    <object-name>MixtureLabel</object-name>
+    <emission><red>0.8</red><green>0.8</green><blue>0.8</blue></emission>
+  </animation>
+
+  <!-- Drag up to advance each lever along its arc. -->
+  <animation>
+    <type>knob</type>
+    <object-name>Throttle</object-name>
+    <property>/controls/engines/engine[0]/throttle</property>
+    <factor>-49</factor>
+    <center><x-m>0.014</x-m><y-m>-0.048</y-m><z-m>-0.120</z-m></center>
+    <axis><x>0</x><y>1</y><z>0</z></axis>
+    <drag-direction>vertical</drag-direction>
+    <drag-scale-px>4</drag-scale-px>
+    <action>
+      <binding>
+        <command>property-adjust</command>
+        <property>/controls/engines/engine[0]/throttle</property>
+        <min>0</min><max>1</max><factor>0.05</factor>
+      </binding>
+    </action>
+  </animation>
+
+  <animation>
+    <type>knob</type>
+    <object-name>PropCont</object-name>
+    <property>/controls/engines/engine[0]/propeller-pitch</property>
+    <factor>-49</factor>
+    <center><x-m>0.014</x-m><y-m>0</y-m><z-m>-0.120</z-m></center>
+    <axis><x>0</x><y>1</y><z>0</z></axis>
+    <drag-direction>vertical</drag-direction>
+    <drag-scale-px>4</drag-scale-px>
+    <action>
+      <binding>
+        <command>property-adjust</command>
+        <property>/controls/engines/engine[0]/propeller-pitch</property>
+        <min>0</min><max>1</max><factor>0.05</factor>
+      </binding>
+    </action>
+  </animation>
+
+  <animation>
+    <type>knob</type>
+    <object-name>Mixture</object-name>
+    <property>/controls/engines/engine[0]/mixture</property>
+    <factor>-49</factor>
+    <center><x-m>0.014</x-m><y-m>0.048</y-m><z-m>-0.120</z-m></center>
+    <axis><x>0</x><y>1</y><z>0</z></axis>
+    <drag-direction>vertical</drag-direction>
+    <drag-scale-px>4</drag-scale-px>
+    <action>
+      <binding>
+        <command>property-adjust</command>
+        <property>/controls/engines/engine[0]/mixture</property>
+        <min>0</min><max>1</max><factor>0.05</factor>
+      </binding>
+    </action>
+  </animation>
+</PropertyList>

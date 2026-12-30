@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+
+<PropertyList include="Systems/m20-base.xml">
+  <sim>
+    <description>Mooney M20F Executive (201 windshield)</description>
+    <authors>
+      <author n="0"><name>BARANGER Emmanuel (original 3D model and FDM)</name></author>
+    </authors>
+    <aircraft-version>0.1</aircraft-version>
+    <status>development</status>
+    <minimum-fg-version>2020.3</minimum-fg-version>
+    <flight-model>yasim</flight-model>
+    <aero>Systems/m20-yasim</aero>
+    <tags>
+      <tag>Mooney</tag>
+      <tag>1960s</tag>
+      <tag>1970s</tag>
+      <tag>retractable-gear</tag>
+      <tag>tricycle</tag>
+      <tag>piston</tag>
+      <tag>propeller</tag>
+      <tag>single-engine</tag>
+    </tags>
+  </sim>
+</PropertyList>

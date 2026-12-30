@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<turbine_engine name="Jumo 004B">
+   <milthrust unit="LBS">1985</milthrust>
+   <maxthrust unit="LBS">1985</maxthrust><tsfc>1.35</tsfc>
+   <idlen1>28</idlen1><idlen2>54</idlen2><n2spinup>11</n2spinup><n2startrate>10</n2startrate>
+   <function name="IdleThrust"><value>.034</value></function>
+   <function name="MilThrust"><table>
+      <independentVar lookup="row">atmosphere/density-altitude</independentVar>
+      <tableData>
+           -2000  1.06
+               0  1.00
+           10000   .79
+           20000   .61
+           35000   .33
+           60000   .10
+      </tableData>
+   </table></function>
+</turbine_engine>

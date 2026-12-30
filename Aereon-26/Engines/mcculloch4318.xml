@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<!-- Piston approximation of the flight-test McCulloch two-stroke flat four. -->
+<piston_engine name="McCulloch 4318">
+   <displacement unit="IN3">99.7</displacement>
+   <bore unit="IN">3.1875</bore>
+   <stroke unit="IN">3.125</stroke>
+   <cylinders>4</cylinders><cycles>2</cycles>
+   <maxhp>90</maxhp><maxrpm>4100</maxrpm><idlerpm>1200</idlerpm>
+   <minmp unit="INHG">9.7</minmp>
+   <minthrottle>.10</minthrottle><maxthrottle>1</maxthrottle>
+   <static-friction unit="HP">1.15</static-friction>
+</piston_engine>

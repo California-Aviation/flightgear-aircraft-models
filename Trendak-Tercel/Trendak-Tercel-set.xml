@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PropertyList>
+   <sim>
+      <description>Aviation Artur Trendak Tercel</description>
+      <long-description>The original two-seat composite Tercel with twin metal tail booms, an 8.6 m two-blade rotor and the turbocharged CA 912 ULT.</long-description>
+      <aircraft-version>0.1.0</aircraft-version>
+      <minimum-fg-version>2020.3</minimum-fg-version>
+      <status>early development</status>
+      <tags><tag>gyrocopter</tag><tag>ga</tag><tag>piston</tag><tag>2014</tag></tags>
+      <flight-model>yasim</flight-model>
+      <aero>Trendak-Tercel-yasim</aero>
+      <model><path>Aircraft/Trendak-Tercel/Models/tercel.xml</path></model>
+      <sound><path>Aircraft/Trendak-Tercel/Sounds/tercel.xml</path></sound>
+      <fuel-fraction type="double">0.50</fuel-fraction>
+      <chase-distance-m type="double">-11.5</chase-distance-m>
+      <view n="0"><internal type="bool">true</internal><config>
+         <from-model type="bool">true</from-model>
+         <from-model-idx type="int">0</from-model-idx>
+         <x-offset-m type="double">-.316</x-offset-m>
+         <y-offset-m type="double">1.24</y-offset-m>
+         <z-offset-m type="double">-.735</z-offset-m>
+         <default-field-of-view-deg type="double">82</default-field-of-view-deg>
+         <ground-level-nearplane-m type="double">.035</ground-level-nearplane-m>
+         <pitch-offset-deg type="double">-10</pitch-offset-deg>
+         <heading-offset-deg type="double">-8</heading-offset-deg>
+      </config></view>
+      <view n="100">
+         <name>Right seat</name><type>lookfrom</type><internal type="bool">true</internal>
+         <config>
+            <from-model type="bool">true</from-model>
+            <x-offset-m type="double">.316</x-offset-m>
+            <y-offset-m type="double">1.24</y-offset-m>
+            <z-offset-m type="double">-.735</z-offset-m>
+            <default-field-of-view-deg type="double">82</default-field-of-view-deg>
+            <ground-level-nearplane-m type="double">.035</ground-level-nearplane-m>
+            <pitch-offset-deg type="double">-10</pitch-offset-deg>
+            <heading-offset-deg type="double">8</heading-offset-deg>
+         </config>
+      </view>
+      <weight n="0"><name>Left seat</name><weight-lb type="double">176.4</weight-lb><min-lb>0</min-lb><max-lb>242.5</max-lb></weight>
+      <weight n="1"><name>Right seat / solo ballast</name><weight-lb type="double">17.6</weight-lb><min-lb>0</min-lb><max-lb>242.5</max-lb></weight>
+      <help>
+         <title>Trendak Tercel</title>
+         <key><name>s</name><desc>Crank engine with ignition on</desc></key>
+         <key><name>Shift+R</name><desc>Hold to engage rotor pre-rotation</desc></key>
+         <key><name>r</name><desc>Hold rotor brake below 150 RPM on ground</desc></key>
+         <key><name>B</name><desc>Toggle parking brake</desc></key>
+         <key><name>d / D</name><desc>Toggle left / right door</desc></key>
+         <line>Parking brake set: turn on the red ignition switch, or select both magnetos with }.</line>
+         <line>Open the throttle slightly and hold s. Keep the stick near neutral for pre-rotation.</line>
+         <line>Hold Shift+R or the red centre-console lever until the rotor reaches 180–200 RPM.</line>
+         <line>Release pre-rotation, ease the stick aft, release the wheel brake and add power.</line>
+         <line>Balance the nosewheel just clear of the runway. Build speed before climbing at 57 KIAS.</line>
+      </help>
+   </sim>
+   <input><keyboard include="keyboard.xml"/></input>
+   <controls>
+      <engines><engine n="0"><magnetos type="int">0</magnetos><mixture type="double">0.77</mixture></engine></engines>
+      <gear><gear-down type="bool">true</gear-down><brake-parking type="double">1</brake-parking></gear>
+      <rotor>
+         <prerotator type="bool">false</prerotator>
+         <prerotator-engaged type="bool">false</prerotator-engaged>
+         <brake-command type="bool">false</brake-command>
+         <brake type="double">0</brake>
+      </rotor>
+   </controls>
+   <nasal><tercel><file>Aircraft/Trendak-Tercel/Nasal/tercel.nas</file></tercel></nasal>
+   <fdm><yasim><respect-external-gear-state type="bool">true</respect-external-gear-state></yasim></fdm>
+</PropertyList>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PropertyList>
+   <checklist>
+      <title>X-24A Glide &amp; Landing</title>
+      <auto-tutorial type="bool">false</auto-tutorial>
+      <page>
+         <item><name>Battery and gyros</name><value>BAT on; check attitude and heading</value></item>
+         <item><name>Approach setup</name><value>Throttle closed, gear UP, align with a long runway</value></item>
+         <item><name>A - Steep final</name><value>280 KIAS practice reference</value></item>
+         <item><name>Speed brake</name><value>Ctrl+B as needed below Mach 0.6; allow time to stow</value></item>
+         <item><name>Preflare</name><value>About 1,600 ft AGL in practice; ease into shallow descent</value></item>
+         <item><name>G - Extend gear</name><value>Near 250 KIAS as energy permits; confirm GEAR DOWN</value></item>
+         <item><name>T - Final flare and touchdown</name><value>155 KIAS light-load cue; prioritize sink rate and runway position</value></item>
+         <item><name>Rollout</name><value>Lower the nose, steer with rudder pedals, brake as needed</value></item>
+      </page>
+      <page>
+         <item><name>Published steep final</name><value>300 KCAS typical X-24A glide pattern</value></item>
+         <item><name>Published first glide</name><value>240 KCAS gear; 194 KCAS touchdown with landing rockets</value></item>
+         <item><name>Published lakebed touchdowns</name><value>165-208 KTAS, mean 184 KTAS (25 X-24A landings)</value></item>
+         <item><name>Sources</name><value>Armstrong FTC-TD-71-10; NASA TN D-6708, Table 4</value></item>
+         <item><name>JSBSim, 0% / 25% propellant</name><value>281 KCAS preflare; gear selected at 249 / 257 KCAS</value></item>
+         <item><name>Measured touchdown</name><value>158 / 130 KCAS; earlier FlightGear trial: 133 KIAS</value></item>
+         <item><name>FlightGear high-energy check</name><value>296 KIAS preflare; hard touchdown at 225 KIAS</value></item>
+         <item><name>ASI marks A / G / T</name><value>Practice references; no VLO, stall, or overspeed limit implied</value></item>
+      </page>
+   </checklist>
+</PropertyList>

@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<!-- JSBSim piston approximation of the FMX-4's 46 hp Rotax 503 DC. -->
+<piston_engine name="Rotax 503 DC">
+   <displacement unit="IN3">30.3</displacement>
+   <bore unit="IN">2.835</bore>
+   <stroke unit="IN">2.402</stroke>
+   <cylinders>2</cylinders>
+   <maxhp>46</maxhp>
+   <cycles>2</cycles>
+   <idlerpm>1700</idlerpm>
+   <maxrpm>6500</maxrpm>
+   <!-- JSBSim uses minmp to set closed-throttle intake impedance. -->
+   <minmp unit="INHG">10.5</minmp>
+   <minthrottle>0.10</minthrottle>
+   <maxthrottle>1.0</maxthrottle>
+   <static-friction unit="HP">0.65</static-friction>
+</piston_engine>

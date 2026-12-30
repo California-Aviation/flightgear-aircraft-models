@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PropertyList>
+   <sim>
+      <description>Gloster Javelin FAW.9</description>
+      <long-description>The distinctive twin-Sapphire all-weather interceptor, with a broad delta wing and a high T-tail. Historical flying model with provisional handling.</long-description>
+      <aircraft-version>0.2.0</aircraft-version>
+      <minimum-fg-version>2020.3</minimum-fg-version>
+      <status>early development</status>
+      <tags><tag>jet</tag></tags>
+      <flight-model>yasim</flight-model>
+      <aero>Gloster-Javelin-yasim</aero>
+      <model><path>Aircraft/Gloster-Javelin/Models/airframe.xml</path></model>
+      <sound><path>Aircraft/Gloster-Javelin/Sounds/engine.xml</path></sound>
+       <flaps><setting n="0">0</setting><setting n="1">0.5</setting><setting n="2">1</setting></flaps>
+       <view n="0">
+         <internal type="bool">true</internal>
+         <config>
+            <from-model type="bool">true</from-model>
+            <from-model-idx type="int">0</from-model-idx>
+            <x-offset-m type="double">0</x-offset-m>
+            <y-offset-m type="double">1.36</y-offset-m>
+            <z-offset-m type="double">4.62</z-offset-m>
+            <ground-level-nearplane-m type="double">0.05</ground-level-nearplane-m>
+            <default-field-of-view-deg type="double">75</default-field-of-view-deg>
+            <pitch-offset-deg type="double">-12</pitch-offset-deg>
+         </config>
+      </view>
+       <view n="100">
+         <name>Navigator View</name><type>lookfrom</type><enabled type="bool">true</enabled>
+         <internal type="bool">true</internal>
+         <config>
+            <from-model type="bool">true</from-model>
+            <from-model-idx type="int">0</from-model-idx>
+            <x-offset-m type="double">0</x-offset-m>
+            <y-offset-m type="double">1.45</y-offset-m>
+            <z-offset-m type="double">5.88</z-offset-m>
+            <ground-level-nearplane-m type="double">0.05</ground-level-nearplane-m>
+            <default-field-of-view-deg type="double">75</default-field-of-view-deg>
+            <pitch-offset-deg type="double">-20</pitch-offset-deg>
+         </config>
+      </view>
+       <view n="1"><config><target-z-offset-m type="double">8.65</target-z-offset-m></config></view>
+      <view n="2"><config><target-z-offset-m type="double">8.65</target-z-offset-m></config></view>
+      <view n="5"><config><target-z-offset-m type="double">8.65</target-z-offset-m></config></view>
+       <chase-distance-m type="double">-32.87</chase-distance-m>
+      <weight n="0"><name>Pilot</name><weight-lb type="double">170</weight-lb><min-lb type="double">0</min-lb><max-lb type="double">300</max-lb></weight>
+      <weight n="1"><name>Navigator</name><weight-lb type="double">170</weight-lb><min-lb type="double">0</min-lb><max-lb type="double">300</max-lb></weight>
+      <help>
+         <title>Gloster Javelin FAW.9</title>
+         <key><name>g / G</name><desc>Retract / extend landing gear</desc></key>
+         <key><name>[ / ]</name><desc>Retract / extend flaps</desc></key>
+         <key><name>Ctrl+B</name><desc>Toggle wing airbrakes</desc></key>
+         <key><name>Shift+B</name><desc>Toggle parking brake</desc></key>
+      </help>
+   </sim>
+   <consumables><fuel><tank n="0"><name>Main</name></tank></fuel></consumables>
+   <controls>
+      <flight>
+         <elevator-trim type="double">-0.24</elevator-trim>
+         <aileron-trim type="double">0</aileron-trim>
+      </flight>
+      <gear><gear-down type="bool">true</gear-down></gear>
+   </controls>
+   <fdm><yasim><respect-external-gear-state type="bool">true</respect-external-gear-state></yasim></fdm>
+</PropertyList>

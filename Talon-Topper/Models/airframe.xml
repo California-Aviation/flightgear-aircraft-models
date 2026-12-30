@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PropertyList>
+   <path>airframe.ac</path>
+   <animation><type>rotate</type><object-name>left elevon  0.31</object-name><property>surface-positions/left-aileron-pos-norm</property><factor>-25</factor><offset-deg>0</offset-deg><center><x-m>2.13859</x-m><y-m>-0.54250</y-m><z-m>0.01741</z-m></center><axis><x>0.154</x><y>-1.155</y><z>-0.01675</z></axis></animation>
+   <animation><type>rotate</type><object-name>right elevon  0.31</object-name><property>surface-positions/right-aileron-pos-norm</property><factor>25</factor><offset-deg>0</offset-deg><center><x-m>2.13859</x-m><y-m>0.54250</y-m><z-m>0.01741</z-m></center><axis><x>0.154</x><y>1.155</y><z>-0.01675</z></axis></animation>
+   <animation><type>rotate</type><object-name>left rudder (0.77, 0.06) 0.08</object-name><property>surface-positions/rudder-pos-norm</property><factor>27</factor><offset-deg>0</offset-deg><center><x-m>2.17745</x-m><y-m>-0.78880</y-m><z-m>0.09760</z-m></center><axis><x>0.09769</x><y>-0.22576</y><z>0.423</z></axis></animation>
+   <animation><type>rotate</type><object-name>right rudder (0.77, 0.06) 0.08</object-name><property>surface-positions/rudder-pos-norm</property><factor>27</factor><offset-deg>0</offset-deg><center><x-m>2.17745</x-m><y-m>0.78880</y-m><z-m>0.09760</z-m></center><axis><x>0.09769</x><y>0.22576</y><z>0.423</z></axis></animation>
+</PropertyList>

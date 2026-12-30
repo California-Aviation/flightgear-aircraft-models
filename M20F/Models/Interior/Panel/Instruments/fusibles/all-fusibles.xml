@@ -1,0 +1,565 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+
+<PropertyList>
+
+  <!-- Line 1 -->
+  <model>
+    <path>fusible.xml</path>
+    <offsets>
+      <x-m>  0.000 </x-m>
+      <y-m> -0.053 </y-m>
+      <z-m>  0.111 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>fusible.xml</path>
+    <offsets>
+      <x-m>  0.000 </x-m>
+      <y-m> -0.035 </y-m>
+      <z-m>  0.111 </z-m>
+    </offsets>
+  </model>
+
+  <!-- Line 2 -->
+  <model>
+    <path>fusible.xml</path>
+    <offsets>
+      <x-m>  0.000 </x-m>
+      <y-m> -0.053 </y-m>
+      <z-m>  0.085 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>fusible.xml</path>
+    <offsets>
+      <x-m>  0.000 </x-m>
+      <y-m> -0.035 </y-m>
+      <z-m>  0.085 </z-m>
+    </offsets>
+  </model>
+
+  <!-- Line 3 -->
+  <model>
+    <path>fusible.xml</path>
+    <offsets>
+      <x-m>  0.000 </x-m>
+      <y-m> -0.053 </y-m>
+      <z-m>  0.055 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>fusible.xml</path>
+    <offsets>
+      <x-m>  0.000 </x-m>
+      <y-m> -0.035 </y-m>
+      <z-m>  0.055 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>fusible.xml</path>
+    <offsets>
+      <x-m>  0.000 </x-m>
+      <y-m> -0.018 </y-m>
+      <z-m>  0.055 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>fusible.xml</path>
+    <offsets>
+      <x-m> 0.000 </x-m>
+      <y-m> 0.000 </y-m>
+      <z-m> 0.055 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>fusible.xml</path>
+    <offsets>
+      <x-m> 0.000 </x-m>
+      <y-m> 0.018 </y-m>
+      <z-m> 0.055 </z-m>
+    </offsets>
+  </model>
+
+  <!-- Line 4 -->
+  <model>
+    <path>fusible.xml</path>
+    <offsets>
+      <x-m>  0.000 </x-m>
+      <y-m> -0.053 </y-m>
+      <z-m>  0.025 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>fusible.xml</path>
+    <offsets>
+      <x-m>  0.000 </x-m>
+      <y-m> -0.035 </y-m>
+      <z-m>  0.025 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>fusible.xml</path>
+    <offsets>
+      <x-m>  0.000 </x-m>
+      <y-m> -0.018 </y-m>
+      <z-m>  0.025 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>fusible.xml</path>
+    <offsets>
+      <x-m> 0.000 </x-m>
+      <y-m> 0.000 </y-m>
+      <z-m> 0.025 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>fusible.xml</path>
+    <offsets>
+      <x-m> 0.000 </x-m>
+      <y-m> 0.018 </y-m>
+      <z-m> 0.025 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>fusible.xml</path>
+    <offsets>
+      <x-m> 0.000 </x-m>
+      <y-m> 0.034 </y-m>
+      <z-m> 0.025 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>fusible.xml</path>
+    <offsets>
+      <x-m> 0.000 </x-m>
+      <y-m> 0.052 </y-m>
+      <z-m> 0.025 </z-m>
+    </offsets>
+  </model>
+
+  <!-- Line 5 -->
+  <model>
+    <path>fusible.xml</path>
+    <offsets>
+      <x-m>  0.000 </x-m>
+      <y-m> -0.053 </y-m>
+      <z-m>  0.000 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>fusible.xml</path>
+    <offsets>
+      <x-m>  0.000 </x-m>
+      <y-m> -0.035 </y-m>
+      <z-m>  0.000 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>fusible.xml</path>
+    <offsets>
+      <x-m>  0.000 </x-m>
+      <y-m> -0.018 </y-m>
+      <z-m>  0.000 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>fusible.xml</path>
+    <offsets>
+      <x-m> 0.000 </x-m>
+      <y-m> 0.000 </y-m>
+      <z-m> 0.000 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>fusible.xml</path>
+    <offsets>
+      <x-m> 0.000 </x-m>
+      <y-m> 0.018 </y-m>
+      <z-m> 0.000 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>fusible.xml</path>
+    <offsets>
+      <x-m> 0.000 </x-m>
+      <y-m> 0.034 </y-m>
+      <z-m> 0.000 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>fusible.xml</path>
+    <offsets>
+      <x-m> 0.000 </x-m>
+      <y-m> 0.052 </y-m>
+      <z-m> 0.000 </z-m>
+    </offsets>
+  </model>
+
+  <!-- Line 6 -->
+  <model>
+    <path>fusible.xml</path>
+    <offsets>
+      <x-m>  0.000 </x-m>
+      <y-m> -0.053 </y-m>
+      <z-m> -0.026 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>fusible.xml</path>
+    <offsets>
+      <x-m>  0.000 </x-m>
+      <y-m> -0.035 </y-m>
+      <z-m> -0.026 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>fusible.xml</path>
+    <offsets>
+      <x-m>  0.000 </x-m>
+      <y-m> -0.018 </y-m>
+      <z-m> -0.026 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>fusible.xml</path>
+    <offsets>
+      <x-m>  0.000 </x-m>
+      <y-m>  0.000 </y-m>
+      <z-m> -0.026 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>fusible.xml</path>
+    <offsets>
+      <x-m>  0.000 </x-m>
+      <y-m>  0.018 </y-m>
+      <z-m> -0.026 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>fusible.xml</path>
+    <offsets>
+      <x-m>  0.000 </x-m>
+      <y-m>  0.034 </y-m>
+      <z-m> -0.026 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>fusible.xml</path>
+    <offsets>
+      <x-m>  0.000 </x-m>
+      <y-m>  0.052 </y-m>
+      <z-m> -0.026 </z-m>
+    </offsets>
+  </model>
+
+  <!-- Line 7 -->
+  <model>
+    <path>fusible.xml</path>
+    <offsets>
+      <x-m>  0.000 </x-m>
+      <y-m> -0.053 </y-m>
+      <z-m> -0.050 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>fusible.xml</path>
+    <offsets>
+      <x-m>  0.000 </x-m>
+      <y-m> -0.035 </y-m>
+      <z-m> -0.050 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>fusible.xml</path>
+    <offsets>
+      <x-m>  0.000 </x-m>
+      <y-m> -0.018 </y-m>
+      <z-m> -0.050 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>fusible.xml</path>
+    <offsets>
+      <x-m>  0.000 </x-m>
+      <y-m>  0.000 </y-m>
+      <z-m> -0.050 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>fusible.xml</path>
+    <offsets>
+      <x-m>  0.000 </x-m>
+      <y-m>  0.018 </y-m>
+      <z-m> -0.050 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>fusible.xml</path>
+    <offsets>
+      <x-m>  0.000 </x-m>
+      <y-m>  0.034 </y-m>
+      <z-m> -0.050 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>fusible.xml</path>
+    <offsets>
+      <x-m>  0.000 </x-m>
+      <y-m>  0.052 </y-m>
+      <z-m> -0.050 </z-m>
+    </offsets>
+  </model>
+
+  <!-- Line 8 -->
+  <model>
+    <path>fusible.xml</path>
+    <offsets>
+      <x-m>  0.000 </x-m>
+      <y-m> -0.053 </y-m>
+      <z-m> -0.076 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>fusible.xml</path>
+    <offsets>
+      <x-m>  0.000 </x-m>
+      <y-m> -0.035 </y-m>
+      <z-m> -0.076 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>fusible.xml</path>
+    <offsets>
+      <x-m>  0.000 </x-m>
+      <y-m> -0.018 </y-m>
+      <z-m> -0.076 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>fusible.xml</path>
+    <offsets>
+      <x-m>  0.000 </x-m>
+      <y-m>  0.000 </y-m>
+      <z-m> -0.076 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>fusible.xml</path>
+    <offsets>
+      <x-m>  0.000 </x-m>
+      <y-m>  0.018 </y-m>
+      <z-m> -0.076 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>fusible.xml</path>
+    <offsets>
+      <x-m>  0.000 </x-m>
+      <y-m>  0.034 </y-m>
+      <z-m> -0.076 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>fusible.xml</path>
+    <offsets>
+      <x-m>  0.000 </x-m>
+      <y-m>  0.052 </y-m>
+      <z-m> -0.076 </z-m>
+    </offsets>
+  </model>
+
+  <!-- Line 9 -->
+  <model>
+    <path>fusible.xml</path>
+    <offsets>
+      <x-m>  0.000 </x-m>
+      <y-m> -0.053 </y-m>
+      <z-m> -0.100 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>fusible.xml</path>
+    <offsets>
+      <x-m>  0.000 </x-m>
+      <y-m> -0.035 </y-m>
+      <z-m> -0.100 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>fusible.xml</path>
+    <offsets>
+      <x-m>  0.000 </x-m>
+      <y-m> -0.018 </y-m>
+      <z-m> -0.100 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>fusible.xml</path>
+    <offsets>
+      <x-m>  0.000 </x-m>
+      <y-m>  0.000 </y-m>
+      <z-m> -0.100 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>fusible.xml</path>
+    <offsets>
+      <x-m>  0.000 </x-m>
+      <y-m>  0.018 </y-m>
+      <z-m> -0.100 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>fusible.xml</path>
+    <offsets>
+      <x-m>  0.000 </x-m>
+      <y-m>  0.034 </y-m>
+      <z-m> -0.100 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>fusible.xml</path>
+    <offsets>
+      <x-m>  0.000 </x-m>
+      <y-m>  0.052 </y-m>
+      <z-m> -0.100 </z-m>
+    </offsets>
+  </model>
+
+  <!-- Line 10 -->
+  <model>
+    <path>fusible.xml</path>
+    <offsets>
+      <x-m>  0.000 </x-m>
+      <y-m> -0.053 </y-m>
+      <z-m> -0.124 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>fusible.xml</path>
+    <offsets>
+      <x-m>  0.000 </x-m>
+      <y-m> -0.035 </y-m>
+      <z-m> -0.124 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>fusible.xml</path>
+    <offsets>
+      <x-m>  0.000 </x-m>
+      <y-m> -0.018 </y-m>
+      <z-m> -0.124 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>fusible.xml</path>
+    <offsets>
+      <x-m>  0.000 </x-m>
+      <y-m>  0.000 </y-m>
+      <z-m> -0.124 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>fusible.xml</path>
+    <offsets>
+      <x-m>  0.000 </x-m>
+      <y-m>  0.018 </y-m>
+      <z-m> -0.124 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>fusible.xml</path>
+    <offsets>
+      <x-m>  0.000 </x-m>
+      <y-m>  0.034 </y-m>
+      <z-m> -0.124 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>fusible.xml</path>
+    <offsets>
+      <x-m>  0.000 </x-m>
+      <y-m>  0.052 </y-m>
+      <z-m> -0.124 </z-m>
+    </offsets>
+  </model>
+
+  <!-- Line 11 -->
+  <model>
+    <path>fusible.xml</path>
+    <offsets>
+      <x-m>  0.000 </x-m>
+      <y-m> -0.047 </y-m>
+      <z-m> -0.139 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>fusible.xml</path>
+    <offsets>
+      <x-m>  0.000 </x-m>
+      <y-m> -0.032 </y-m>
+      <z-m> -0.139 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>fusible.xml</path>
+    <offsets>
+      <x-m>  0.000 </x-m>
+      <y-m> -0.018 </y-m>
+      <z-m> -0.139 </z-m>
+    </offsets>
+  </model>
+
+</PropertyList>

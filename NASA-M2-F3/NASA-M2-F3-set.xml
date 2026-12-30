@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PropertyList>
+   <sim>
+      <description>Northrop / NASA M2-F3</description>
+      <long-description>B-52-launched lifting body with a third fixed fin, XLR11 boost, and an unpowered landing. NASA flight tests, 1970–72.</long-description>
+      <status>early development</status>
+      <aircraft-version>0.2.0</aircraft-version>
+      <minimum-fg-version>2020.3</minimum-fg-version>
+      <flight-model>jsb</flight-model>
+      <aero>NASA-M2-F3</aero>
+      <model><path>Aircraft/NASA-M2-F3/Models/airframe.xml</path></model>
+      <view n="0">
+         <internal type="bool">true</internal>
+         <config>
+            <x-offset-m type="double">0</x-offset-m><y-offset-m type="double">0.53</y-offset-m><z-offset-m type="double">2.33</z-offset-m>
+            <pitch-offset-deg type="double">-8</pitch-offset-deg>
+            <default-field-of-view-deg type="double">73</default-field-of-view-deg>
+            <ground-level-nearplane-m type="double">.04</ground-level-nearplane-m>
+         </config>
+      </view>
+      <view n="1"><config><target-z-offset-m type="double">3.38</target-z-offset-m></config></view>
+      <view n="2"><config><target-z-offset-m type="double">3.38</target-z-offset-m></config></view>
+      <view n="5"><config><target-z-offset-m type="double">3.38</target-z-offset-m></config></view>
+      <chase-distance-m type="double">-14.89</chase-distance-m>
+      <systems>
+         <property-rule n="100">
+            <name>M2-F3 electric gyro drive</name>
+            <path>Aircraft/NASA-M2-F3/Systems/gyro-drive.xml</path>
+         </property-rule>
+      </systems>
+      <instrumentation><path>Aircraft/NASA-M2-F3/Systems/instruments.xml</path></instrumentation>
+      <panel><path>Aircraft/NASA-M2-F3/Panels/mini-panel.xml</path><visibility>true</visibility></panel>
+      <help>
+         <title>Northrop / NASA M2-F3</title>
+         <key><name>v</name><desc>Cycle camera views</desc></key><key><name>g / G</name><desc>Retract / extend landing gear</desc></key><key><name>Throttle</name><desc>Command the simplified XLR11 rocket</desc></key><key><name>Ctrl+B</name><desc>Toggle the speed brake</desc></key><key><name>, / .</name><desc>Left / right main-wheel brake for ground steering</desc></key><key><name>BAT (click)</name><desc>Switch electric gyro power</desc></key>
+      </help>
+      <checklists include="checklists.xml"/>
+   </sim>
+   <controls>
+      <engines><engine n="0"><master-bat type="bool">true</master-bat></engine></engines>
+      <gear><gear-down type="bool">true</gear-down></gear>
+   </controls>
+</PropertyList>

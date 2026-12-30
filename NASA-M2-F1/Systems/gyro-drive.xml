@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<PropertyList>
+   <!-- The generic electrical model can retain its last published bus voltage after disconnection. -->
+   <filter>
+      <type>gain</type>
+      <input>
+         <condition>
+            <and>
+               <property>/controls/engines/engine[0]/master-bat</property>
+               <property>/systems/electrical/serviceable</property>
+            </and>
+         </condition>
+         <property>/systems/electrical/outputs/bus[0]</property>
+      </input>
+      <input><value>0</value></input>
+      <output>/systems/gyro-drive/volts</output>
+   </filter>
+   <!-- Drive the stock gyro dynamics with the suction equivalent of bus power. -->
+   <filter>
+      <type>gain</type>
+      <input>/systems/gyro-drive/volts</input>
+      <gain>0.25</gain>
+      <u_min>0</u_min>
+      <u_max>5</u_max>
+      <output>/systems/gyro-drive/pressure-equivalent-inhg</output>
+   </filter>
+</PropertyList>

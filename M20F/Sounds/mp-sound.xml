@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+
+<PropertyList>
+
+  <fx>
+
+    <crank>
+      <name>engstart</name>
+      <path>start.wav</path>
+      <mode>once</mode>
+      <!-- <property>engines/engine/cranking</property> -->
+      <property>sim/multiplay/generic/bool[7]</property>
+      <volume>
+        <offset>0.4</offset>
+      </volume>
+      <reference-dist>100</reference-dist>
+      <max-dist>3000</max-dist>
+    </crank>
+
+    <crank>
+      <name>crank</name>
+      <path>cranking.wav</path>
+      <mode>looped</mode>
+      <condition>
+        <!-- <property>engines/engine/cranking</property> -->
+        <property>sim/multiplay/generic/bool[7]</property>
+        <!-- <not><property>engines/engine/running</property></not> -->
+        <not><property>sim/multiplay/generic/bool[6]</property></not>
+      </condition>
+      <volume>
+        <offset>0.5</offset>
+      </volume>
+      <reference-dist>100</reference-dist>
+      <max-dist>3000</max-dist>
+    </crank>
+
+    <crank>
+      <name>cough</name>
+      <!-- <path>Sounds/coughing.wav</path> -->
+      <path>starter.wav</path>
+      <mode>once</mode>
+      <!-- <property>engines/engine/running</property> -->
+      <property>sim/multiplay/generic/bool[6]</property>
+      <volume>
+        <offset>0.3</offset>
+      </volume>
+      <reference-dist>100</reference-dist>
+      <max-dist>3000</max-dist>
+    </crank>
+
+    <engine>
+      <name>engine</name>
+      <path>engine.wav</path>
+      <mode>looped</mode>
+      <!-- <property>engines/engine/running</property> -->
+      <property>sim/multiplay/generic/bool[6]</property>
+      <volume>
+        <!-- <property>engines/engine/mp-osi</property> -->
+        <property>sim/multiplay/generic/float[12]</property>
+        <factor>0.00375</factor>
+        <min>0.25</min>
+        <max>0.75</max>
+      </volume>
+      <volume>
+        <property>orientation/alpha-deg</property>
+        <type>log</type>
+        <min>1.0</min>
+        <max>1.5</max>
+      </volume>
+      <pitch>
+        <property>engines/engine/rpm</property>
+        <factor>0.0004</factor>
+        <min>0.5</min>
+        <max>2.3</max>
+        <offset>0.25</offset>
+      </pitch>
+      <reference-dist>100</reference-dist>
+      <max-dist>3000</max-dist>
+    </engine>
+
+    <propeller>
+      <name>propeller</name>
+      <path>propeller.wav</path>
+      <mode>looped</mode>
+      <!-- <property>engines/engine/running</property> -->
+      <property>sim/multiplay/generic/bool[6]</property>
+      <volume>
+        <property>orientation/alpha-deg</property>
+        <type>log</type>
+        <min>0.2</min>
+        <max>1.0</max>
+      </volume>
+      <pitch>
+        <!-- <property>engines/engine/mp-osi</property> -->
+        <property>sim/multiplay/generic/float[12]</property>
+        <factor>0.0036</factor>
+        <min>0.5</min>
+        <max>2.0</max>
+        <offset>0.9</offset>
+      </pitch>
+      <reference-dist>100</reference-dist>
+      <max-dist>3000</max-dist>
+    </propeller>
+
+    <stop>
+      <name>stop</name>
+      <path>shutdown.wav</path>
+      <condition>
+        <!-- <not><property>/engines/engine[0]/running</property></not> -->
+        <not><property>sim/multiplay/generic/bool[6]</property></not>
+      </condition>
+      <position>
+        <x> -2.627 </x>
+        <y>  1.740 </y>
+        <z>  0.021 </z>
+      </position>
+      <reference-dist>100</reference-dist>
+      <max-dist>3000</max-dist>
+    </stop>
+
+    <!-- ******************************************************* -->
+    <rumble>
+      <name>rumble</name>
+      <path>Sounds/rumble.wav</path>
+      <mode>looped</mode>
+      <condition>
+        <or>
+          <!-- <property>gear/gear[0]/wow</property> -->
+          <property>sim/multiplay/generic/bool[3]</property>
+          <!-- <property>gear/gear[1]/wow</property> -->
+          <property>sim/multiplay/generic/bool[4]</property>
+          <!-- <property>gear/gear[2]/wow</property> -->
+          <property>sim/multiplay/generic/bool[5]</property>
+        </or>
+      </condition>
+      <volume>
+        <property>velocities/airspeed-kt</property>
+        <type>log</type>
+        <factor>0.25</factor>
+      </volume>
+      <reference-dist>100</reference-dist>
+      <max-dist>3000</max-dist>
+    </rumble>
+
+    <squeal>
+      <name>squeal</name>
+      <path>Sounds/squeal.wav</path>
+      <mode>once</mode>
+      <condition>
+        <or>
+          <!-- <property>gear/gear[0]/wow</property> -->
+          <property>sim/multiplay/generic/bool[3]</property>
+          <!-- <property>gear/gear[1]/wow</property> -->
+          <property>sim/multiplay/generic/bool[4]</property>
+          <!-- <property>gear/gear[2]/wow</property> -->
+          <property>sim/multiplay/generic/bool[5]</property>
+        </or>
+      </condition>
+      <volume>
+        <property>velocities/speed-down-fps</property>
+        <factor>0.5</factor>
+        <max>1.0</max>
+      </volume>
+      <volume>
+        <property>velocities/airspeed-kt</property>
+        <factor>0.01</factor>
+        <max>1.0</max>
+      </volume>
+      <volume>
+        <internal>dt_stop</internal>
+        <factor>0.05</factor>
+        <max>1.0</max>
+      </volume>
+      <pitch>
+        <property>velocities/airspeed-kt</property>
+        <factor>0.0025</factor>
+        <offset>1.2</offset>
+      </pitch>
+      <reference-dist>100</reference-dist>
+      <max-dist>3000</max-dist>
+    </squeal>
+
+    <gear>
+      <name>gear</name>
+      <mode>in-transit</mode>
+      <path>gear-up.wav</path>
+      <property>gear/gear[0]/position-norm</property>
+      <reference-dist>100</reference-dist>
+      <max-dist>3000</max-dist>
+    </gear>
+
+    <gear>
+      <name>gear-lock</name>
+      <path>Sounds/gear-lck.wav</path>
+      <condition>
+        <greater-than>
+          <property>gear/gear[0]/position-norm</property>
+          <value>0.9</value>
+        </greater-than>
+      </condition>
+      <reference-dist>100</reference-dist>
+      <max-dist>3000</max-dist>
+    </gear>
+
+    <!-- DOOR -->
+    <door>
+      <name>Open crew door</name>
+      <path>DoorOpen.wav</path>
+      <mode>once</mode>
+      <condition>
+        <greater-than>
+          <!-- <property>sim/model/door-positions/crew/position-norm</property> -->
+          <property>sim/multiplay/generic/float[0]</property>
+          <value>0.1</value>
+        </greater-than>
+      </condition>
+      <volume>
+        <factor>0.8</factor>
+      </volume>
+      <reference-dist>100</reference-dist>
+      <max-dist>3000</max-dist>
+    </door>
+
+    <door>
+      <name>Close crew door</name>
+      <path>DoorClosed.wav</path>
+      <mode>once</mode>
+      <condition>
+        <equals>
+          <!-- <property>sim/model/door-positions/crew/position-norm</property> -->
+          <property>sim/multiplay/generic/float[0]</property>
+          <value>0</value>
+        </equals>
+      </condition>
+      <volume>
+        <factor>1</factor>
+      </volume>
+      <reference-dist>100</reference-dist>
+      <max-dist>3000</max-dist>
+    </door>
+
+  </fx>
+
+</PropertyList>

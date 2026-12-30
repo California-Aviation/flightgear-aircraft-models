@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+
+<PropertyList>
+
+  <submodels>
+    <!-- Guns -->
+    <submodel n="0">
+      <count  type="int">500</count>
+    </submodel>
+    <submodel n="1">
+      <count  type="int">500</count>
+    </submodel>
+  </submodels>
+
+</PropertyList>

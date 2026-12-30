@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PropertyList>
+   <sim>
+      <description>Dyke JD-2 Delta</description>
+      <aircraft-version>0.2.0</aircraft-version><minimum-fg-version>2020.3</minimum-fg-version>
+      <status>early development</status><flight-model>jsb</flight-model><aero>Dyke-JD-2</aero>
+      <tags><tag>piston</tag></tags>
+      <model><path>Aircraft/Dyke-JD-2/Models/airframe.xml</path></model>
+      <sound><path>Aircraft/Dyke-JD-2/Sounds/engine.xml</path></sound>
+      <systems><path>Aircraft/Dyke-JD-2/Systems/services.xml</path></systems>
+      <instrumentation><path>Aircraft/Dyke-JD-2/Systems/instruments.xml</path></instrumentation>
+      <view n="0">
+         <internal type="bool">true</internal>
+         <config>
+            <from-model type="bool">true</from-model>
+            <from-model-idx type="int">0</from-model-idx>
+            <x-offset-m type="double">0</x-offset-m>
+            <y-offset-m type="double">0.7</y-offset-m>
+            <z-offset-m type="double">1.97</z-offset-m>
+            <ground-level-nearplane-m type="double">0.05</ground-level-nearplane-m>
+            <default-field-of-view-deg type="double">75</default-field-of-view-deg>
+            <pitch-offset-deg type="double">-16</pitch-offset-deg>
+         </config>
+      </view>
+      <view n="1"><config><target-z-offset-m type="double">2.87</target-z-offset-m></config></view>
+      <view n="2"><config><target-z-offset-m type="double">2.87</target-z-offset-m></config></view>
+      <view n="5"><config><target-z-offset-m type="double">2.87</target-z-offset-m></config></view>
+      <view n="100">
+         <name>Instrument Panel View</name><type>lookfrom</type><enabled type="bool">true</enabled>
+         <internal type="bool">true</internal>
+         <config>
+            <from-model type="bool">true</from-model>
+            <from-model-idx type="int">0</from-model-idx>
+            <x-offset-m type="double">0</x-offset-m>
+            <y-offset-m type="double">0.7</y-offset-m>
+            <z-offset-m type="double">1.97</z-offset-m>
+            <ground-level-nearplane-m type="double">0.05</ground-level-nearplane-m>
+            <default-field-of-view-deg type="double">75</default-field-of-view-deg>
+            <pitch-offset-deg type="double">-32</pitch-offset-deg>
+         </config>
+      </view>
+      <view n="101">
+         <name>Rear Bench View</name><type>lookfrom</type><enabled type="bool">true</enabled>
+         <internal type="bool">true</internal>
+         <config>
+            <from-model type="bool">true</from-model>
+            <from-model-idx type="int">0</from-model-idx>
+            <x-offset-m type="double">0.31</x-offset-m>
+            <y-offset-m type="double">0.67</y-offset-m>
+            <z-offset-m type="double">3.0</z-offset-m>
+            <ground-level-nearplane-m type="double">0.05</ground-level-nearplane-m>
+            <default-field-of-view-deg type="double">75</default-field-of-view-deg>
+            <pitch-offset-deg type="double">-13</pitch-offset-deg>
+         </config>
+      </view>
+      <chase-distance-m type="double">-12.06</chase-distance-m>
+      <tailless><engine-count type="int">1</engine-count><jet type="bool">false</jet>
+      <drag-rudder type="bool">false</drag-rudder></tailless>
+      <help>
+         <title>Dyke JD-2 Delta</title>
+         <key><name>Arrow keys</name><desc>Pitch and roll</desc></key>
+         <key><name>Insert / Enter</name><desc>Rudder left / right</desc></key>
+         <key><name>Keypad 5</name><desc>Center pitch, roll and rudder</desc></key>
+         <key><name>Home / End</name><desc>Trim nose down / up</desc></key>
+         <key><name>b / Shift+B</name><desc>Hold wheel brakes / toggle parking brake</desc></key>
+         <key><name>s</name><desc>Press once at idle to start the engines</desc></key>
+         <key><name>Page Up / Page Down</name><desc>Increase / decrease throttle</desc></key>
+         <key><name>g / Shift+G</name><desc>Retract / extend landing gear</desc></key>
+         <key><name>m / Shift+M</name><desc>Enrich / lean mixture</desc></key>
+         <key><name>v / Shift+V</name><desc>Cycle views, including Instrument Panel View</desc></key>
+         <key><name>Ctrl+V</name><desc>Return to the cockpit view</desc></key>
+         <line>Ground starts are cold with the parking brake set.</line>
+         <line>Release the parking brake after startup when ready to taxi.</line>
+         <line>Three panel lamps show the gear down. Views include the rear bench.</line>
+      </help>
+   </sim>
+   <controls>
+      <engines><engine n="0"><master-bat type="bool">true</master-bat><magnetos type="int">3</magnetos><mixture type="double">1</mixture></engine></engines>
+      <flight><elevator-trim type="double">-0.08</elevator-trim></flight>
+      <gear><gear-down type="bool">true</gear-down></gear>
+   </controls>
+   <input>
+      <keyboard>
+         <key n="115"><name>s</name><desc>Start engines</desc><repeatable type="bool">false</repeatable>
+         <binding><command>nasal</command><script>tailless.start();</script></binding>
+      </key>
+   </keyboard>
+</input>
+<nasal><tailless><file>Aircraft/Dyke-JD-2/Nasal/aircraft.nas</file></tailless></nasal>
+</PropertyList>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<fdm_config name="Talon-Topper" version="2.0" release="ALPHA">
+   <metrics>
+      <wingarea unit="M2">3.3</wingarea><wingspan unit="M">3.5</wingspan><chord unit="M">0.9429</chord>
+      <location name="AERORP" unit="M"><x>1.16</x><y>0</y><z>0</z></location><location name="EYEPOINT" unit="M"><x>0.06</x><y>0</y><z>0.21</z></location><location name="VRP" unit="M"><x>0</x><y>0</y><z>0</z></location>
+   </metrics>
+   <mass_balance>
+      <emptywt unit="LBS">89</emptywt>
+      <ixx unit="SLUG*FT2">17.654</ixx>
+      <iyy unit="SLUG*FT2">13.255</iyy>
+      <izz unit="SLUG*FT2">30.908</izz>
+      <location name="CG" unit="M"><x>1.16</x><y>0</y><z>0</z></location>
+      <pointmass name="Research payload"><weight unit="LBS">21</weight><location name="POINTMASS" unit="M"><x>1.16</x><y>0</y><z>0</z></location></pointmass>
+   </mass_balance>
+   <ground_reactions>
+      <contact type="BOGEY" name="Nose">
+         <location unit="M"><x>0.63</x><y>0</y><z>-0.27</z></location>
+         <static_friction>.81</static_friction><dynamic_friction>.57</dynamic_friction><rolling_friction>.029</rolling_friction>
+         <spring_coeff unit="LBS/FT">229.2</spring_coeff><damping_coeff unit="LBS/FT/SEC">17.5</damping_coeff>
+         <max_steer unit="DEG">20</max_steer><brake_group>NONE</brake_group><retractable>0</retractable>
+      </contact>
+      <contact type="BOGEY" name="Left main">
+         <location unit="M"><x>1.65</x><y>-0.39</y><z>-0.28</z></location>
+         <static_friction>.81</static_friction><dynamic_friction>.57</dynamic_friction><rolling_friction>.029</rolling_friction>
+         <spring_coeff unit="LBS/FT">476.7</spring_coeff><damping_coeff unit="LBS/FT/SEC">36.4</damping_coeff>
+         <max_steer unit="DEG">0</max_steer><brake_group>LEFT</brake_group><retractable>0</retractable>
+      </contact>
+      <contact type="BOGEY" name="Right main">
+         <location unit="M"><x>1.65</x><y>0.39</y><z>-0.28</z></location>
+         <static_friction>.81</static_friction><dynamic_friction>.57</dynamic_friction><rolling_friction>.029</rolling_friction>
+         <spring_coeff unit="LBS/FT">476.7</spring_coeff><damping_coeff unit="LBS/FT/SEC">36.4</damping_coeff>
+         <max_steer unit="DEG">0</max_steer><brake_group>RIGHT</brake_group><retractable>0</retractable>
+      </contact>
+      <contact type="STRUCTURE" name="Left tip">
+         <location unit="M"><x>2.205</x><y>-1.75</y><z>0</z></location>
+         <static_friction>.48</static_friction><dynamic_friction>.39</dynamic_friction>
+         <spring_coeff unit="LBS/FT">440</spring_coeff><damping_coeff unit="LBS/FT/SEC">14.3</damping_coeff>
+      </contact>
+      <contact type="STRUCTURE" name="Right tip">
+         <location unit="M"><x>2.205</x><y>1.75</y><z>0</z></location>
+         <static_friction>.48</static_friction><dynamic_friction>.39</dynamic_friction>
+         <spring_coeff unit="LBS/FT">440</spring_coeff><damping_coeff unit="LBS/FT/SEC">14.3</damping_coeff>
+      </contact>
+      <contact type="STRUCTURE" name="Tail">
+         <location unit="M"><x>2.7800000000000002</x><y>0</y><z>0.0</z></location>
+         <static_friction>.48</static_friction><dynamic_friction>.39</dynamic_friction>
+         <spring_coeff unit="LBS/FT">440</spring_coeff><damping_coeff unit="LBS/FT/SEC">14.3</damping_coeff>
+      </contact>
+      <contact type="STRUCTURE" name="Belly">
+         <location unit="M"><x>1.16</x><y>0</y><z>-0.17</z></location>
+         <static_friction>.48</static_friction><dynamic_friction>.39</dynamic_friction>
+         <spring_coeff unit="LBS/FT">440</spring_coeff><damping_coeff unit="LBS/FT/SEC">14.3</damping_coeff>
+      </contact>
+   </ground_reactions>
+   <system file="elevons"/>
+   <aerodynamics file="Systems/aero"/>
+</fdm_config>

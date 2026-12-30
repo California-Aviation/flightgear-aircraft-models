@@ -1,0 +1,94 @@
+English/Français
+
+[English]
+----------
+
+A little history
+================
+
+Horten Ho IX / Gotha Go 229
+===========================
+
+Manufacturer                  : Horten / Gotha
+Type                          :
+Year                          :
+Powerplant                    :
+Wingspan                      :
+Length                        :
+Height                        :
+weight max                    :
+Cruise speed                  :
+Range                         :
+Crew                          : 1
+
+Some useful keys:
+=================
+
+Thanks
+======
+
+===============
+BARANGER Emmanuel
+July,      14, 2009
+May,       20, 2020
+November,  25, 2021
+April,     24, 2024
+March,     01, 2025
+March,     23, 2025
+April,     20, 2025
+April,     22, 2025
+April,     26, 2025
+September, 07, 2025
+December,  08, 2025
+February,  04, 2026
+October,   15, 2026
+
+http://helijah.free.fr
+embaranger@gmail.com
+
+
+[Français]
+----------
+
+Un peu d'histoire
+=================
+
+Horten Ho IX / Gotha Go 229
+===========================
+
+Constructeur                  : Horten / Gotha
+Type                          :
+Année                         :
+Moteur                        :
+Envergure                     :
+Longueur                      :
+Hauteur                       :
+Poids à vide                  :
+Vitesse de croisière          :
+Equipage                      : 1
+
+
+Quelques touches utiles :
+=========================
+
+Remerciements
+=============
+
+===============
+BARANGER Emmanuel
+14 Juillet   2009
+20 Mai       2020
+25 Novembre  2021
+24 Avril     2024
+01 Mars      2025
+23 Mars      2025
+20 Avril     2025
+22 Avril     2025
+26 Avril     2025
+07 Septembre 2025
+08 Décembre  2025
+04 Février   2026
+15 Octobre   2026
+
+http://helijah.free.fr
+embaranger@gmail.com

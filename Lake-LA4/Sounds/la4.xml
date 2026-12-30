@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<PropertyList>
+   <fx>
+      <engine>
+         <name>O-360</name>
+         <mode>looped</mode>
+         <path>Sounds/engine-prop.wav</path>
+         <property>engines/engine[0]/running</property>
+         <volume>
+            <property>engines/engine[0]/rpm</property>
+            <factor>.00018</factor><min>.14</min><max>.50</max>
+         </volume>
+         <pitch>
+            <property>engines/engine[0]/rpm</property>
+            <factor>.00042</factor><min>.35</min><max>1.16</max>
+         </pitch>
+      </engine>
+      <starter>
+         <name>Starter</name>
+         <mode>looped</mode>
+         <path>Sounds/cranking.wav</path>
+         <property>engines/engine[0]/cranking</property>
+         <volume><factor>.45</factor></volume>
+      </starter>
+   </fx>
+</PropertyList>

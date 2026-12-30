@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PropertyList>
+   <fx>
+      <engine>
+         <name>Engine 1</name><mode>looped</mode><path>Sounds/jet.wav</path>
+         <property>sim/vampire/ready</property>
+         <volume><property>engines/engine[0]/n1</property><factor>0.004</factor><min>.10</min><max>.40</max></volume>
+         <pitch><property>engines/engine[0]/n1</property><factor>0.009</factor><min>.40</min><max>1.25</max></pitch>
+      </engine>
+   </fx>
+</PropertyList>

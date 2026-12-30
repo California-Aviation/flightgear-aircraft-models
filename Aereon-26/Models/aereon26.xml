@@ -1,0 +1,78 @@
+<?xml version="1.0"?>
+<PropertyList>
+   <path>aereon26.ac</path>
+   <model>
+      <path>Aircraft/Instruments-3d/asi/asi.xml</path>
+      <offsets><x-m>-4.278</x-m><y-m>-.19</y-m><z-m>.55</z-m></offsets>
+   </model>
+   <model>
+      <path>Aircraft/Instruments-3d/alt/alt.xml</path>
+      <offsets><x-m>-4.278</x-m><y-m>-.065</y-m><z-m>.55</z-m></offsets>
+   </model>
+   <model>
+      <path>Aircraft/Instruments-3d/vsi/vsi.xml</path>
+      <offsets><x-m>-4.278</x-m><y-m>.065</y-m><z-m>.55</z-m></offsets>
+   </model>
+   <model>
+      <path>Aircraft/Instruments-3d/tc/tc.xml</path>
+      <offsets><x-m>-4.278</x-m><y-m>.19</y-m><z-m>.55</z-m></offsets>
+   </model>
+   <model>
+      <path>Aircraft/Instruments-3d/mag-compass.xml</path>
+      <offsets><x-m>-4.240</x-m><y-m>0</y-m><z-m>.62</z-m><pitch-deg>-18</pitch-deg></offsets>
+   </model>
+   <text>
+      <name>Tachometer</name>
+      <offsets><x-m>-4.275</x-m><y-m>-.14</y-m><z-m>.45</z-m></offsets>
+      <type>number-value</type><property>engines/engine/rpm</property>
+      <format>%04.0f RPM</format><character-size>.020</character-size>
+      <alignment>center-center</alignment><axis-alignment>yz-plane</axis-alignment>
+      <font>Helvetica.txf</font><color><red>.83</red><green>.95</green><blue>.84</blue></color>
+   </text>
+   <text>
+      <name>Fuel</name>
+      <offsets><x-m>-4.275</x-m><y-m>.14</y-m><z-m>.45</z-m></offsets>
+      <type>number-value</type><property>consumables/fuel/tank/level-lbs</property>
+      <format>FUEL %3.0f LB</format><character-size>.018</character-size>
+      <alignment>center-center</alignment><axis-alignment>yz-plane</axis-alignment>
+      <font>Helvetica.txf</font><color><red>.83</red><green>.95</green><blue>.84</blue></color>
+   </text>
+   <animation>
+      <type>rotate</type><object-name>Elevon L</object-name>
+      <property>surface-positions/left-aileron-pos-norm</property><factor>21</factor>
+      <center><x-m>2.06</x-m><y-m>0</y-m><z-m>-.09</z-m></center>
+      <axis><x>0</x><y>1</y><z>0</z></axis>
+   </animation>
+   <animation>
+      <type>rotate</type><object-name>Elevon R</object-name>
+      <property>surface-positions/right-aileron-pos-norm</property><factor>21</factor>
+      <center><x-m>2.06</x-m><y-m>0</y-m><z-m>-.09</z-m></center>
+      <axis><x>0</x><y>1</y><z>0</z></axis>
+   </animation>
+   <animation>
+      <type>rotate</type><object-name>Rudder L</object-name>
+      <property>fdm/jsbsim/fcs/left-rudder-pos-norm</property><factor>-25</factor>
+      <center><x-m>2.35</x-m><y-m>-2.40</y-m><z-m>0</z-m></center>
+      <axis><x>0</x><y>0</y><z>1</z></axis>
+   </animation>
+   <animation>
+      <type>rotate</type><object-name>Rudder R</object-name>
+      <property>fdm/jsbsim/fcs/right-rudder-pos-norm</property><factor>25</factor>
+      <center><x-m>2.35</x-m><y-m>2.40</y-m><z-m>0</z-m></center>
+      <axis><x>0</x><y>0</y><z>1</z></axis>
+   </animation>
+   <animation>
+      <type>spin</type><object-name>Propeller</object-name>
+      <property>engines/engine/rpm</property>
+      <center><x-m>2.23</x-m><z-m>.72</z-m></center>
+      <axis><x>1</x><y>0</y><z>0</z></axis>
+   </animation>
+   <animation>
+      <type>select</type><object-name>Propeller</object-name>
+      <condition><not><greater-than><property>engines/engine/rpm</property><value>950</value></greater-than></not></condition>
+   </animation>
+   <animation>
+      <type>select</type><object-name>Propeller disc</object-name>
+      <condition><greater-than><property>engines/engine/rpm</property><value>950</value></greater-than></condition>
+   </animation>
+</PropertyList>

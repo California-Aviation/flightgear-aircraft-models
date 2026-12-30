@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PropertyList>
+   <checklist>
+      <title>M2-F1 Glide &amp; Landing</title>
+      <auto-tutorial type="bool">false</auto-tutorial>
+      <page>
+         <item><name>Battery and gyros</name><value>BAT on; check attitude and heading</value></item>
+         <item><name>Tow release</name><value>Start airborne; this model has fixed gear and no tow or landing rocket</value></item>
+         <item><name>Practice glide</name><value>About 90 KIAS for a steady descent; align early with the runway</value></item>
+         <item><name>A - Final / preflare</name><value>110 KIAS cue; start rounding out near 300 ft AGL</value></item>
+         <item><name>Calibrated airspeed</name><value>CAS HIGH above NASA's 120 KCAS operational limit</value></item>
+         <item><name>T - Touchdown</name><value>75 KIAS cue; prioritize low sink and runway alignment</value></item>
+         <item><name>Rollout</name><value>Lower the nose; steer with rudder pedals; b applies wheel brakes</value></item>
+      </page>
+      <page>
+         <item><name>NASA dry-lake car tow</name><value>Liftoff about 75 KCAS; test tows reached 105 KCAS (TN D-3021)</value></item>
+         <item><name>NASA airspeed test range</name><value>61-113 KCAS measured; 120 KCAS operational limit (TN D-3021)</value></item>
+         <item><name>Historical preflare / touchdown</name><value>About 110 / 75 kt in the pilot account; airspeed basis unspecified</value></item>
+         <item><name>ASI marks A / T</name><value>Practice cues; no simulated rotation speed or stall limit implied</value></item>
+      </page>
+      <page>
+         <item><name>JSBSim glide, 1,250 lb</name><value>Started 1,000 ft AGL at 110 KCAS; preflare 107 KCAS near 290 ft</value></item>
+         <item><name>JSBSim contact</name><value>76 KCAS / 76 KTAS at 4.3 ft/s sink</value></item>
+         <item><name>FlightGear 2020.3.18, PHNL 08R</name><value>113 KIAS (105 KCAS) entering preflare at 290 ft AGL</value></item>
+         <item><name>FlightGear contact</name><value>81 KIAS / 80 KTAS at 7.0 ft/s sink; fixed gear</value></item>
+      </page>
+   </checklist>
+</PropertyList>

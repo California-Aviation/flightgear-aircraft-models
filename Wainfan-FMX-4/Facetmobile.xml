@@ -1,0 +1,83 @@
+<?xml version="1.0"?>
+<fdm_config name="Facetmobile" version="2.0" release="ALPHA">
+   <fileheader>
+      <description>Wainfan FMX-4 lifting-body prototype (N117WD)</description>
+   </fileheader>
+   <!-- Structural axes: x aft, y right, z up. Origin at main gear station. -->
+   <metrics>
+      <wingarea unit="FT2">214</wingarea>
+      <wingspan unit="FT">15</wingspan>
+      <chord unit="FT">14.27</chord>
+      <location name="AERORP" unit="M"><x>-0.26</x><y>0</y><z>0</z></location>
+      <location name="EYEPOINT" unit="M"><x>-0.53</x><y>0</y><z>0.61</z></location>
+      <location name="VRP" unit="M"><x>0</x><y>0</y><z>0</z></location>
+   </metrics>
+   <mass_balance>
+      <ixx unit="SLUG*FT2">105</ixx>
+      <iyy unit="SLUG*FT2">230</iyy>
+      <izz unit="SLUG*FT2">320</izz>
+      <emptywt unit="LBS">370</emptywt>
+      <location name="CG" unit="M"><x>-0.27</x><y>0</y><z>0</z></location>
+      <pointmass name="Pilot">
+         <weight unit="LBS">190</weight>
+         <location name="POINTMASS" unit="M"><x>-0.25</x><y>0</y><z>0.01</z></location>
+      </pointmass>
+   </mass_balance>
+   <ground_reactions>
+      <contact type="BOGEY" name="Nose">
+         <location unit="M"><x>-1.76</x><y>0</y><z>-0.95</z></location>
+         <static_friction>0.7</static_friction><dynamic_friction>0.5</dynamic_friction>
+         <rolling_friction>0.027</rolling_friction>
+         <spring_coeff unit="LBS/FT">1000</spring_coeff>
+         <damping_coeff unit="LBS/FT/SEC">150</damping_coeff>
+         <max_steer unit="DEG">22</max_steer><brake_group>NONE</brake_group><retractable>0</retractable>
+      </contact>
+      <contact type="BOGEY" name="LeftMain">
+         <location unit="M"><x>0</x><y>-0.62</y><z>-0.97</z></location>
+         <static_friction>0.8</static_friction><dynamic_friction>0.6</dynamic_friction>
+         <rolling_friction>0.025</rolling_friction>
+         <spring_coeff unit="LBS/FT">1800</spring_coeff>
+         <damping_coeff unit="LBS/FT/SEC">210</damping_coeff>
+         <max_steer>0</max_steer><brake_group>LEFT</brake_group><retractable>0</retractable>
+      </contact>
+      <contact type="BOGEY" name="RightMain">
+         <location unit="M"><x>0</x><y>0.62</y><z>-0.97</z></location>
+         <static_friction>0.8</static_friction><dynamic_friction>0.6</dynamic_friction>
+         <rolling_friction>0.025</rolling_friction>
+         <spring_coeff unit="LBS/FT">1800</spring_coeff>
+         <damping_coeff unit="LBS/FT/SEC">210</damping_coeff>
+         <max_steer>0</max_steer><brake_group>RIGHT</brake_group><retractable>0</retractable>
+      </contact>
+      <contact type="STRUCTURE" name="LeftTip">
+         <location unit="M"><x>1.28</x><y>-2.286</y><z>-0.43</z></location>
+         <static_friction>0.5</static_friction><dynamic_friction>0.4</dynamic_friction>
+         <spring_coeff unit="LBS/FT">2300</spring_coeff><damping_coeff unit="LBS/FT/SEC">220</damping_coeff>
+      </contact>
+      <contact type="STRUCTURE" name="RightTip">
+         <location unit="M"><x>1.28</x><y>2.286</y><z>-0.43</z></location>
+         <static_friction>0.5</static_friction><dynamic_friction>0.4</dynamic_friction>
+         <spring_coeff unit="LBS/FT">2300</spring_coeff><damping_coeff unit="LBS/FT/SEC">220</damping_coeff>
+      </contact>
+      <contact type="STRUCTURE" name="AftSkid">
+         <location unit="M"><x>3.43</x><y>0</y><z>-0.17</z></location>
+         <static_friction>0.5</static_friction><dynamic_friction>0.4</dynamic_friction>
+         <spring_coeff unit="LBS/FT">2300</spring_coeff><damping_coeff unit="LBS/FT/SEC">220</damping_coeff>
+      </contact>
+   </ground_reactions>
+   <propulsion>
+      <engine file="rotax503">
+         <feed>0</feed>
+         <thruster file="fmx4-prop">
+            <location unit="M"><x>-2.26</x><y>0</y><z>0.04</z></location>
+            <orient unit="DEG"><roll>0</roll><pitch>0</pitch><yaw>0</yaw></orient>
+            <sense>1</sense>
+         </thruster>
+      </engine>
+      <tank type="FUEL" number="0">
+         <location unit="M"><x>-0.24</x><y>0</y><z>-0.18</z></location>
+         <capacity unit="LBS">60</capacity><contents unit="LBS">60</contents>
+      </tank>
+   </propulsion>
+   <system file="elevons"/>
+   <aerodynamics file="Systems/facet-aero"/>
+</fdm_config>

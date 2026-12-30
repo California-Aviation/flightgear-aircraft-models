@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PropertyList>
+   <checklist>
+      <title>M2-F2 Glide &amp; Landing</title>
+      <auto-tutorial type="bool">false</auto-tutorial>
+      <page>
+         <item><name>Battery and gyros</name><value>BAT on; check attitude and heading</value></item>
+         <item><name>Approach setup</name><value>Start airborne, parking brake off, gear UP; align with a long runway</value></item>
+         <item><name>A - Steep final</name><value>290 KIAS cue; plan a steep descent with room to flare</value></item>
+         <item><name>Preflare</name><value>Start near 2,200 ft AGL in practice; ease into a shallow descent</value></item>
+         <item><name>G - Extend gear</name><value>Near 230 KIAS as energy permits; allow 2.4 s and confirm DOWN</value></item>
+         <item><name>T - Touchdown</name><value>175 KIAS cue; prioritize low sink and runway alignment</value></item>
+         <item><name>Rollout</name><value>Lower the nose; steer with rudder pedals; b applies wheel brakes</value></item>
+      </page>
+      <page>
+         <item><name>NASA typical final</name><value>About 300 kt on a 25-degree descent (TN D-6263)</value></item>
+         <item><name>NASA first flight</name><value>280 kt preflare at 1,200 ft; 218 kt gear, 164 kt touchdown</value></item>
+         <item><name>NASA M2-F2 touchdowns</name><value>161-212 KTAS for flights 1-15 (TN D-6708, Table 2)</value></item>
+         <item><name>NASA dynamic-pressure limit</name><value>400 psf design limit; Q HIGH above this value</value></item>
+         <item><name>ASI marks A / G / T</name><value>Practice cues; no VLO, stall speed or fixed IAS redline implied</value></item>
+      </page>
+      <page>
+         <item><name>JSBSim glide, 6,000 lb</name><value>294 KCAS at preflare; gear selected at 241, down at 222 KCAS</value></item>
+         <item><name>JSBSim contact</name><value>177 KCAS / 177 KTAS at 9.2 ft/s sink</value></item>
+         <item><name>FlightGear 2020.3.18, PHNL 08R</name><value>300 KIAS at preflare near 2,200 ft AGL</value></item>
+         <item><name>FlightGear gear selected / down</name><value>238 / 215 KIAS</value></item>
+         <item><name>FlightGear contact</name><value>166 KIAS / 170 KTAS at 4.5 ft/s sink</value></item>
+      </page>
+   </checklist>
+</PropertyList>

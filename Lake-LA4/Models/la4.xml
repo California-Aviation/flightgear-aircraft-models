@@ -1,0 +1,233 @@
+<?xml version="1.0"?>
+<PropertyList>
+   <path>la4.ac</path>
+
+   <model>
+      <path>Aircraft/Instruments-3d/asi/asi.xml</path>
+      <offsets><x-m>1.809</x-m><y-m>-0.335</y-m><z-m>.844</z-m></offsets>
+   </model>
+   <model>
+      <path>Aircraft/Instruments-3d/ai/ai.xml</path>
+      <offsets><x-m>1.809</x-m><y-m>-0.222</y-m><z-m>.844</z-m></offsets>
+   </model>
+   <model>
+      <path>Aircraft/Instruments-3d/alt/alt.xml</path>
+      <offsets><x-m>1.809</x-m><y-m>-0.108</y-m><z-m>.844</z-m></offsets>
+   </model>
+   <model>
+      <path>Aircraft/Instruments-3d/tc/tc.xml</path>
+      <offsets><x-m>1.809</x-m><y-m>-0.335</y-m><z-m>.741</z-m></offsets>
+   </model>
+   <model>
+      <path>Aircraft/Instruments-3d/hi/hi.xml</path>
+      <offsets><x-m>1.809</x-m><y-m>-0.222</y-m><z-m>.741</z-m></offsets>
+   </model>
+   <model>
+      <path>Aircraft/Instruments-3d/vsi/vsi.xml</path>
+      <offsets><x-m>1.809</x-m><y-m>-0.108</y-m><z-m>.741</z-m></offsets>
+   </model>
+   <model>
+      <path>Aircraft/Instruments-3d/tach/tach.xml</path>
+      <offsets><x-m>1.809</x-m><y-m>0.218</y-m><z-m>.844</z-m></offsets>
+   </model>
+
+   <animation>
+      <type>rotate</type><object-name>Throttle lever</object-name><object-name>Throttle grip</object-name>
+      <property>controls/engines/engine[0]/throttle</property><factor>58</factor><offset-deg>-28</offset-deg>
+      <center><x-m>2.16</x-m><y-m>-.065</y-m><z-m>1.047</z-m></center>
+      <axis><x>0</x><y>1</y><z>0</z></axis>
+   </animation>
+   <animation>
+      <type>slider</type><object-name>Throttle grip</object-name><visible>true</visible>
+      <drag-direction>vertical</drag-direction><drag-scale-px>5</drag-scale-px>
+      <action><binding>
+         <command>property-adjust</command><property>/controls/engines/engine[0]/throttle</property>
+         <factor>.02</factor><min>0</min><max>1</max><wrap>false</wrap>
+      </binding></action>
+   </animation>
+   <animation>
+      <type>rotate</type><object-name>Propeller lever</object-name><object-name>Propeller grip</object-name>
+      <property>controls/engines/engine[0]/propeller-pitch</property><factor>58</factor><offset-deg>-28</offset-deg>
+      <center><x-m>2.16</x-m><y-m>0</y-m><z-m>1.047</z-m></center>
+      <axis><x>0</x><y>1</y><z>0</z></axis>
+   </animation>
+   <animation>
+      <type>slider</type><object-name>Propeller grip</object-name><visible>true</visible>
+      <drag-direction>vertical</drag-direction><drag-scale-px>5</drag-scale-px>
+      <action><binding>
+         <command>property-adjust</command><property>/controls/engines/engine[0]/propeller-pitch</property>
+         <factor>.02</factor><min>0</min><max>1</max><wrap>false</wrap>
+      </binding></action>
+   </animation>
+   <animation>
+      <type>rotate</type><object-name>Mixture lever</object-name><object-name>Mixture grip</object-name>
+      <property>controls/engines/engine[0]/mixture</property><factor>58</factor><offset-deg>-28</offset-deg>
+      <center><x-m>2.16</x-m><y-m>.065</y-m><z-m>1.047</z-m></center>
+      <axis><x>0</x><y>1</y><z>0</z></axis>
+   </animation>
+   <animation>
+      <type>slider</type><object-name>Mixture grip</object-name><visible>true</visible>
+      <drag-direction>vertical</drag-direction><drag-scale-px>5</drag-scale-px>
+      <action><binding>
+         <command>property-adjust</command><property>/controls/engines/engine[0]/mixture</property>
+         <factor>.02</factor><min>0</min><max>1</max><wrap>false</wrap>
+      </binding></action>
+   </animation>
+
+   <animation>
+      <type>rotate</type><object-name>Aileron.L</object-name>
+      <property>surface-positions/left-aileron-pos-norm</property>
+      <interpolation>
+         <entry><ind>-1</ind><dep>-29</dep></entry>
+         <entry><ind>0</ind><dep>0</dep></entry>
+         <entry><ind>1</ind><dep>15</dep></entry>
+      </interpolation>
+      <center><x-m>3.745</x-m><y-m>-3.83</y-m><z-m>.912</z-m></center>
+      <axis><x>.047</x><y>1</y><z>-.061</z></axis>
+   </animation>
+   <animation>
+      <type>rotate</type><object-name>Aileron.R</object-name>
+      <property>surface-positions/right-aileron-pos-norm</property>
+      <interpolation>
+         <entry><ind>-1</ind><dep>-29</dep></entry>
+         <entry><ind>0</ind><dep>0</dep></entry>
+         <entry><ind>1</ind><dep>15</dep></entry>
+      </interpolation>
+      <center><x-m>3.745</x-m><y-m>3.83</y-m><z-m>.912</z-m></center>
+      <axis><x>-.047</x><y>1</y><z>.061</z></axis>
+   </animation>
+   <animation>
+      <type>rotate</type><object-name>Flap.L</object-name>
+      <property>surface-positions/flap-pos-norm</property><factor>20</factor>
+      <center><x-m>3.821</x-m><y-m>-1.31</y-m><z-m>.787</z-m></center>
+      <axis><x>.027</x><y>1</y><z>-.049</z></axis>
+   </animation>
+   <animation>
+      <type>rotate</type><object-name>Flap.R</object-name>
+      <property>surface-positions/flap-pos-norm</property><factor>20</factor>
+      <center><x-m>3.821</x-m><y-m>1.31</y-m><z-m>.787</z-m></center>
+      <axis><x>-.027</x><y>1</y><z>.049</z></axis>
+   </animation>
+   <animation>
+      <type>rotate</type><object-name>Elevator.L</object-name><object-name>Elevator.R</object-name>
+      <property>controls/flight/elevator</property>
+      <interpolation>
+         <entry><ind>-1</ind><dep>-26</dep></entry>
+         <entry><ind>0</ind><dep>0</dep></entry>
+         <entry><ind>1</ind><dep>23</dep></entry>
+      </interpolation>
+      <center><x-m>7.148</x-m><y-m>0</y-m><z-m>1.469</z-m></center>
+      <axis><x>0</x><y>1</y><z>0</z></axis>
+   </animation>
+   <animation>
+      <type>rotate</type><object-name>Trim tab.L</object-name><object-name>Trim tab.R</object-name>
+      <property>controls/flight/elevator-trim</property>
+      <interpolation>
+         <entry><ind>-1</ind><dep>-36</dep></entry>
+         <entry><ind>0</ind><dep>0</dep></entry>
+         <entry><ind>1</ind><dep>24</dep></entry>
+      </interpolation>
+      <center><x-m>7.148</x-m><y-m>0</y-m><z-m>1.471</z-m></center>
+      <axis><x>0</x><y>1</y><z>0</z></axis>
+   </animation>
+   <animation>
+      <type>rotate</type><object-name>Rudder</object-name>
+      <property>surface-positions/rudder-pos-norm</property><factor>-25</factor>
+      <center><x-m>7.104</x-m><y-m>0</y-m><z-m>.52</z-m></center>
+      <axis><x>.05</x><y>0</y><z>1</z></axis>
+   </animation>
+
+   <animation>
+      <type>rotate</type><object-name>Nose gear</object-name>
+      <property>controls/flight/rudder</property><factor>-23</factor>
+      <center><x-m>.86</x-m><y-m>0</y-m><z-m>-.18</z-m></center>
+      <axis><x>0</x><y>0</y><z>1</z></axis>
+   </animation>
+   <animation>
+      <type>rotate</type><object-name>Nose gear</object-name>
+      <property>gear/gear[0]/position-norm</property>
+      <interpolation>
+         <entry><ind>0</ind><dep>98</dep></entry>
+         <entry><ind>.18</ind><dep>98</dep></entry>
+         <entry><ind>1</ind><dep>0</dep></entry>
+      </interpolation>
+      <center><x-m>.90</x-m><y-m>0</y-m><z-m>.33</z-m></center>
+      <axis><x>0</x><y>1</y><z>0</z></axis>
+   </animation>
+   <!-- The doors open first and stay open while the nose wheel is down. -->
+   <animation>
+      <type>rotate</type><object-name>Nose gear door.L</object-name>
+      <property>gear/gear[0]/position-norm</property>
+      <interpolation>
+         <entry><ind>0</ind><dep>0</dep></entry>
+         <entry><ind>.13</ind><dep>-76</dep></entry>
+         <entry><ind>1</ind><dep>-76</dep></entry>
+      </interpolation>
+      <center><x-m>.20</x-m><y-m>-.125</y-m><z-m>.289</z-m></center>
+      <axis><x>1</x><y>0</y><z>-.371</z></axis>
+   </animation>
+   <animation>
+      <type>rotate</type><object-name>Nose gear door.R</object-name>
+      <property>gear/gear[0]/position-norm</property>
+      <interpolation>
+         <entry><ind>0</ind><dep>0</dep></entry>
+         <entry><ind>.13</ind><dep>76</dep></entry>
+         <entry><ind>1</ind><dep>76</dep></entry>
+      </interpolation>
+      <center><x-m>.20</x-m><y-m>.125</y-m><z-m>.289</z-m></center>
+      <axis><x>1</x><y>0</y><z>-.371</z></axis>
+   </animation>
+   <animation>
+      <type>rotate</type><object-name>Main gear.L</object-name>
+      <property>gear/gear[1]/position-norm</property><factor>-78</factor><offset-deg>78</offset-deg>
+      <center><x-m>3.27</x-m><y-m>-1.82</y-m><z-m>.765</z-m></center>
+      <axis><x>1</x><y>0</y><z>0</z></axis>
+   </animation>
+   <animation>
+      <type>rotate</type><object-name>Main gear.R</object-name>
+      <property>gear/gear[2]/position-norm</property><factor>78</factor><offset-deg>-78</offset-deg>
+      <center><x-m>3.27</x-m><y-m>1.82</y-m><z-m>.765</z-m></center>
+      <axis><x>1</x><y>0</y><z>0</z></axis>
+   </animation>
+   <animation>
+      <type>select</type><object-name>Gear down lamps</object-name>
+      <condition>
+         <and>
+            <greater-than><property>gear/gear[0]/position-norm</property><value>.99</value></greater-than>
+            <greater-than><property>gear/gear[1]/position-norm</property><value>.99</value></greater-than>
+            <greater-than><property>gear/gear[2]/position-norm</property><value>.99</value></greater-than>
+         </and>
+      </condition>
+   </animation>
+   <animation>
+      <type>rotate</type><object-name>Water rudder</object-name>
+      <property>controls/flight/rudder</property><factor>30</factor>
+      <center><x-m>7.30</x-m><y-m>0</y-m><z-m>.50</z-m></center>
+      <axis><x>0</x><y>0</y><z>1</z></axis>
+   </animation>
+   <animation>
+      <type>rotate</type><object-name>Water rudder</object-name>
+      <property>gear/water-rudder/position-norm</property><factor>-102</factor><offset-deg>102</offset-deg>
+      <center><x-m>7.31</x-m><y-m>0</y-m><z-m>.53</z-m></center>
+      <axis><x>0</x><y>-1</y><z>0</z></axis>
+   </animation>
+   <animation>
+      <type>select</type><object-name>Water rudder</object-name>
+      <condition><greater-than><property>gear/water-rudder/position-norm</property><value>.03</value></greater-than></condition>
+   </animation>
+
+   <animation>
+      <type>spin</type><object-name>Propeller blade</object-name>
+      <property>engines/engine[0]/rpm</property>
+      <center><x-m>4.155</x-m><y-m>0</y-m><z-m>1.83</z-m></center>
+      <axis><x>.9914</x><y>0</y><z>-.1305</z></axis>
+   </animation>
+   <animation>
+      <type>select</type><object-name>Propeller blade</object-name>
+      <condition><not><greater-than><property>engines/engine[0]/rpm</property><value>500</value></greater-than></not></condition>
+   </animation>
+   <animation>
+      <type>select</type><object-name>Propeller arc</object-name>
+      <condition><greater-than><property>engines/engine[0]/rpm</property><value>500</value></greater-than></condition>
+   </animation>
+</PropertyList>

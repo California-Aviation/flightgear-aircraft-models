@@ -1,0 +1,74 @@
+<?xml version="1.0"?>
+
+<PropertyList>
+  <path>cowl-flaps.ac</path>
+
+  <text>
+    <name>CowlFlapsLabel</name>
+    <type type="string">literal</type>
+    <text type="string">COWL FLAPS</text>
+    <draw-text type="bool">true</draw-text>
+    <font>Helvetica.txf</font>
+    <character-size type="double">0.008</character-size>
+    <axis-alignment>yz-plane</axis-alignment>
+    <alignment>center-center</alignment>
+    <offsets><x-m>0.003</x-m><y-m>0.008</y-m><z-m>0.025</z-m></offsets>
+  </text>
+
+  <text>
+    <name>CowlFlapsClosed</name>
+    <type type="string">literal</type>
+    <text type="string">CLOSED</text>
+    <draw-text type="bool">true</draw-text>
+    <font>Helvetica.txf</font>
+    <character-size type="double">0.0055</character-size>
+    <axis-alignment>yz-plane</axis-alignment>
+    <alignment>left-center</alignment>
+    <offsets><x-m>0.003</x-m><y-m>0.011</y-m><z-m>0.013</z-m></offsets>
+  </text>
+
+  <text>
+    <name>CowlFlapsOpen</name>
+    <type type="string">literal</type>
+    <text type="string">OPEN</text>
+    <draw-text type="bool">true</draw-text>
+    <font>Helvetica.txf</font>
+    <character-size type="double">0.0055</character-size>
+    <axis-alignment>yz-plane</axis-alignment>
+    <alignment>left-center</alignment>
+    <offsets><x-m>0.003</x-m><y-m>0.011</y-m><z-m>-0.013</z-m></offsets>
+  </text>
+
+  <animation>
+    <type>material</type>
+    <object-name>CowlFlapsLabel</object-name>
+    <object-name>CowlFlapsClosed</object-name>
+    <object-name>CowlFlapsOpen</object-name>
+    <emission><red>0.8</red><green>0.8</green><blue>0.8</blue></emission>
+  </animation>
+
+  <animation>
+    <type>slider</type>
+    <object-name>cowl-handle</object-name>
+    <property>/controls/engines/engine[0]/cowl-flaps-norm</property>
+    <offset-m>0.013</offset-m>
+    <factor>-0.026</factor>
+    <axis><x>0</x><y>0</y><z>1</z></axis>
+    <drag-direction>vertical</drag-direction>
+    <drag-scale-px>6</drag-scale-px>
+    <increase>
+      <binding>
+        <command>property-assign</command>
+        <property>/controls/engines/engine[0]/cowl-flaps-norm</property>
+        <value type="double">0</value>
+      </binding>
+    </increase>
+    <decrease>
+      <binding>
+        <command>property-assign</command>
+        <property>/controls/engines/engine[0]/cowl-flaps-norm</property>
+        <value type="double">1</value>
+      </binding>
+    </decrease>
+  </animation>
+</PropertyList>

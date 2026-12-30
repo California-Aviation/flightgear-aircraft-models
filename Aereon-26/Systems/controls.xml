@@ -1,0 +1,58 @@
+<?xml version="1.0"?>
+<system name="Aereon 26 control mixer">
+   <channel name="Elevons">
+      <summer name="Pitch command">
+         <input>fcs/elevator-cmd-norm</input><input>fcs/pitch-trim-cmd-norm</input>
+         <clipto><min>-1</min><max>1</max></clipto><output>fcs/elevator-pos-norm</output>
+      </summer>
+      <summer name="Roll command">
+         <input>fcs/aileron-cmd-norm</input><input>fcs/roll-trim-cmd-norm</input>
+         <clipto><min>-1</min><max>1</max></clipto>
+      </summer>
+      <summer name="Left elevon">
+         <input>fcs/elevator-pos-norm</input><input>fcs/roll-command</input>
+         <clipto><min>-1</min><max>1</max></clipto><output>fcs/left-aileron-pos-norm</output>
+      </summer>
+      <summer name="Right elevon">
+         <input>fcs/elevator-pos-norm</input><input>-fcs/roll-command</input>
+         <clipto><min>-1</min><max>1</max></clipto><output>fcs/right-aileron-pos-norm</output>
+      </summer>
+      <summer name="Elevon sum">
+         <input>fcs/left-aileron-pos-norm</input><input>fcs/right-aileron-pos-norm</input>
+      </summer>
+      <summer name="Elevon difference">
+         <input>fcs/left-aileron-pos-norm</input><input>-fcs/right-aileron-pos-norm</input>
+      </summer>
+      <pure_gain name="Pitch fraction"><input>fcs/elevon-sum</input><gain>.5</gain></pure_gain>
+      <pure_gain name="Roll fraction"><input>fcs/elevon-difference</input><gain>.5</gain></pure_gain>
+   </channel>
+   <channel name="Rudders and airbrake">
+      <summer name="Rudder command">
+         <input>fcs/rudder-cmd-norm</input><input>fcs/yaw-trim-cmd-norm</input>
+         <clipto><min>-1</min><max>1</max></clipto>
+      </summer>
+      <kinematic name="Rudder airbrake actuator">
+         <input>fcs/speedbrake-cmd-norm</input>
+         <traverse>
+            <setting><position>0</position><time>0</time></setting>
+            <setting><position>1</position><time>.6</time></setting>
+         </traverse>
+         <output>fcs/speedbrake-pos-norm</output>
+      </kinematic>
+      <!-- Positive travel is outward on each side. Pedal input adds to one side and subtracts from the other. -->
+      <summer name="Left rudder">
+         <input>fcs/speedbrake-pos-norm</input><input>fcs/rudder-command</input>
+         <clipto><min>-1</min><max>1</max></clipto><output>fcs/left-rudder-pos-norm</output>
+      </summer>
+      <summer name="Right rudder">
+         <input>fcs/speedbrake-pos-norm</input><input>-fcs/rudder-command</input>
+         <clipto><min>-1</min><max>1</max></clipto><output>fcs/right-rudder-pos-norm</output>
+      </summer>
+      <summer name="Rudder differential">
+         <input>fcs/left-rudder-pos-norm</input><input>-fcs/right-rudder-pos-norm</input>
+      </summer>
+      <pure_gain name="Effective rudder">
+         <input>fcs/rudder-differential</input><gain>.5</gain><output>fcs/rudder-pos-norm</output>
+      </pure_gain>
+   </channel>
+</system>

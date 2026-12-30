@@ -1,0 +1,5 @@
+<?xml version="1.0"?>
+<PropertyList include="Aircraft/Generic/generic-instrumentation.xml">
+   <attitude-indicator><suction>/systems/gyro-drive/pressure-equivalent-inhg</suction></attitude-indicator>
+   <heading-indicator><suction>/systems/gyro-drive/pressure-equivalent-inhg</suction></heading-indicator>
+</PropertyList>

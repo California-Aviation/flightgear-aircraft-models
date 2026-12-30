@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PropertyList>
+   <path>airframe.ac</path>
+   <model><path>Aircraft/Instruments-3d/asi/asi.xml</path><offsets><x-m>2.50670</x-m><y-m>-0.14570</y-m><z-m>0.73600</z-m></offsets></model>
+   <model><path>Aircraft/Instruments-3d/comp/comp.xml</path><offsets><x-m>2.50670</x-m><y-m>0.00000</y-m><z-m>0.68200</z-m></offsets></model>
+   <model><path>Aircraft/Instruments-3d/alt/alt.xml</path><offsets><x-m>2.50670</x-m><y-m>0.14570</y-m><z-m>0.73600</z-m></offsets></model>
+   <model><path>Aircraft/Instruments-3d/tach/tach.xml</path><offsets><x-m>2.50670</x-m><y-m>0.00000</y-m><z-m>0.76700</z-m></offsets></model>
+   <animation><type>rotate</type><object-name>Upper wing.L aileron 3.41</object-name><property>surface-positions/left-aileron-pos-norm</property><factor>21</factor><offset-deg>0</offset-deg><center><x-m>3.10644</x-m><y-m>-5.80060</y-m><z-m>1.33843</z-m></center><axis><x>0.0335</x><y>2.392</y><z>-0.1241</z></axis></animation>
+   <animation><type>rotate</type><object-name>Upper wing.R aileron 3.41</object-name><property>surface-positions/right-aileron-pos-norm</property><factor>21</factor><offset-deg>0</offset-deg><center><x-m>3.13992</x-m><y-m>3.40860</y-m><z-m>1.21434</z-m></center><axis><x>-0.0335</x><y>2.392</y><z>0.1241</z></axis></animation>
+   <animation><type>rotate</type><object-name>Lower wing.L aileron 3.41</object-name><property>surface-positions/left-aileron-pos-norm</property><factor>21</factor><offset-deg>0</offset-deg><center><x-m>3.11760</x-m><y-m>-5.80060</y-m><z-m>-0.52121</z-m></center><axis><x>0.0275</x><y>2.392</y><z>-0.1321</z></axis></animation>
+   <animation><type>rotate</type><object-name>Lower wing.R aileron 3.41</object-name><property>surface-positions/right-aileron-pos-norm</property><factor>21</factor><offset-deg>0</offset-deg><center><x-m>3.14514</x-m><y-m>3.40860</y-m><z-m>-0.65331</z-m></center><axis><x>-0.0275</x><y>2.392</y><z>0.1321</z></axis></animation>
+   <animation><type>rotate</type><object-name>Tailplane.L elevator 0.20</object-name><property>surface-positions/elevator-pos-norm</property><factor>24</factor><offset-deg>0</offset-deg><center><x-m>7.16794</x-m><y-m>-1.66600</y-m><z-m>0.24000</z-m></center><axis><x>-0.0113</x><y>1.462</y><z>0.0</z></axis></animation>
+   <animation><type>rotate</type><object-name>Tailplane.R elevator 0.20</object-name><property>surface-positions/elevator-pos-norm</property><factor>24</factor><offset-deg>0</offset-deg><center><x-m>7.15665</x-m><y-m>0.20400</y-m><z-m>0.24000</z-m></center><axis><x>0.0113</x><y>1.462</y><z>0.0</z></axis></animation>
+   <animation><type>rotate</type><object-name>Fin 0.00 rudder 0.09</object-name><property>surface-positions/rudder-pos-norm</property><factor>-26</factor><offset-deg>0</offset-deg><center><x-m>7.37181</x-m><y-m>0.00000</y-m><z-m>0.30090</z-m></center><axis><x>0.2049</x><y>0.0</y><z>0.8787</z></axis></animation>
+   <animation><type>spin</type><object-name>Propeller blade</object-name><property>engines/engine[0]/rpm</property><factor>1</factor><offset-deg>0</offset-deg><center><x-m>0.11000</x-m><y-m>0.00000</y-m><z-m>-0.02000</z-m></center><axis><x>1</x><y>0</y><z>0</z></axis></animation>
+</PropertyList>

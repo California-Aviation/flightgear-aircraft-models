@@ -1,0 +1,81 @@
+<?xml version="1.0"?>
+<PropertyList>
+   <sim>
+      <description>Lake LA-4 Amphibian (180 hp)</description>
+      <long-description>The original four-seat Lake LA-4 amphibian, with a stepped flying-boat hull and a pylon-mounted Lycoming O-360 pusher.</long-description>
+      <aircraft-version>0.4.0</aircraft-version>
+      <minimum-fg-version>2020.3</minimum-fg-version>
+      <status>early development</status>
+      <tags><tag>ga</tag><tag>piston</tag><tag>single-engine</tag><tag>amphibian</tag></tags>
+      <flight-model>yasim</flight-model>
+      <aero>la4-yasim</aero>
+      <model><path>Aircraft/Lake-LA4/Models/la4.xml</path></model>
+      <sound><path>Aircraft/Lake-LA4/Sounds/la4.xml</path></sound>
+      <flaps>
+         <setting n="0" type="double">0</setting>
+         <setting n="1" type="double">1</setting>
+      </flaps>
+      <view n="0">
+         <internal type="bool">true</internal>
+         <config>
+            <x-offset-m type="double">-0.28</x-offset-m>
+            <y-offset-m type="double">1.02</y-offset-m>
+            <z-offset-m type="double">2.30</z-offset-m>
+            <ground-level-nearplane-m type="double">0.06</ground-level-nearplane-m>
+            <default-field-of-view-deg type="double">82</default-field-of-view-deg>
+            <pitch-offset-deg type="double">-18</pitch-offset-deg>
+         </config>
+      </view>
+      <chase-distance-m type="double">-16</chase-distance-m>
+      <weight n="0">
+         <name>Pilot</name><weight-lb type="double">170</weight-lb>
+         <min-lb type="double">0</min-lb><max-lb type="double">300</max-lb>
+      </weight>
+      <weight n="1">
+         <name>Front passenger</name><weight-lb type="double">0</weight-lb>
+         <min-lb type="double">0</min-lb><max-lb type="double">300</max-lb>
+      </weight>
+      <weight n="2">
+         <name>Left rear passenger</name><weight-lb type="double">0</weight-lb>
+         <min-lb type="double">0</min-lb><max-lb type="double">300</max-lb>
+      </weight>
+      <weight n="3">
+         <name>Right rear passenger</name><weight-lb type="double">0</weight-lb>
+         <min-lb type="double">0</min-lb><max-lb type="double">300</max-lb>
+      </weight>
+      <weight n="4">
+         <name>Baggage</name><weight-lb type="double">0</weight-lb>
+         <min-lb type="double">0</min-lb><max-lb type="double">200</max-lb>
+      </weight>
+      <help>
+         <title>Lake LA-4 Amphibian</title>
+         <key><name>s</name><desc>Hold to engage the starter</desc></key>
+         <key><name>g / G</name><desc>Retract / extend landing gear</desc></key>
+         <key><name>[ / ]</name><desc>Retract / extend flaps</desc></key>
+         <key><name>Shift+B</name><desc>Toggle parking brake</desc></key>
+         <key><name>w</name><desc>Toggle water rudder</desc></key>
+      </help>
+   </sim>
+   <controls>
+      <engines>
+         <engine n="0">
+            <magnetos type="int">3</magnetos>
+            <mixture type="double">1</mixture>
+            <propeller-pitch type="double">1</propeller-pitch>
+         </engine>
+      </engines>
+      <gear>
+         <gear-down type="bool">true</gear-down>
+         <water-rudder type="bool">false</water-rudder>
+      </gear>
+   </controls>
+   <input>
+      <keyboard>
+         <key n="119">
+            <name>w</name><desc>Toggle water rudder</desc>
+            <binding><command>property-toggle</command><property>/controls/gear/water-rudder</property></binding>
+         </key>
+      </keyboard>
+   </input>
+   <fdm><yasim><respect-external-gear-state type="bool">true</respect-external-gear-state></yasim></fdm>
+</PropertyList>

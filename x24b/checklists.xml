@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PropertyList>
+   <checklist>
+      <title>X-24B Glide &amp; Landing</title>
+      <auto-tutorial type="bool">false</auto-tutorial>
+      <page>
+         <item><name>Battery and gyros</name><value>BAT on; check attitude and heading</value></item>
+         <item><name>Approach setup</name><value>Throttle closed, gear UP, align with a long runway</value></item>
+         <item><name>A - Steep final</name><value>295 KIAS, about 17 deg down in the 08L practice profile</value></item>
+         <item><name>Preflare</name><value>About 1,650 ft AGL; transition toward a shallow glide</value></item>
+         <item><name>G - Extend gear</name><value>Near 240 KIAS as energy permits; confirm GEAR DOWN</value></item>
+         <item><name>T - Final flare and touchdown</name><value>190 KIAS reference; prioritize sink rate and runway position</value></item>
+         <item><name>Rollout</name><value>Lower the nose, steer with rudder pedals, brake as needed</value></item>
+      </page>
+      <page>
+         <item><name>Published X-24B, first glide</name><value>290 KIAS peak final; gear at 240; touchdown at 164</value></item>
+         <item><name>Published touchdown speeds</name><value>170-193 KCAS lakebed; 178 and 186 KCAS concrete</value></item>
+         <item><name>Published source</name><value>Armstrong, AFFTC-TR-76-11, p. 40 and Fig. 38</value></item>
+         <item><name>FlightGear, PHNL 08L</name><value>20% propellant; calm air; KIAS from the panel</value></item>
+         <item><name>Measured, steep final and gear</name><value>295 KIAS at preflare; 245-267 at gear command</value></item>
+         <item><name>Measured touchdown</name><value>187-216 KIAS in the two new runs; 177-190 in earlier trials</value></item>
+         <item><name>ASI marks A / G / T</name><value>Practice references only; no VLO, stall, or overspeed limit implied</value></item>
+      </page>
+   </checklist>
+</PropertyList>

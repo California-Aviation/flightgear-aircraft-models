@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<fdm_config name="DH-108" version="2.0" release="ALPHA">
+   <metrics>
+      <wingarea unit="M2">30.46</wingarea><wingspan unit="M">11.92</wingspan><chord unit="M">2.5554</chord>
+      <location name="AERORP" unit="M"><x>4.38</x><y>0</y><z>0</z></location><location name="EYEPOINT" unit="M"><x>2.15</x><y>0</y><z>0.72</z></location><location name="VRP" unit="M"><x>0</x><y>0</y><z>0</z></location>
+   </metrics>
+   <mass_balance>
+      <emptywt unit="LBS">8940</emptywt>
+      <ixx unit="SLUG*FT2">20568.395</ixx>
+      <iyy unit="SLUG*FT2">11668.760</iyy>
+      <izz unit="SLUG*FT2">32237.155</izz>
+      <location name="CG" unit="M"><x>4.38</x><y>0</y><z>0</z></location>
+      <pointmass name="Crew"><weight unit="LBS">170</weight><location name="POINTMASS" unit="M"><x>4.38</x><y>0</y><z>0</z></location></pointmass>
+   </mass_balance>
+   <ground_reactions>
+      <contact type="BOGEY" name="Nose">
+         <location unit="M"><x>1.87</x><y>0</y><z>-1.28</z></location>
+         <static_friction>.81</static_friction><dynamic_friction>.57</dynamic_friction><rolling_friction>.029</rolling_friction>
+         <spring_coeff unit="LBS/FT">14250.0</spring_coeff><damping_coeff unit="LBS/FT/SEC">1404.4</damping_coeff>
+         <max_steer unit="DEG">20</max_steer><brake_group>NONE</brake_group><retractable>1</retractable>
+      </contact>
+      <contact type="BOGEY" name="Left main">
+         <location unit="M"><x>4.77</x><y>-1.45</y><z>-1.33</z></location>
+         <static_friction>.81</static_friction><dynamic_friction>.57</dynamic_friction><rolling_friction>.029</rolling_friction>
+         <spring_coeff unit="LBS/FT">29640.0</spring_coeff><damping_coeff unit="LBS/FT/SEC">2921.1</damping_coeff>
+         <max_steer unit="DEG">0</max_steer><brake_group>LEFT</brake_group><retractable>1</retractable>
+      </contact>
+      <contact type="BOGEY" name="Right main">
+         <location unit="M"><x>4.77</x><y>1.45</y><z>-1.33</z></location>
+         <static_friction>.81</static_friction><dynamic_friction>.57</dynamic_friction><rolling_friction>.029</rolling_friction>
+         <spring_coeff unit="LBS/FT">29640.0</spring_coeff><damping_coeff unit="LBS/FT/SEC">2921.1</damping_coeff>
+         <max_steer unit="DEG">0</max_steer><brake_group>RIGHT</brake_group><retractable>1</retractable>
+      </contact>
+      <contact type="STRUCTURE" name="Left tip">
+         <location unit="M"><x>7.805</x><y>-5.96</y><z>0.111</z></location>
+         <static_friction>.48</static_friction><dynamic_friction>.39</dynamic_friction>
+         <spring_coeff unit="LBS/FT">45600</spring_coeff><damping_coeff unit="LBS/FT/SEC">1482.0</damping_coeff>
+      </contact>
+      <contact type="STRUCTURE" name="Right tip">
+         <location unit="M"><x>7.805</x><y>5.96</y><z>0.111</z></location>
+         <static_friction>.48</static_friction><dynamic_friction>.39</dynamic_friction>
+         <spring_coeff unit="LBS/FT">45600</spring_coeff><damping_coeff unit="LBS/FT/SEC">1482.0</damping_coeff>
+      </contact>
+      <contact type="STRUCTURE" name="Tail">
+         <location unit="M"><x>8.23</x><y>0</y><z>-0.0020000000000000018</z></location>
+         <static_friction>.48</static_friction><dynamic_friction>.39</dynamic_friction>
+         <spring_coeff unit="LBS/FT">45600</spring_coeff><damping_coeff unit="LBS/FT/SEC">1482.0</damping_coeff>
+      </contact>
+      <contact type="STRUCTURE" name="Belly">
+         <location unit="M"><x>4.38</x><y>0</y><z>-0.48</z></location>
+         <static_friction>.48</static_friction><dynamic_friction>.39</dynamic_friction>
+         <spring_coeff unit="LBS/FT">45600</spring_coeff><damping_coeff unit="LBS/FT/SEC">1482.0</damping_coeff>
+      </contact>
+   </ground_reactions>
+   <propulsion>
+      <engine file="powerplant"><feed>0</feed>
+      <thruster file="direct"><location unit="M"><x>4.95</x><y>0</y><z>0.08</z></location><orient unit="DEG"><roll>0</roll><pitch>0</pitch><yaw>0</yaw></orient></thruster>
+   </engine>
+   <tank type="FUEL" number="0"><location unit="M"><x>4.38</x><y>0</y><z>0</z></location><capacity unit="LBS">1560</capacity><contents unit="LBS">998.40</contents></tank>
+</propulsion>
+<system file="elevons"/>
+<flight_control name="Landing gear and flaps">
+   <channel name="Gear">
+      <kinematic name="Gear transit"><input>gear/gear-cmd-norm</input><traverse><setting><position>0</position><time>0</time></setting><setting><position>1</position><time>4</time></setting></traverse><output>gear/gear-pos-norm</output></kinematic>
+   </channel>
+   <channel name="Landing flaps">
+      <kinematic name="Flap transit"><input>fcs/flap-cmd-norm</input><traverse><setting><position>0</position><time>0</time></setting><setting><position>.5</position><time>1.5</time></setting><setting><position>1</position><time>1.5</time></setting></traverse><output>fcs/flap-pos-norm</output></kinematic></channel>
+   </flight_control>
+   <aerodynamics file="Systems/aero"/>
+</fdm_config>

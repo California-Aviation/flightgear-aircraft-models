@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PropertyList>
+   <path>airframe.ac</path>
+   <animation><type>rotate</type><object-name>Fin rudder.L</object-name><property>fdm/jsbsim/fcs/rudder-pos-norm</property><factor>-24</factor><offset-deg>0</offset-deg><center><x-m>5.31260</x-m><y-m>-1.71540</y-m><z-m>0.12000</z-m></center><axis><x>0.3828</x><y>-0.18782</y><z>1.14</z></axis></animation>
+   <animation><type>rotate</type><object-name>Fin rudder.R</object-name><property>fdm/jsbsim/fcs/rudder-pos-norm</property><factor>-24</factor><offset-deg>0</offset-deg><center><x-m>5.31260</x-m><y-m>1.71540</y-m><z-m>0.12000</z-m></center><axis><x>0.3828</x><y>0.18782</y><z>1.14</z></axis></animation>
+   <animation><type>rotate</type><object-name>Elevon.L</object-name><property>fdm/jsbsim/fcs/left-aileron-pos-norm</property><factor>21</factor><offset-deg>0</offset-deg><center><x-m>5.69580</x-m><y-m>-1.49260</y-m><z-m>0.11500</z-m></center><axis><x>-0.05136</x><y>0.6664</y><z>0.005</z></axis></animation>
+   <animation><type>rotate</type><object-name>Elevon.R</object-name><property>fdm/jsbsim/fcs/right-aileron-pos-norm</property><factor>21</factor><offset-deg>0</offset-deg><center><x-m>5.69580</x-m><y-m>1.49260</y-m><z-m>0.11500</z-m></center><axis><x>0.05136</x><y>0.6664</y><z>-0.005</z></axis></animation>
+   <animation><type>rotate</type><object-name>Lower flap.L</object-name><property>fdm/jsbsim/fcs/elevator-pos-norm</property><factor>21</factor><offset-deg>0</offset-deg><center><x-m>5.76480</x-m><y-m>-0.01200</y-m><z-m>-0.57320</z-m></center><axis><x>-0.0342</x><y>0.828</y><z>-0.0266</z></axis></animation>
+   <animation><type>rotate</type><object-name>Lower flap.R</object-name><property>fdm/jsbsim/fcs/elevator-pos-norm</property><factor>21</factor><offset-deg>0</offset-deg><center><x-m>5.76480</x-m><y-m>0.01200</y-m><z-m>-0.57320</z-m></center><axis><x>0.0342</x><y>0.828</y><z>0.0266</z></axis></animation>
+</PropertyList>

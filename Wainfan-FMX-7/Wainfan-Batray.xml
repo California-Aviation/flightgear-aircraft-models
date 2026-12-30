@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<fdm_config name="Wainfan-Batray" version="2.0" release="ALPHA">
+   <metrics>
+      <wingarea unit="M2">23.0</wingarea><wingspan unit="M">7.04</wingspan><chord unit="M">3.2670</chord>
+      <location name="AERORP" unit="M"><x>2.83</x><y>0</y><z>0</z></location><location name="EYEPOINT" unit="M"><x>2.62</x><y>-0.36</y><z>0.39</z></location><location name="VRP" unit="M"><x>0</x><y>0</y><z>0</z></location>
+   </metrics>
+   <mass_balance>
+      <emptywt unit="LBS">720</emptywt>
+      <ixx unit="SLUG*FT2">577.814</ixx>
+      <iyy unit="SLUG*FT2">666.326</iyy>
+      <izz unit="SLUG*FT2">1244.140</izz>
+      <location name="CG" unit="M"><x>2.83</x><y>0</y><z>0</z></location>
+      <pointmass name="Crew"><weight unit="LBS">170</weight><location name="POINTMASS" unit="M"><x>2.83</x><y>0</y><z>0</z></location></pointmass>
+   </mass_balance>
+   <ground_reactions>
+      <contact type="BOGEY" name="Nose">
+         <location unit="M"><x>0.47</x><y>0</y><z>-0.92</z></location>
+         <static_friction>.81</static_friction><dynamic_friction>.57</dynamic_friction><rolling_friction>.029</rolling_friction>
+         <spring_coeff unit="LBS/FT">2750.0</spring_coeff><damping_coeff unit="LBS/FT/SEC">209.9</damping_coeff>
+         <max_steer unit="DEG">20</max_steer><brake_group>NONE</brake_group><retractable>0</retractable>
+      </contact>
+      <contact type="BOGEY" name="Left main">
+         <location unit="M"><x>3.54</x><y>-1.12</y><z>-0.93</z></location>
+         <static_friction>.81</static_friction><dynamic_friction>.57</dynamic_friction><rolling_friction>.029</rolling_friction>
+         <spring_coeff unit="LBS/FT">5720.0</spring_coeff><damping_coeff unit="LBS/FT/SEC">436.7</damping_coeff>
+         <max_steer unit="DEG">0</max_steer><brake_group>LEFT</brake_group><retractable>0</retractable>
+      </contact>
+      <contact type="BOGEY" name="Right main">
+         <location unit="M"><x>3.54</x><y>1.12</y><z>-0.93</z></location>
+         <static_friction>.81</static_friction><dynamic_friction>.57</dynamic_friction><rolling_friction>.029</rolling_friction>
+         <spring_coeff unit="LBS/FT">5720.0</spring_coeff><damping_coeff unit="LBS/FT/SEC">436.7</damping_coeff>
+         <max_steer unit="DEG">0</max_steer><brake_group>RIGHT</brake_group><retractable>0</retractable>
+      </contact>
+      <contact type="STRUCTURE" name="Left tip">
+         <location unit="M"><x>5.75</x><y>-3.52</y><z>-0.6</z></location>
+         <static_friction>.48</static_friction><dynamic_friction>.39</dynamic_friction>
+         <spring_coeff unit="LBS/FT">5280</spring_coeff><damping_coeff unit="LBS/FT/SEC">171.6</damping_coeff>
+      </contact>
+      <contact type="STRUCTURE" name="Right tip">
+         <location unit="M"><x>5.75</x><y>3.52</y><z>-0.6</z></location>
+         <static_friction>.48</static_friction><dynamic_friction>.39</dynamic_friction>
+         <spring_coeff unit="LBS/FT">5280</spring_coeff><damping_coeff unit="LBS/FT/SEC">171.6</damping_coeff>
+      </contact>
+      <contact type="STRUCTURE" name="Tail">
+         <location unit="M"><x>5.66</x><y>0</y><z>-0.6</z></location>
+         <static_friction>.48</static_friction><dynamic_friction>.39</dynamic_friction>
+         <spring_coeff unit="LBS/FT">5280</spring_coeff><damping_coeff unit="LBS/FT/SEC">171.6</damping_coeff>
+      </contact>
+      <contact type="STRUCTURE" name="Belly">
+         <location unit="M"><x>2.55</x><y>0</y><z>-0.6</z></location>
+         <static_friction>.48</static_friction><dynamic_friction>.39</dynamic_friction>
+         <spring_coeff unit="LBS/FT">5280</spring_coeff><damping_coeff unit="LBS/FT/SEC">171.6</damping_coeff>
+      </contact>
+   </ground_reactions>
+   <propulsion>
+      <engine file="powerplant"><feed>0</feed>
+      <thruster file="propeller"><location unit="M"><x>-0.13</x><y>0</y><z>0</z></location><orient unit="DEG"><roll>0</roll><pitch>0</pitch><yaw>0</yaw></orient></thruster>
+   </engine>
+   <tank type="FUEL" number="0"><location unit="M"><x>2.83</x><y>0</y><z>0</z></location><capacity unit="LBS">120</capacity><contents unit="LBS">76.80</contents></tank>
+</propulsion>
+<system file="elevons"/>
+<aerodynamics file="Systems/aero"/>
+</fdm_config>

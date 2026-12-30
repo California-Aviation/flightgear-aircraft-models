@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PropertyList>
+   <fx>
+      <engine>
+         <name>Engine 1</name><mode>looped</mode><path>Sounds/engine-prop.wav</path>
+         <property>engines/engine[0]/running</property>
+         <volume><property>engines/engine[0]/rpm</property><factor>0.00018</factor><min>.10</min><max>.40</max></volume>
+         <pitch><property>engines/engine[0]/rpm</property><factor>0.00052</factor><min>.40</min><max>1.25</max></pitch>
+      </engine>
+      <starter>
+         <name>Starter</name><mode>looped</mode><path>Sounds/cranking.wav</path>
+         <property>engines/engine[0]/cranking</property><volume><factor>.44</factor></volume>
+      </starter>
+   </fx>
+</PropertyList>

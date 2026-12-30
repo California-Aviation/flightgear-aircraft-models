@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<fdm_config name="NASA-M2-F1" version="2.0" release="ALPHA">
+   <metrics>
+      <wingarea unit="FT2">152.4</wingarea>
+      <wingspan unit="FT">14.17</wingspan>
+      <chord unit="FT">10.75512</chord>
+      <location name="AERORP" unit="M"><x>3.34000</x><y>0.00000</y><z>-0.22000</z></location>
+      <location name="EYEPOINT" unit="M"><x>2.35000</x><y>0.00000</y><z>0.54000</z></location>
+      <location name="VRP" unit="M"><x>0.00000</x><y>0.00000</y><z>0.00000</z></location>
+   </metrics>
+   <mass_balance>
+      <ixx unit="SLUG*FT2">702.08091</ixx>
+      <iyy unit="SLUG*FT2">895.13272</iyy>
+      <izz unit="SLUG*FT2">1050.53770</izz>
+      <emptywt unit="LBS">1250</emptywt>
+      <location name="CG" unit="M"><x>3.34000</x><y>0.00000</y><z>-0.22000</z></location>
+   </mass_balance>
+   <ground_reactions>
+      <contact type="BOGEY" name="Nose">
+         <location unit="M"><x>1.45000</x><y>0.00000</y><z>-0.94000</z></location>
+         <static_friction>.76</static_friction><dynamic_friction>.55</dynamic_friction>
+         <rolling_friction>0.031</rolling_friction>
+         <spring_coeff unit="LBS/FT">1025.000</spring_coeff>
+         <damping_coeff unit="LBS/FT/SEC">100.000</damping_coeff>
+         <max_steer unit="DEG">24</max_steer><brake_group>NONE</brake_group><retractable>0</retractable>
+      </contact>
+      <contact type="BOGEY" name="Left">
+         <location unit="M"><x>4.13000</x><y>-1.14000</y><z>-0.94000</z></location>
+         <static_friction>.76</static_friction><dynamic_friction>.55</dynamic_friction>
+         <rolling_friction>0.031</rolling_friction>
+         <spring_coeff unit="LBS/FT">2125.000</spring_coeff>
+         <damping_coeff unit="LBS/FT/SEC">162.500</damping_coeff>
+         <max_steer unit="DEG">0</max_steer><brake_group>LEFT</brake_group><retractable>0</retractable>
+      </contact>
+      <contact type="BOGEY" name="Right">
+         <location unit="M"><x>4.13000</x><y>1.14000</y><z>-0.94000</z></location>
+         <static_friction>.76</static_friction><dynamic_friction>.55</dynamic_friction>
+         <rolling_friction>0.031</rolling_friction>
+         <spring_coeff unit="LBS/FT">2125.000</spring_coeff>
+         <damping_coeff unit="LBS/FT/SEC">162.500</damping_coeff>
+         <max_steer unit="DEG">0</max_steer><brake_group>RIGHT</brake_group><retractable>0</retractable>
+      </contact>
+      <contact type="STRUCTURE" name="Aft belly">
+         <location unit="M"><x>5.66928</x><y>0.00000</y><z>-0.78000</z></location>
+         <static_friction>.55</static_friction><dynamic_friction>.5</dynamic_friction>
+         <spring_coeff unit="LBS/FT">3750.000</spring_coeff><damping_coeff unit="LBS/FT/SEC">275.000</damping_coeff>
+      </contact>
+      <contact type="STRUCTURE" name="Nose belly">
+         <location unit="M"><x>0.91440</x><y>0.00000</y><z>-0.12000</z></location>
+         <static_friction>.55</static_friction><dynamic_friction>.5</dynamic_friction>
+         <spring_coeff unit="LBS/FT">3750.000</spring_coeff><damping_coeff unit="LBS/FT/SEC">275.000</damping_coeff>
+      </contact>
+   </ground_reactions>
+   <flight_control name="Lifting body controls">
+      <channel name="Control surfaces">
+         <summer name="Pitch"><input>fcs/elevator-cmd-norm</input><input>fcs/pitch-trim-cmd-norm</input><clipto><min>-1</min><max>1</max></clipto><output>fcs/elevator-pos-norm</output></summer>
+         <summer name="Roll"><input>fcs/aileron-cmd-norm</input><input>fcs/roll-trim-cmd-norm</input><clipto><min>-1</min><max>1</max></clipto><output>fcs/roll-pos-norm</output></summer>
+         <summer name="Yaw"><input>fcs/rudder-cmd-norm</input><input>fcs/yaw-trim-cmd-norm</input><clipto><min>-1</min><max>1</max></clipto><output>fcs/rudder-pos-norm</output></summer>
+         <summer name="Left elevon"><input>fcs/elevator-pos-norm</input><input>fcs/roll-pos-norm</input><clipto><min>-1</min><max>1</max></clipto><output>fcs/left-aileron-pos-norm</output></summer>
+         <summer name="Right elevon"><input>fcs/elevator-pos-norm</input><input>-fcs/roll-pos-norm</input><clipto><min>-1</min><max>1</max></clipto><output>fcs/right-aileron-pos-norm</output></summer>
+      </channel>
+   </flight_control>
+   <aerodynamics>
+      <function name="aero/body-cl">
+         <table><independentVar lookup="row">aero/alpha-deg</independentVar><tableData>
+         -90.000  0.00000
+         -35.000 -0.50000
+         -18.000 -0.28510
+           0.000  0.14600
+          12.000  0.43340
+          24.000  0.66500
+          35.000  0.57855
+          60.000  0.36575
+          90.000  0.00000
+      </tableData></table>
+   </function>
+   <axis name="LIFT">
+      <function name="aero/liftingbody/lift">
+         <product><property>aero/qbar-psf</property><property>metrics/Sw-sqft</property><sum><property>aero/body-cl</property><product><value>0.070000</value><property>fcs/elevator-pos-norm</property></product></sum></product>
+      </function>
+   </axis>
+   <axis name="DRAG">
+      <function name="aero/liftingbody/drag">
+         <product><property>aero/qbar-psf</property><property>metrics/Sw-sqft</property><sum><table><independentVar lookup="row">aero/alpha-deg</independentVar><tableData>
+         -90.000  1.30000
+         -40.000  0.57000
+         -18.000  0.24000
+          -8.000  0.08800
+          -4.000  0.07900
+           0.000  0.08800
+           4.400  0.09400
+           7.500  0.11200
+          10.000  0.13100
+          14.600  0.17000
+          18.000  0.21800
+          22.000  0.26600
+          24.000  0.30000
+          35.000  0.44000
+          60.000  0.79000
+          90.000  1.30000
+      </tableData></table></sum></product>
+   </function>
+</axis>
+<axis name="SIDE">
+   <function name="aero/liftingbody/side">
+      <product><property>aero/qbar-psf</property><property>metrics/Sw-sqft</property><sum><product><value>-0.420000</value><property>aero/beta-rad</property></product><product><value>0.045000</value><property>fcs/rudder-pos-norm</property></product></sum></product>
+   </function>
+</axis>
+<axis name="PITCH">
+   <function name="aero/liftingbody/pitch">
+      <product><property>aero/qbar-psf</property><property>metrics/Sw-sqft</property><property>metrics/cbarw-ft</property><sum><value>0.042028</value><product><value>-0.430000</value><property>aero/alpha-rad</property></product><product><value>-0.145000</value><property>fcs/elevator-pos-norm</property></product><product><value>-2.550000</value><property>aero/ci2vel</property><property>velocities/q-aero-rad_sec</property></product></sum></product>
+   </function>
+</axis>
+<axis name="ROLL">
+   <function name="aero/liftingbody/roll">
+      <product><property>aero/qbar-psf</property><property>metrics/Sw-sqft</property><property>metrics/bw-ft</property><sum><product><value>-0.090000</value><property>aero/beta-rad</property></product><product><value>-0.390000</value><property>aero/bi2vel</property><property>velocities/p-aero-rad_sec</property></product><product><value>0.047000</value><property>fcs/roll-pos-norm</property></product></sum></product>
+   </function>
+</axis>
+<axis name="YAW">
+   <function name="aero/liftingbody/yaw">
+      <product><property>aero/qbar-psf</property><property>metrics/Sw-sqft</property><property>metrics/bw-ft</property><sum><product><value>0.095000</value><property>aero/beta-rad</property></product><product><value>-0.230000</value><property>aero/bi2vel</property><property>velocities/r-aero-rad_sec</property></product><product><value>-0.028000</value><property>fcs/rudder-pos-norm</property></product><product><value>-0.013000</value><property>fcs/roll-pos-norm</property></product></sum></product>
+   </function>
+</axis>
+</aerodynamics>
+</fdm_config>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+
+<PropertyList>
+
+  <path>indlight.ac</path>
+
+  <animation>
+    <object-name>socket</object-name>
+    <object-name>lamp</object-name>
+    <object-name>lampON</object-name>
+
+  </animation>
+
+  <animation>
+    <type>noshadow</type>
+    <object-name>socket</object-name>
+  </animation>
+
+  <animation>
+    <type>material</type>
+    <object-name>lamp</object-name>
+    <condition>
+      <property>/controls/electric/battery-switch</property>
+    </condition>
+    <emission>
+      <factor-prop>controls/lighting/instruments-norm</factor-prop>
+      <red>   0.05 </red>
+      <green> 0.05 </green>
+      <blue>  0.05 </blue>
+    </emission>
+  </animation>
+
+  <animation>
+    <type>material</type>
+    <object-name>lampON</object-name>
+    <condition>
+      <property>/controls/electric/battery-switch</property>
+    </condition>
+    <emission>
+      <factor-prop>controls/lighting/instruments-norm</factor-prop>
+      <emission>
+        <red>   2.000 </red>
+        <green> 0.025 </green>
+        <blue>  0.025 </blue>
+      </emission>
+    </emission>
+  </animation>
+
+  <animation>
+    <type>select</type>
+    <object-name>lampON</object-name>
+    <condition>
+      <less-than>
+        <property>consumables/fuel/tank[1]/level-kg</property>
+        <value>99</value>
+      </less-than>
+    </condition>
+  </animation>
+
+</PropertyList>

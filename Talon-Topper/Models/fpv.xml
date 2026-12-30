@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PropertyList>
+   <name>Talon Topper FPV</name>
+   <enable3d>false</enable3d>
+   <label><x>0</x><y>0</y><format>+</format></label>
+   <label><x>0</x><y>-206</y><format>TALON TOPPER  |  FPV</format></label>
+   <label><x>-215</x><y>140</y><format>IAS %3.0f KT</format><input><property>/velocities/airspeed-kt</property><factor>1</factor></input></label>
+   <label><x>215</x><y>140</y><format>ALT %5.0f FT</format><input><property>/position/altitude-ft</property><factor>1</factor></input></label>
+   <label><x>215</x><y>116</y><format>AGL %5.0f FT</format><input><property>/position/altitude-agl-ft</property><factor>1</factor></input></label>
+   <label><x>215</x><y>92</y><format>V/S %+5.0f FPM</format><input><property>/velocities/vertical-speed-fps</property><factor>60</factor></input></label>
+   <label><x>0</x><y>198</y><format>HDG %03.0f DEG</format><input><property>/orientation/heading-deg</property><factor>1</factor></input></label>
+   <label><x>-205</x><y>-174</y><format>PITCH %+3.0f DEG</format><input><property>/orientation/pitch-deg</property><factor>1</factor></input></label>
+   <label><x>205</x><y>-174</y><format>BANK %+3.0f DEG</format><input><property>/orientation/roll-deg</property><factor>1</factor></input></label>
+</PropertyList>

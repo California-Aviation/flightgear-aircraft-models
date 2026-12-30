@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PropertyList>
+   <fx>
+      <engine>
+         <name>CA 912 engine surrogate</name><mode>looped</mode>
+         <path>Aircraft/c172p/Sounds/engine.wav</path>
+         <property>/engines/engine[0]/running</property>
+         <volume><property>/engines/engine[0]/rpm</property><factor>.00012</factor><min>.12</min><max>.60</max></volume>
+         <pitch><property>/engines/engine[0]/rpm</property><factor>.00022</factor><min>.38</min><max>1.27</max></pitch>
+      </engine>
+      <starter>
+         <name>Starter</name><mode>looped</mode><path>Aircraft/c172p/Sounds/engine-crank.wav</path>
+         <property>/engines/engine[0]/cranking</property><volume><factor>.4</factor></volume>
+      </starter>
+   </fx>
+</PropertyList>

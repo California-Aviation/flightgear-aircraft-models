@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+
+<PropertyList>
+
+  <cannon>
+    <model>Aircraft/Horten-Ho-IX/Models/Effects/Weapons/guns/12mm/apibullet-tracer.xml</model>
+    <!-- <trigger>controls/armament/trigger</trigger> -->
+    <trigger>sim/multiplay/generic/int[10]</trigger>
+    <speed>3363.0</speed>
+    <cd>0.193</cd>
+    <weight>0.9369635</weight>
+    <eda>0.007609</eda>
+    <fuse-range>0</fuse-range>
+    <life>30</life>
+    <expiry>true</expiry>
+    <repeat>true</repeat>
+    <delay>0.03</delay>
+    <count>500</count> <!-- -1 infini -->
+    <wind>false</wind>
+    <collision>true</collision>
+    <collision-report>sim/ai/aircraft/collision/gun</collision-report>
+    <impact>true</impact>
+    <impact-report>sim/ai/aircraft/impact/bullet</impact-report>
+    <submodel-path>Aircraft/Horten-Ho-IX/Models/Effects/Weapons/guns/12mm/submodel.xml</submodel-path>
+    <animation>
+      <enable-hot type="bool">false</enable-hot>
+      <attach>world</attach>
+      <placer>
+        <type>point</type>
+      </placer>
+    </animation>
+  </cannon>
+
+  <!-- Gun -->
+  <submodel>
+    <name>cannon left</name>
+    <model         alias="../../cannon/model"/>
+    <trigger       alias="../../cannon/trigger"/>
+    <speed         alias="../../cannon/speed"/>
+    <cd            alias="../../cannon/cd"/>
+    <eda           alias="../../cannon/eda"/>
+    <fuse-range    alias="../../cannon/fuse-range"/>
+    <weight        alias="../../cannon/weight"/>
+    <life          alias="../../cannon/life"/>
+    <repeat        alias="../../cannon/repeat"/>
+    <delay         alias="../../cannon/delay"/>
+    <count         alias="../../cannon/count"/>
+    <wind          alias="../../cannon/wind"/>
+    <expiry        alias="../../cannon/expiry"/>
+    <collision     alias="../../cannon/collision"/>
+    <impact        alias="../../cannon/impact"/>
+    <submodel-path alias="../../cannon/submodel-path"/>
+    <animation     alias="../../cannon/animation"/>
+    <offsets>
+      <x-m> -3.364 </x-m>
+      <y-m> -1.095 </y-m>
+      <z-m>  0.500 </z-m>
+    </offsets>
+  </submodel>
+
+  <submodel>
+    <name>cannon right</name>
+    <model         alias="../../cannon/model"/>
+    <trigger       alias="../../cannon/trigger"/>
+    <speed         alias="../../cannon/speed"/>
+    <cd            alias="../../cannon/cd"/>
+    <eda           alias="../../cannon/eda"/>
+    <fuse-range    alias="../../cannon/fuse-range"/>
+    <weight        alias="../../cannon/weight"/>
+    <life          alias="../../cannon/life"/>
+    <repeat        alias="../../cannon/repeat"/>
+    <delay         alias="../../cannon/delay"/>
+    <count         alias="../../cannon/count"/>
+    <wind          alias="../../cannon/wind"/>
+    <expiry        alias="../../cannon/expiry"/>
+    <collision     alias="../../cannon/collision"/>
+    <impact        alias="../../cannon/impact"/>
+    <submodel-path alias="../../cannon/submodel-path"/>
+    <animation     alias="../../cannon/animation"/>
+    <offsets>
+      <x-m> -3.364 </x-m>
+      <y-m>  1.095 </y-m>
+      <z-m>  0.500 </z-m>
+    </offsets>
+  </submodel>
+
+</PropertyList>

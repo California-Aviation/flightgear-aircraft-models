@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+
+<PropertyList>
+
+  <!-- Left -->
+  <model>
+    <path>fire.xml</path>
+    <condition>
+      <!-- <property>controls/armament/trigger</property> -->
+      <property>sim/multiplay/generic/int[10]</property>
+    </condition>
+    <offsets>
+      <x-m> -3.324 </x-m>
+      <y-m> -1.095 </y-m>
+      <z-m>  0.500 </z-m>
+      <heading-deg> 180 </heading-deg>
+    </offsets>
+  </model>
+
+  <!-- Right -->
+  <model>
+    <path>fire.xml</path>
+    <condition>
+      <!-- <property>controls/armament/trigger</property> -->
+      <property>sim/multiplay/generic/int[10]</property>
+    </condition>
+    <offsets>
+      <x-m> -3.324 </x-m>
+      <y-m>  1.095 </y-m>
+      <z-m>  0.500 </z-m>
+      <heading-deg> 180 </heading-deg>
+    </offsets>
+  </model>
+
+</PropertyList>

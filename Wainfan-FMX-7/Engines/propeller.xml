@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Estimated fixed-pitch propeller curves. J is advance ratio. -->
+<propeller name="Estimated direct-drive fixed-pitch" version="1.1">
+   <ixx unit="SLUG*FT2">0.19</ixx>
+   <diameter unit="IN">64</diameter>
+   <numblades>2</numblades>
+   <gearratio>1</gearratio>
+   <minpitch>15</minpitch><maxpitch>15</maxpitch>
+   <table name="C_THRUST" type="internal">
+      <tableData>
+         0.00   0.089
+         0.20   0.086
+         0.40   0.076
+         0.60   0.048
+         0.80   0.029
+         1.00   0.010
+         1.10   0.000
+         1.30  -0.019
+         2.00  -0.060
+      </tableData>
+   </table>
+   <table name="C_POWER" type="internal">
+      <tableData>
+         0.00   0.043
+         0.20   0.040
+         0.40   0.038
+         0.60   0.045
+         0.80   0.045
+         1.00   0.026
+         1.10   0.016
+         1.30  -0.005
+         2.00  -0.055
+      </tableData>
+   </table>
+</propeller>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+
+<PropertyList>
+
+  <title>Mooney M20F</title>
+  <line>______________________________________________</line>
+  <key>
+    <name>Shift+C (C)</name>
+    <desc>Toggle cowl flaps open/closed</desc>
+  </key>
+  <key>
+    <name>d</name>
+    <desc>Open/Close crew door</desc>
+  </key>
+  <key>
+    <name>l</name>
+    <desc>On/Off Landing light</desc>
+  </key>
+  <key>
+    <name>q</name>
+    <desc>Quick P.A. On / Off</desc>
+  </key>
+  <key>
+    <name>shift+q (Q)</name>
+    <desc>Reset view</desc>
+  </key>
+
+</PropertyList>

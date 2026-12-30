@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+
+<PropertyList>
+
+  <title>Horten Ho IX / Gotha Go 229</title>
+  <line>______________________________________________</line>
+  <key>
+    <name>d</name>
+    <desc>Canopy</desc>
+  </key>
+  <key>
+    <name>r</name>
+    <desc>Masterarm ON/OFF</desc>
+  </key>
+  <key>
+    <name>e</name>
+    <desc>MK</desc>
+  </key>
+  <key>
+    <name>shift+q (Q)</name>
+    <desc>Reset view</desc>
+  </key>
+  <text>Choose your section
+
+    The special keys have been replaced by the usual official keys. The flight model is more stable.
+  </text>
+  <text-1>
+    <![CDATA[
+      A flying wing has no such stability like aircraft's with empennage!
+      If you want to use Rudder you choose small spoiler at the wing tips.
+      When you use them too hasty, you may lose control! (specially at lowspeed)
+      Thats also the fact with nearly every fast/powerfull maneuvers !
+
+      This Plane dont likes hasty movements.... be gentle ;)
+
+      The FDM is enhanced with orig. datas !
+      You just need some practice and it'll work. Startup is already done,
+      brakes are on, if you have to abort the takeoff hit the red button!
+    ]]>
+  </text-1>
+  <text-2>
+    <![CDATA[
+      1. Increase throttle till 10.000rpm
+      2. Wait till exhaust temp reach 700 degr C (red mark)
+      3. Full power till exhaust temp has reached 900 degr C
+         (advanced airmens and womens can go further here
+         with point 5 in the next step )
+    ]]>
+  </text-2>
+  <text-3>
+    <![CDATA[
+      speed: ~95knts
+      1. Flaps at step 1
+         (high grossweight: step 2/ nearly empty: no flaps)
+      2. Full Elevator !
+      3. No Aileron, No Rudder, before Wheels come off
+         make sure both are centered!!
+      4. Before you release parking brake now....
+         remind ur self to use brakes rather than rudder.....
+      5. Release parking brake
+      6. hold pitch (10-11 degr)
+    ]]>
+  </text-3>
+  <text-4>
+    <![CDATA[
+      speed: 93-100knts
+              (~120knts  5nm out)
+              (~250knts 12nm out)
+
+      1. Airbrake + Full flaps
+      2. Increase pitch to 10 degr before touchdown
+      3. (There has a braking chute to come)
+      4. bit tricky, for the begin try
+         200knts 12nm out
+    ]]>
+  </text-4>
+  <text-5>
+    <![CDATA[
+      ...now you can use ur rudder^^
+
+      Performance:
+
+          Maximum speed:     977 km/h (607 mph) @12km(39kft)
+          Service ceiling:  16,000 m (52,000 ft)
+          Rate of climb:           22 m/s (4,330 ft/min)
+          Wing loading:      137.7 kg/m² (28.2 lb/ft²)
+          Thrust/weight:         0.26
+
+                                         still under construction.....
+    ]]>
+  </text-5>
+
+</PropertyList>

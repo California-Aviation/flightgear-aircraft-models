@@ -1,0 +1,54 @@
+<?xml version="1.0"?>
+<PropertyList>
+   <path>fmx4.ac</path>
+   <model>
+      <path>Aircraft/Instruments-3d/asi/asi.xml</path>
+      <offsets><x-m>-1.18</x-m><y-m>-.13</y-m><z-m>.20</z-m></offsets>
+   </model>
+   <model>
+      <path>Aircraft/Instruments-3d/alt/alt.xml</path>
+      <offsets><x-m>-1.18</x-m><y-m>0</y-m><z-m>.20</z-m></offsets>
+   </model>
+   <model>
+      <path>Aircraft/Instruments-3d/vsi/vsi.xml</path>
+      <offsets><x-m>-1.18</x-m><y-m>.13</y-m><z-m>.20</z-m></offsets>
+   </model>
+   <animation>
+      <type>rotate</type><object-name>Elevon L</object-name>
+      <property>surface-positions/left-aileron-pos-norm</property><factor>24</factor>
+      <center><x-m>3.12</x-m><y-m>0</y-m><z-m>-.08</z-m></center>
+      <axis><x>0</x><y>1</y><z>0</z></axis>
+   </animation>
+   <animation>
+      <type>rotate</type><object-name>Elevon R</object-name>
+      <property>surface-positions/right-aileron-pos-norm</property><factor>24</factor>
+      <center><x-m>3.12</x-m><y-m>0</y-m><z-m>-.08</z-m></center>
+      <axis><x>0</x><y>1</y><z>0</z></axis>
+   </animation>
+   <animation>
+      <type>rotate</type><object-name>Rudder L</object-name>
+      <property>surface-positions/rudder-pos-norm</property><factor>-22</factor>
+      <center><x-m>3.15</x-m><y-m>-2.27</y-m><z-m>-.10</z-m></center>
+      <axis><x>.16</x><y>-.02</y><z>.80</z></axis>
+   </animation>
+   <animation>
+      <type>rotate</type><object-name>Rudder R</object-name>
+      <property>surface-positions/rudder-pos-norm</property><factor>-22</factor>
+      <center><x-m>3.15</x-m><y-m>2.27</y-m><z-m>-.10</z-m></center>
+      <axis><x>.16</x><y>.02</y><z>.80</z></axis>
+   </animation>
+   <animation>
+      <type>spin</type><object-name>Propeller</object-name>
+      <property>engines/engine[0]/rpm</property><factor>.3876</factor>
+      <center><x-m>-2.264</x-m><y-m>0</y-m><z-m>.04</z-m></center>
+      <axis><x>1</x><y>0</y><z>0</z></axis>
+   </animation>
+   <animation>
+      <type>select</type><object-name>Propeller</object-name>
+      <condition><not><greater-than><property>engines/engine[0]/rpm</property><value>1200</value></greater-than></not></condition>
+   </animation>
+   <animation>
+      <type>select</type><object-name>Propeller disc</object-name>
+      <condition><greater-than><property>engines/engine[0]/rpm</property><value>1200</value></greater-than></condition>
+   </animation>
+</PropertyList>

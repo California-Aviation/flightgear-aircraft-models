@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<piston_engine name="Jabiru 3300">
+   <displacement unit="IN3">202</displacement><bore unit="IN">3.83</bore><stroke unit="IN">2.91</stroke>
+   <cylinders>6</cylinders><maxhp>120</maxhp><cycles>4</cycles><idlerpm>720</idlerpm><maxrpm>3300</maxrpm>
+   <minmp unit="INHG">10</minmp><minthrottle>.11</minthrottle><maxthrottle>1</maxthrottle>
+   <starter-torque>84.0</starter-torque>
+   <static-friction unit="HP">1.1</static-friction>
+</piston_engine>

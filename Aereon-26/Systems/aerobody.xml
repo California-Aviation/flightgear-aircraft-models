@@ -1,0 +1,105 @@
+<?xml version="1.0"?>
+<aerodynamics>
+   <!-- Estimates for a low-aspect-ratio lifting body, including a broad high-alpha peak. -->
+   <function name="aero/aereon-cl"><sum>
+      <table>
+         <independentVar lookup="row">aero/alpha-deg</independentVar>
+         <tableData>
+            -90    0
+            -45  -.55
+            -23  -.72
+             -9  -.27
+              0   .045
+              6   .25
+             12   .46
+             18   .68
+             24   .83
+             31   .89
+             40   .79
+             60   .49
+             90    0
+         </tableData>
+      </table>
+      <product><value>.055</value><property>fcs/pitch-fraction</property></product>
+   </sum></function>
+   <axis name="LIFT">
+      <function name="aero/force/Lift"><product>
+         <property>aero/qbar-psf</property><property>metrics/Sw-sqft</property><property>aero/aereon-cl</property>
+      </product></function>
+   </axis>
+   <axis name="DRAG">
+      <!-- Estimated drag area (ft²) of both rudders at 25 deg outward. -->
+      <function name="aero/force/RudderAirbrake"><product>
+         <property>aero/qbar-psf</property><value>2.75</value>
+         <pow>
+            <product><value>.5</value><sum>
+               <property>fcs/left-rudder-pos-norm</property><property>fcs/right-rudder-pos-norm</property>
+            </sum></product>
+            <value>2</value>
+         </pow>
+      </product></function>
+      <function name="aero/force/Drag"><product>
+         <property>aero/qbar-psf</property><property>metrics/Sw-sqft</property>
+         <sum>
+            <value>.032</value>
+            <product>
+               <table>
+                  <independentVar lookup="row">position/h-agl-ft</independentVar>
+                  <tableData>
+                       0   .17
+                       5   .22
+                      12   .27
+                      25   .32
+                      45   .35
+                  </tableData>
+               </table>
+               <pow><property>aero/aereon-cl</property><value>2</value></pow>
+            </product>
+            <product><value>.22</value><pow><property>aero/alpha-rad</property><value>2</value></pow></product>
+            <product><value>.33</value><pow><property>aero/beta-rad</property><value>2</value></pow></product>
+         </sum>
+      </product></function>
+   </axis>
+   <axis name="SIDE">
+      <function name="aero/force/Side"><product>
+         <property>aero/qbar-psf</property><property>metrics/Sw-sqft</property>
+         <sum>
+            <product><value>-.43</value><property>aero/beta-rad</property></product>
+            <product><value>.057</value><property>fcs/rudder-pos-norm</property></product>
+         </sum>
+      </product></function>
+   </axis>
+   <axis name="PITCH">
+      <function name="aero/moment/Pitch"><product>
+         <property>aero/qbar-psf</property><property>metrics/Sw-sqft</property><property>metrics/cbarw-ft</property>
+         <sum>
+            <value>.026</value>
+            <product><value>-.36</value><property>aero/alpha-rad</property></product>
+            <product><value>-.132</value><property>fcs/pitch-fraction</property></product>
+            <product><value>-3.6</value><property>aero/ci2vel</property><property>velocities/q-aero-rad_sec</property></product>
+         </sum>
+      </product></function>
+   </axis>
+   <axis name="ROLL">
+      <function name="aero/moment/Roll"><product>
+         <property>aero/qbar-psf</property><property>metrics/Sw-sqft</property><property>metrics/bw-ft</property>
+         <sum>
+            <product><value>-.038</value><property>aero/beta-rad</property></product>
+            <product><value>-.36</value><property>aero/bi2vel</property><property>velocities/p-aero-rad_sec</property></product>
+            <product><value>.055</value><property>aero/bi2vel</property><property>velocities/r-aero-rad_sec</property></product>
+            <product><value>.037</value><property>fcs/roll-fraction</property></product>
+         </sum>
+      </product></function>
+   </axis>
+   <axis name="YAW">
+      <function name="aero/moment/Yaw"><product>
+         <property>aero/qbar-psf</property><property>metrics/Sw-sqft</property><property>metrics/bw-ft</property>
+         <sum>
+            <product><value>.086</value><property>aero/beta-rad</property></product>
+            <product><value>-.22</value><property>aero/bi2vel</property><property>velocities/r-aero-rad_sec</property></product>
+            <product><value>-.028</value><property>fcs/rudder-pos-norm</property></product>
+            <product><value>-.008</value><property>fcs/roll-fraction</property></product>
+         </sum>
+      </product></function>
+   </axis>
+</aerodynamics>

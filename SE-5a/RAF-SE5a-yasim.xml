@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<airplane mass-lbs="1400" mtow-lbs="1988" version="2018.1">
+   <approach speed-kt="55" aoa="5" fuel="0.35">
+      <control-setting axis="/controls/engines/engine[0]/throttle" value="0.21"/>
+      <control-setting axis="/controls/engines/engine[0]/magnetos" value="3"/>
+      <control-setting axis="/controls/engines/engine[0]/mixture" value="1"/>
+      <solve-weight idx="0" weight-lbs="170"/>
+   </approach>
+   <cruise speed-kt="96" alt-ft="4500" fuel="0.64">
+      <control-setting axis="/controls/engines/engine[0]/throttle" value="0.72"/>
+      <control-setting axis="/controls/engines/engine[0]/magnetos" value="3"/>
+      <control-setting axis="/controls/engines/engine[0]/mixture" value="1"/>
+      <solve-weight idx="0" weight-lbs="170"/>
+   </cruise>
+   <cockpit x="-2.57000" y="0.00000" z="0.88000"/>
+   <fuselage ax="0" ay="0" az="0" bx="-6.06" by="0" bz="0.11" width="0.780" taper=".19" midpoint=".44"/>
+   <weight x="-2.57000" y="0.00000" z="0.49000" mass-prop="/sim/weight[0]/weight-lb"/>
+   <tank x="-1.66000" y="0.00000" z="-0.13000" capacity-lbs="218"/>
+   <ballast x="-0.92000" y="0.00000" z="-0.11000" mass-lbs="72"/>
+   <wing x="-1.82000" y="0.00000" z="0.88000" chord="1.54316" length="4.07108" taper="0.90541" sweep="-0.1411" dihedral="4.2260" incidence="2.7" camber="0.18">
+      <stall aoa="15" width="5" peak="1.5"/>
+      <flap1 start="0.57" end=".97" lift="1.38" drag="1.23"/>
+      <control-input axis="/controls/flight/aileron" control="FLAP1" split="1"/>
+      <control-input axis="/controls/flight/aileron-trim" control="FLAP1" split="1"/>
+      <control-output control="FLAP1" side="left" prop="/surface-positions/left-aileron-pos-norm"/>
+      <control-output control="FLAP1" side="right" prop="/surface-positions/right-aileron-pos-norm"/>
+   </wing>
+   <mstab x="-1.93500" y="-0.30000" z="-0.33000" chord="1.51220" length="3.66320" taper="0.87586" sweep="-0.3139" dihedral="4.8546" incidence="2.7" camber="0.18">
+      <stall aoa="15" width="5" peak="1.5"/>
+      <flap1 start="0.57" end=".97" lift="1.38" drag="1.23"/>
+      <control-input axis="/controls/flight/aileron" control="FLAP1" split="1"/>
+      <control-input axis="/controls/flight/aileron-trim" control="FLAP1" split="1"/>
+   </mstab>
+   <hstab x="-5.55000" y="0.00000" z="0.15000" chord="1.14540" length="1.35138" taper="0.51000" sweep="7.4405" dihedral="0.0000" incidence="0" camber="0">
+      <stall aoa="16" width="5" peak="1.5"/>
+      <flap0 start=".12" end=".98" lift="2.1" drag="1.24"/>
+      <control-input axis="/controls/flight/elevator" control="FLAP0"/>
+      <control-input axis="/controls/flight/elevator-trim" control="FLAP0"/>
+      <control-output control="FLAP0" prop="/surface-positions/elevator-pos-norm"/>
+   </hstab>
+   <vstab x="-5.90500" y="0.00000" z="0.10000" chord="1.15881" length="0.85739" taper="0.25263" sweep="14.5225" dihedral="90.0000" incidence="0" camber="0">
+      <stall aoa="16" width="5" peak="1.5"/>
+      <flap0 start=".09" end=".96" lift="1.55" drag="1.24"/>
+      <control-input axis="/controls/flight/rudder" control="FLAP0" invert="1"/>
+      <control-input axis="/controls/flight/rudder-trim" control="FLAP0" invert="1"/>
+      <control-output control="FLAP0" prop="/surface-positions/rudder-pos-norm"/>
+   </vstab>
+   <propeller x="-0.78000" y="0.00000" z="-0.02000" mass="565" radius="0.99" moment="-12" cruise-speed="96" cruise-alt="4500" cruise-power="144.0" cruise-rpm="1800" takeoff-power="200" takeoff-rpm="2000">
+      <piston-engine eng-power="200" eng-rpm="2000" displacement="718" compression="5.3"/>
+      <actionpt x="-0.09000" y="0.00000" z="-0.02000"/>
+      <control-input axis="/controls/engines/engine[0]/throttle" control="THROTTLE"/>
+      <control-input axis="/controls/engines/engine[0]/mixture" control="MIXTURE"/>
+      <control-input axis="/controls/engines/engine[0]/starter" control="STARTER"/>
+      <control-input axis="/controls/engines/engine[0]/magnetos" control="MAGNETOS"/>
+   </propeller>
+   <gear x="-5.85000" y="0.00000" z="-0.22000" compression="0.1100" spring="0.72" damp=".59" sfric=".84" dfric=".62">
+      <control-input axis="/controls/flight/rudder" control="STEER" src0="-1" src1="1" dst0="0.24" dst1="-0.24"/>
+   </gear>
+   <gear x="-1.59000" y="1.08000" z="-1.12000" compression="0.1904" spring="1.25" damp=".59" sfric=".84" dfric=".62">
+      <control-input axis="/controls/gear/brake-left" control="BRAKE"/>
+      <control-input axis="/controls/gear/brake-parking" control="BRAKE"/>
+   </gear>
+   <gear x="-1.59000" y="-1.08000" z="-1.12000" compression="0.1904" spring="1.25" damp=".59" sfric=".84" dfric=".62">
+      <control-input axis="/controls/gear/brake-right" control="BRAKE"/>
+      <control-input axis="/controls/gear/brake-parking" control="BRAKE"/>
+   </gear>
+</airplane>

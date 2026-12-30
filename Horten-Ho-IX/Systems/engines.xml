@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+
+<PropertyList>
+
+  <!-- These n1/n2 values are used in place of FDM values in order to simulate engine
+       startup/shutdown procedures. During normal engine operation, FDM values are mapped
+       to these values, but all animations are based on these 'actual' values.
+       State: off (0), startup stage 1 (1), startup stage 2 (2), running (3), shutdown (4)
+  -->
+  <engine          n="0">
+    <fuel-flow-pph type="float">0.0</fuel-flow-pph>
+    <n1-actual     type="float">0.0</n1-actual>
+    <n2-actual     type="float">0.0</n2-actual>
+    <state         type="int">0</state>
+    <running       type="bool">false</running>
+  </engine>
+
+  <engine          n="1">
+    <fuel-flow-pph type="float">0.0</fuel-flow-pph>
+    <n1-actual     type="float">0.0</n1-actual>
+    <n2-actual     type="float">0.0</n2-actual>
+    <state         type="int">0</state>
+    <running       type="bool">false</running>
+  </engine>
+
+</PropertyList>

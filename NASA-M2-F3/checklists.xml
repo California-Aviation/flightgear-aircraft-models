@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PropertyList>
+   <checklist>
+      <title>M2-F3 Glide &amp; Landing</title>
+      <auto-tutorial type="bool">false</auto-tutorial>
+      <page>
+         <item><name>Battery and gyros</name><value>BAT on; check attitude and heading</value></item>
+         <item><name>Approach setup</name><value>Throttle closed, parking brake off, gear UP; align with a long runway</value></item>
+         <item><name>A - Steep final</name><value>300 KIAS reference; plan the flare before reaching the runway</value></item>
+         <item><name>Speed brake</name><value>Ctrl+B as needed on approach; allow 7 seconds to stow before flare</value></item>
+         <item><name>Preflare</name><value>Start near 1,900 ft AGL in practice; flare earlier if sink is high</value></item>
+         <item><name>G - Extend gear</name><value>About 230 KIAS; anticipate nose-down trim and confirm GEAR DOWN</value></item>
+         <item><name>T - Final flare and touchdown</name><value>180 KIAS reference; prioritize sink rate and runway position</value></item>
+         <item><name>Rollout</name><value>Lower the nose; comma / period steer by differential braking; b applies both</value></item>
+      </page>
+      <page>
+         <item><name>NASA steep final / preflare</name><value>300 kt final, 1.5 g flare at 1,000 ft AGL (TN D-8027)</value></item>
+         <item><name>NASA gear deployment</name><value>220-240 KIAS near 100 ft AGL, shared lifting-body procedure</value></item>
+         <item><name>NASA M2-F3 touchdowns</name><value>175-193 KTAS, flights 17-22 (TN D-6708, Table 2)</value></item>
+         <item><name>NASA flight envelope</name><value>400 psf structural q boundary; Mach 1.61 fastest flown (TN D-8027)</value></item>
+         <item><name>ASI marks A / G / T</name><value>References only; no stall speed, VLO, or fixed IAS redline established</value></item>
+      </page>
+      <page>
+         <item><name>Simulator glide test</name><value>JSBSim, calm sea-level surface; empty / 25% propellant</value></item>
+         <item><name>Steep final, at preflare</name><value>308 / 307 KCAS at 1,800 ft AGL</value></item>
+         <item><name>Gear selected / down</name><value>236 / 251 KCAS selected; 227 / 242 KCAS down</value></item>
+         <item><name>Main-wheel touchdown</name><value>163 / 185 KTAS at 8.2 / 6.3 ft/s sink</value></item>
+         <item><name>FlightGear 2020.3.18, PHNL 08R</name><value>25% propellant: 305 preflare; 249 selected, 240 down (KIAS)</value></item>
+         <item><name>FlightGear main-wheel contact</name><value>198 KIAS / 201 KTAS; 7.8 ft/s sink</value></item>
+         <item><name>FlightGear empty-tank runs</name><value>322 / 297 KIAS preflare; hard contact at 265 / 259 KIAS</value></item>
+         <item><name>Powered test</name><value>Mach 1.99 peak (323 KCAS), above the historical Mach 1.61</value></item>
+      </page>
+   </checklist>
+</PropertyList>

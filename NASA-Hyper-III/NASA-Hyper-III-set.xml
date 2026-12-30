@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PropertyList>
+   <sim>
+      <description>NASA Hyper III (1969 flight article)</description>
+      <long-description>Full-scale remotely piloted lifting-body demonstrator with the fixed deployed wing used on its single glide.</long-description>
+      <status>early development</status>
+      <aircraft-version>0.1.0</aircraft-version>
+      <minimum-fg-version>2020.3</minimum-fg-version>
+      <flight-model>jsb</flight-model>
+      <aero>NASA-Hyper-III</aero>
+      <model><path>Aircraft/NASA-Hyper-III/Models/airframe.xml</path></model>
+      <view n="0">
+         <internal type="bool">true</internal>
+         <config>
+            <x-offset-m type="double">0</x-offset-m><y-offset-m type="double">0.21</y-offset-m><z-offset-m type="double">0.22</z-offset-m>
+            <pitch-offset-deg type="double">-8</pitch-offset-deg>
+            <default-field-of-view-deg type="double">73</default-field-of-view-deg>
+            <ground-level-nearplane-m type="double">.04</ground-level-nearplane-m>
+         </config>
+      </view>
+      <view n="1"><config><target-z-offset-m type="double">4.88</target-z-offset-m></config></view>
+      <view n="2"><config><target-z-offset-m type="double">4.88</target-z-offset-m></config></view>
+      <view n="5"><config><target-z-offset-m type="double">4.88</target-z-offset-m></config></view>
+      <chase-distance-m type="double">-21.46</chase-distance-m>
+      <help>
+         <title>NASA Hyper III (1969 flight article)</title>
+         <key><name>v</name><desc>Cycle camera views</desc></key>
+      </help>
+   </sim>
+   <controls><gear><gear-down type="bool">true</gear-down></gear></controls>
+</PropertyList>

@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<airplane mass-kg="326" mtow-kg="560" version="2018.1">
+   <approach speed="49" aoa="0"/>
+   <cruise speed="70" alt="1000"/>
+   <cockpit x="0.735" y="0.316" z="1.24"/>
+
+   <!-- Rotor dimensions and mass are from AFM 1.3.1. Blade pitch, polar and
+        equivalent inertia are estimates for the two-blade teetering rotor. -->
+   <rotor name="main" x="0" y="0" z="2.844" nx="0" ny="0" nz="1" fx="1" fy="0" fz="0" ccw="1"
+          tiltcenterx="0.02" tiltcentery="0" tiltcenterz="2.73"
+          diameter="8.60" numblades="2" weightperblade="36" chord="0.22" twist="0"
+          mincollective="2.2" maxcollective="2.2" rpm="400" relbladecenter="0.50"
+          mintiltpitch="-1" maxtiltpitch="22" mintiltroll="-8" maxtiltroll="8"
+          dynamic="1" sharedflaphinge="1" rellenflaphinge="0" delta3="0" delta="0.8"
+          flapmin="-8" flapmax="8" flap0="-2.4" flap0factor="0"
+          number-of-parts="8" number-of-segments="8" rel-len-blade-start="0.087"
+          rel-len-where-incidence-is-measured="0.7" cyclic-factor="0.8" taper="1"
+          airfoil-lift-coefficient="6.3" airfoil-incidence-no-lift="-0.75"
+          airfoil-drag-coefficient0="0.010" airfoil-drag-coefficient1="0.22" dragfactor="0.31"
+          incidence-stall-zero-speed="15" incidence-stall-half-sonic-speed="12"
+          stall-change-over="10" lift-factor-stall="0.18" drag-factor-stall="2"
+          translift-ve="15" translift-maxfactor="1" ground-effect-constant="0.20"
+          rotor-correction-factor="0.95" downwashfactor="0">
+      <control-input axis="/controls/flight/elevator" control="TILTPITCH" src0="-1" src1="1" dst0="1" dst1="-1"/>
+      <control-input axis="/controls/flight/elevator-trim" control="TILTPITCH" src0="-1" src1="1" dst0="1" dst1="-1"/>
+      <control-input axis="/controls/flight/aileron" control="TILTROLL" src0="-1" src1="1" dst0="1" dst1="-1"/>
+      <control-input axis="/controls/flight/aileron-trim" control="TILTROLL" src0="-1" src1="1" dst0="1" dst1="-1"/>
+   </rotor>
+   <rotorgear max-power-engine="11" engine-prop-factor="0.02" engine-accel-limit="12"
+              max-power-rotor-brake="35" rotorgear-friction="0.35" yasimdragfactor="27" yasimliftfactor="140">
+      <control-input axis="/controls/rotor/prerotator-engaged" control="ROTORGEARENGINEON"/>
+      <control-input axis="/controls/rotor/drive-speed" control="ROTORRELTARGET"/>
+      <control-input axis="/controls/rotor/brake" control="ROTORBRAKE"/>
+   </rotorgear>
+
+   <!-- DUC FC-R Inconel is ground adjustable, with fixed pitch in flight. -->
+   <propeller x="-0.50" y="0" z="1.22" mass="197" moment="-0.72" radius="0.8635"
+              cruise-speed="72" cruise-rpm="2100" cruise-alt="1000" cruise-power="91"
+              takeoff-power="128" takeoff-rpm="2387" gear-ratio="0.4115226">
+      <actionpt x="-0.82" y="0" z="1.375"/>
+      <piston-engine eng-power="122" eng-rpm="5800" displacement="73.9"
+                     compression="9.1" turbo-mul="1.53" wastegate-mp="45.5">
+         <control-input axis="/controls/engines/engine[0]/throttle" control="THROTTLE"/>
+         <control-input axis="/controls/engines/engine[0]/starter" control="STARTER"/>
+         <control-input axis="/controls/engines/engine[0]/magnetos" control="MAGNETOS"/>
+         <control-input axis="/controls/engines/engine[0]/mixture" control="MIXTURE"/>
+      </piston-engine>
+   </propeller>
+
+   <fuselage ax="2.06" ay="0" az=".66" bx="1.17" by="0" bz=".84" width="1.10" taper=".06" midpoint="1"/>
+   <fuselage ax="1.17" ay="0" az=".84" bx="-.36" by="0" bz="1.08" width="1.36" taper=".87" midpoint=".52"/>
+   <fuselage ax="-.36" ay="0" az="1.08" bx="-.78" by="0" bz="1.23" width="1.10" taper=".28" midpoint="0"/>
+   <fuselage ax="-.18" ay=".55" az=".60" bx="-2.48" by=".655" bz=".68" width=".055" idrag="0"/>
+   <fuselage ax="-.18" ay="-.55" az=".60" bx="-2.48" by="-.655" bz=".68" width=".055" idrag="0"/>
+   <vstab x="0" y="0" z="1.59" chord=".49" length="1.12" taper=".53" sweep="-8"/>
+   <hstab x="-2.22" y="0" z="1.417" length="1.175" chord=".47" taper=".70" sweep="4">
+      <stall aoa="14" width="4" peak="1.5"/>
+   </hstab>
+   <vstab x="-2.16" y=".655" z=".68" chord=".73" length=".735" taper=".72" sweep="6">
+      <stall aoa="15" width="4" peak="1.5"/>
+      <flap0 start="0" end="1" lift="1.45" drag="1.2"/>
+      <control-input axis="/controls/flight/rudder" control="FLAP0" invert="true"/>
+      <control-input axis="/controls/flight/rudder-trim" control="FLAP0" invert="true"/>
+      <control-output control="FLAP0" prop="/surface-positions/rudder-pos-norm" min="1" max="-1"/>
+   </vstab>
+   <vstab x="-2.16" y="-.655" z=".68" chord=".73" length=".735" taper=".72" sweep="6">
+      <stall aoa="15" width="4" peak="1.5"/>
+      <flap0 start="0" end="1" lift="1.45" drag="1.2"/>
+      <control-input axis="/controls/flight/rudder" control="FLAP0" invert="true"/>
+      <control-input axis="/controls/flight/rudder-trim" control="FLAP0" invert="true"/>
+   </vstab>
+
+   <gear x="1.42" y="0" z="0" compression=".085" sfric=".82" dfric=".67">
+      <control-input axis="/controls/flight/rudder" control="STEER" src0="-1" src1="1" dst0="-.24" dst1=".24"/>
+   </gear>
+   <gear x="-.25" y="1.0975" z="0" compression=".12" sfric=".86" dfric=".70">
+      <control-input axis="/controls/gear/brake-left" control="BRAKE"/>
+      <control-input axis="/controls/gear/brake-parking" control="BRAKE"/>
+   </gear>
+   <gear x="-.25" y="-1.0975" z="0" compression=".12" sfric=".86" dfric=".70">
+      <control-input axis="/controls/gear/brake-right" control="BRAKE"/>
+      <control-input axis="/controls/gear/brake-parking" control="BRAKE"/>
+   </gear>
+
+   <weight x=".66" y=".319" z=".89" mass-prop="/sim/weight[0]/weight-lb"/>
+   <weight x=".66" y="-.319" z=".89" mass-prop="/sim/weight[1]/weight-lb"/>
+   <!-- Both 60 L tanks, aggregated at their centre. 118 L usable at 6 lb/US gal;
+        the remaining 2 L is included with the empty airframe. -->
+   <tank x="-.08" y="0" z=".76" capacity-kg="84.837"/>
+   <ballast x="0" y="0" z="2.83" mass-kg="40"/>
+   <ballast x="1.08" y="0" z=".81" mass="147"/>
+   <ballast x=".23" y=".42" z=".72" mass="54"/>
+   <ballast x=".23" y="-.42" z=".72" mass="54"/>
+   <ballast x="-.39" y="0" z="1.17" mass="47"/>
+   <ballast x="-1.59" y="0" z=".76" mass="32"/>
+</airplane>

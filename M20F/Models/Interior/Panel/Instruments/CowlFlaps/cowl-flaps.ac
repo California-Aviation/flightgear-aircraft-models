@@ -1,0 +1,113 @@
+AC3Db
+MATERIAL "Handle" rgb 0.12 0.12 0.12 amb 0.35 0.35 0.35 emis 0 0 0 spec 0.2 0.2 0.2 shi 20 trans 0
+MATERIAL "Shaft" rgb 0.52 0.52 0.52 amb 0.35 0.35 0.35 emis 0 0 0 spec 0.4 0.4 0.4 shi 35 trans 0
+MATERIAL "Slot" rgb 0.035 0.035 0.035 amb 0.2 0.2 0.2 emis 0 0 0 spec 0 0 0 shi 0 trans 0
+OBJECT world
+kids 2
+OBJECT poly
+name "cowl-slot"
+numvert 4
+0.003 -0.019 -0.003
+0.003 -0.019 0.003
+0.003 0.019 0.003
+0.003 0.019 -0.003
+numsurf 1
+SURF 0x20
+mat 2
+refs 4
+0 0 0
+3 0 0
+2 0 0
+1 0 0
+kids 0
+OBJECT poly
+name "cowl-handle"
+numvert 16
+0.012 -0.004 -0.009
+0.012 -0.004 0.009
+0.012 0.004 0.009
+0.012 0.004 -0.009
+0.022 -0.004 -0.009
+0.022 -0.004 0.009
+0.022 0.004 0.009
+0.022 0.004 -0.009
+0.003 -0.002 -0.002
+0.003 -0.002 0.002
+0.003 0.002 0.002
+0.003 0.002 -0.002
+0.012 -0.002 -0.002
+0.012 -0.002 0.002
+0.012 0.002 0.002
+0.012 0.002 -0.002
+numsurf 10
+SURF 0x20
+mat 0
+refs 4
+0 0 0
+1 0 0
+2 0 0
+3 0 0
+SURF 0x20
+mat 0
+refs 4
+4 0 0
+7 0 0
+6 0 0
+5 0 0
+SURF 0x20
+mat 0
+refs 4
+0 0 0
+4 0 0
+5 0 0
+1 0 0
+SURF 0x20
+mat 0
+refs 4
+1 0 0
+5 0 0
+6 0 0
+2 0 0
+SURF 0x20
+mat 0
+refs 4
+2 0 0
+6 0 0
+7 0 0
+3 0 0
+SURF 0x20
+mat 0
+refs 4
+3 0 0
+7 0 0
+4 0 0
+0 0 0
+SURF 0x20
+mat 1
+refs 4
+8 0 0
+12 0 0
+13 0 0
+9 0 0
+SURF 0x20
+mat 1
+refs 4
+9 0 0
+13 0 0
+14 0 0
+10 0 0
+SURF 0x20
+mat 1
+refs 4
+10 0 0
+14 0 0
+15 0 0
+11 0 0
+SURF 0x20
+mat 1
+refs 4
+11 0 0
+15 0 0
+12 0 0
+8 0 0
+kids 0

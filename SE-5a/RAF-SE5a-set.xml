@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PropertyList>
+   <sim>
+      <description>Royal Aircraft Factory S.E.5a</description>
+      <long-description>A single-seat scout with a Wolseley Viper, slab-sided fuselage and nearly rectangular wings. Historical flying model with provisional handling.</long-description>
+      <aircraft-version>0.2.0</aircraft-version>
+      <minimum-fg-version>2020.3</minimum-fg-version>
+      <status>early development</status>
+      <tags><tag>biplane</tag></tags>
+      <flight-model>yasim</flight-model>
+      <aero>RAF-SE5a-yasim</aero>
+      <model><path>Aircraft/RAF-SE5a/Models/airframe.xml</path></model>
+      <sound><path>Aircraft/RAF-SE5a/Sounds/engine.xml</path></sound>
+       
+       <view n="0">
+         <internal type="bool">true</internal>
+         <config>
+            <from-model type="bool">true</from-model>
+            <from-model-idx type="int">0</from-model-idx>
+            <x-offset-m type="double">0</x-offset-m>
+            <y-offset-m type="double">0.88</y-offset-m>
+            <z-offset-m type="double">2.57</z-offset-m>
+            <ground-level-nearplane-m type="double">0.05</ground-level-nearplane-m>
+            <default-field-of-view-deg type="double">75</default-field-of-view-deg>
+            <pitch-offset-deg type="double">-12</pitch-offset-deg>
+         </config>
+      </view>
+       
+       <view n="1"><config><target-z-offset-m type="double">3.19</target-z-offset-m></config></view>
+      <view n="2"><config><target-z-offset-m type="double">3.19</target-z-offset-m></config></view>
+      <view n="5"><config><target-z-offset-m type="double">3.19</target-z-offset-m></config></view>
+       <chase-distance-m type="double">-15.43</chase-distance-m>
+      <weight n="0"><name>Pilot</name><weight-lb type="double">170</weight-lb><min-lb type="double">0</min-lb><max-lb type="double">300</max-lb></weight>
+      <help>
+         <title>Royal Aircraft Factory S.E.5a</title>
+         <key><name>s</name><desc>Hold to engage the starter</desc></key>
+         <key><name>Shift+B</name><desc>Toggle parking brake</desc></key>
+      </help>
+   </sim>
+   <consumables><fuel><tank n="0"><name>Main</name></tank></fuel></consumables>
+   <controls>
+      <engines><engine n="0"><magnetos type="int">3</magnetos><mixture type="double">1</mixture></engine></engines>
+      <flight>
+         <elevator-trim type="double">-0.11</elevator-trim>
+         <aileron-trim type="double">-0.06</aileron-trim>
+      </flight>
+      <gear><gear-down type="bool">true</gear-down></gear>
+   </controls>
+   <engines><engine n="0"><rpm type="double">0</rpm></engine></engines>
+   <nasal>
+      <prop_start>
+         <script><![CDATA[
+            setlistener("/sim/signals/fdm-initialized", func {
+               if (getprop("/sim/presets/onground")) return;
+               # YASim's fixed-pitch propeller needs a nonzero windmilling RPM at an air start.
+               if (getprop("/engines/engine[0]/rpm") < 100)
+                  setprop("/engines/engine[0]/rpm", 1600);
+               if (!getprop("/controls/engines/engine[0]/throttle"))
+                  setprop("/controls/engines/engine[0]/throttle", 0.65);
+            });
+         ]]></script>
+      </prop_start>
+   </nasal>
+   <fdm><yasim><respect-external-gear-state type="bool">true</respect-external-gear-state></yasim></fdm>
+</PropertyList>

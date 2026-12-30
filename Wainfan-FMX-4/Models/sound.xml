@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<PropertyList>
+   <fx>
+      <starter>
+         <name>Starter</name><mode>looped</mode><path>Sounds/cranking.wav</path>
+         <property>/engines/engine/cranking</property><volume><offset>.35</offset></volume>
+      </starter>
+      <engine>
+         <name>Engine</name><mode>looped</mode><path>Sounds/wasp.wav</path>
+         <property>/engines/engine/running</property>
+         <volume><property>/controls/engines/engine/throttle</property><offset>.22</offset><factor>.32</factor></volume>
+         <pitch><property>/engines/engine/rpm</property><offset>.43</offset><factor>.00020</factor></pitch>
+         <position><x>-2.1</x><y>0</y><z>0</z></position>
+      </engine>
+   </fx>
+</PropertyList>

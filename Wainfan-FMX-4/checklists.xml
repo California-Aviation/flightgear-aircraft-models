@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PropertyList>
+   <checklist>
+      <title>Speed and power tests</title>
+      <auto-tutorial type="bool">false</auto-tutorial>
+      <page>
+         <item><name>Published/reported  |  model</name></item>
+         <item><name>Maximum level speed at 4,000 ft</name><value>96 KTAS  |  86.5 KTAS at 4,000 ft</value></item>
+         <item><name>Cruise speed</name><value>80 kt  |  82.2 KCAS at 75% continuous thrust, sea level</value></item>
+         <item><name>Rate of climb</name><value>750 ft/min  |  1284 ft/min, sea level</value></item>
+         <item><name>Low speed</name><value>About 33 kt predicted at max lift  |  29.6 KCAS, full-aft idle glide (different condition)</value></item>
+         <item><name>Sources and test-condition differences</name><value>See dev/flight-test-results.md</value></item>
+      </page>
+      <page>
+         <item><name>Loading and conditions</name></item>
+         <item><name>Load columns</name><value>Pilot only</value></item>
+         <item><name>Gross weight (lb)</name><value>620</value></item>
+         <item><name>Fuel (lb), full on entry</name><value>60.0</value></item>
+      </page>
+      <page>
+         <item><name>0 ft, gear fixed; — = no trim</name></item>
+         <item><name>Load columns</name><value>Pilot only</value></item>
+         <item><name>Vx / Vy full, KCAS</name><value>53.6 / 53.6</value></item>
+         <item><name>Vx / Vy continuous, KCAS</name><value>53.6 / 53.6</value></item>
+         <item><name>Best climb full, ft/min</name><value>1284</value></item>
+         <item><name>Best climb continuous, ft/min</name><value>1284</value></item>
+         <item><name>Max level full, KCAS / KTAS</name><value>91.7 / 91.7</value></item>
+         <item><name>Max level continuous, KCAS / KTAS</name><value>91.7 / 91.7</value></item>
+         <item><name>75% continuous thrust, KCAS</name><value>82.2</value></item>
+         <item><name>75% throttle, KCAS</name><value>59.9</value></item>
+         <item><name>90 KCAS at 1,000 ft/min</name><value>+78 ft/min at continuous</value></item>
+         <item><name>90 KCAS at 1,500 ft/min</name><value>+78 ft/min at continuous</value></item>
+      </page>
+      <page>
+         <item><name>5,000 ft, gear fixed; — = no trim</name></item>
+         <item><name>Load columns</name><value>Pilot only</value></item>
+         <item><name>Vx / Vy full, KCAS</name><value>48.2 / 48.2</value></item>
+         <item><name>Vx / Vy continuous, KCAS</name><value>48.2 / 48.2</value></item>
+         <item><name>Best climb full, ft/min</name><value>759</value></item>
+         <item><name>Best climb continuous, ft/min</name><value>759</value></item>
+         <item><name>Max level full, KCAS / KTAS</name><value>79.0 / 85.0</value></item>
+         <item><name>Max level continuous, KCAS / KTAS</name><value>79.0 / 85.0</value></item>
+         <item><name>75% continuous thrust, KCAS</name><value>66.9</value></item>
+         <item><name>75% throttle, KCAS</name><value>—</value></item>
+         <item><name>90 KCAS at 1,000 ft/min</name><value>-464 ft/min at continuous</value></item>
+         <item><name>90 KCAS at 1,500 ft/min</name><value>-464 ft/min at continuous</value></item>
+      </page>
+      <page>
+         <item><name>10,000 ft, gear fixed; — = no trim</name></item>
+         <item><name>Load columns</name><value>Pilot only</value></item>
+         <item><name>Vx / Vy full, KCAS</name><value>44.5 / 44.6</value></item>
+         <item><name>Vx / Vy continuous, KCAS</name><value>44.5 / 44.6</value></item>
+         <item><name>Best climb full, ft/min</name><value>286</value></item>
+         <item><name>Best climb continuous, ft/min</name><value>286</value></item>
+         <item><name>Max level full, KCAS / KTAS</name><value>61.7 / 71.7</value></item>
+         <item><name>Max level continuous, KCAS / KTAS</name><value>61.7 / 71.7</value></item>
+         <item><name>75% continuous thrust, KCAS</name><value>—</value></item>
+         <item><name>75% throttle, KCAS</name><value>—</value></item>
+         <item><name>90 KCAS at 1,000 ft/min</name><value>-795 ft/min at continuous</value></item>
+      </page>
+      <page>
+         <item><name>0 ft, landing configuration; throttle settings</name></item>
+         <item><name>Load columns</name><value>Pilot only</value></item>
+         <item><name>Aft stop, fixed, idle 1 g / glide (KCAS)</name><value>30.6 / 29.6</value></item>
+         <item><name>Aft stop, fixed, powered level (KCAS)</name><value>28.0</value></item>
+         <item><name>Aft-stop 1 g is a trim estimate</name><value>Not a measured stall or approach speed</value></item>
+         <item><name>Level 80 KCAS</name><value>84.9%</value></item>
+         <item><name>Level 75 KCAS</name><value>81.6%</value></item>
+         <item><name>Level 70 KCAS</name><value>78.9%</value></item>
+         <item><name>3 deg descent at 70 KCAS</name><value>68.9%</value></item>
+         <item><name>3 deg descent at 65 KCAS</name><value>66.4%</value></item>
+         <item><name>3 deg descent at 60 KCAS</name><value>64.6%</value></item>
+         <item><name>3 deg descent at 55 KCAS</name><value>63.9%</value></item>
+      </page>
+      <page>
+         <item><name>1,000 ft, landing configuration; throttle settings</name></item>
+         <item><name>Load columns</name><value>Pilot only</value></item>
+         <item><name>Level 80 KCAS</name><value>85.5%</value></item>
+         <item><name>Level 75 KCAS</name><value>82.2%</value></item>
+         <item><name>Level 70 KCAS</name><value>79.4%</value></item>
+         <item><name>3 deg descent at 70 KCAS</name><value>69.5%</value></item>
+         <item><name>3 deg descent at 65 KCAS</name><value>66.9%</value></item>
+         <item><name>3 deg descent at 60 KCAS</name><value>65.2%</value></item>
+         <item><name>3 deg descent at 55 KCAS</name><value>64.5%</value></item>
+      </page>
+      <page>
+         <item><name>Free flight, starting at full fuel</name></item>
+         <item><name>Load columns</name><value>Pilot only</value></item>
+         <item><name>10 s releases</name><value>38 pass / 0 fail / 8 no entry</value></item>
+         <item><name>Idle pull, gear fixed</name><value>Fail: 29.5 KCAS min, 1.92 kt/s</value></item>
+         <item><name>Full results and test conditions</name><value>See dev/flight-test-results.md</value></item>
+      </page>
+   </checklist>
+</PropertyList>

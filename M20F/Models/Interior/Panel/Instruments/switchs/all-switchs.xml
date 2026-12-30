@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+
+<PropertyList>
+
+  <model>
+    <path>alternator.xml</path>
+    <offsets>
+      <x-m>  0.000 </x-m>
+      <y-m> -0.515 </y-m>
+      <z-m> -0.106 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>battery.xml</path>
+    <offsets>
+      <x-m>  0.000 </x-m>
+      <y-m> -0.499 </y-m>
+      <z-m> -0.106 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>fuel-pump.xml</path>
+    <offsets>
+      <x-m>  0.000 </x-m>
+      <y-m> -0.483 </y-m>
+      <z-m> -0.106 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>nav-lights.xml</path>
+    <offsets>
+      <x-m>  0.000 </x-m>
+      <y-m> -0.423 </y-m>
+      <z-m> -0.106 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>strobe-lights.xml</path>
+    <offsets>
+      <x-m>  0.000 </x-m>
+      <y-m> -0.407 </y-m>
+      <z-m> -0.106 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>landing-lights.xml</path>
+    <offsets>
+      <x-m>  0.000 </x-m>
+      <y-m> -0.391 </y-m>
+      <z-m> -0.106 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>taxi-lights.xml</path>
+    <offsets>
+      <x-m>  0.000 </x-m>
+      <y-m> -0.375 </y-m>
+      <z-m> -0.106 </z-m>
+    </offsets>
+  </model>
+
+</PropertyList>

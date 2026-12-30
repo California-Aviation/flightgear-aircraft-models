@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PropertyList>
+   <checklist>
+      <title>Speed and power tests</title>
+      <auto-tutorial type="bool">false</auto-tutorial>
+      <page>
+         <item><name>Loading and conditions</name></item>
+         <item><name>Load columns</name><value>Uncrewed, stock payload</value></item>
+         <item><name>Gross weight (lb)</name><value>110</value></item>
+         <item><name>Fuel (lb), full on entry</name><value>0</value></item>
+      </page>
+      <page>
+         <item><name>0 ft, fixed gear, glide</name></item>
+         <item><name>Best glide</name><value>50.8 KCAS / -815 ft/min</value></item>
+         <item><name>Minimum sink</name><value>38.1 KCAS / -711 ft/min</value></item>
+         <item><name>Glide 70</name><value>70.0 KCAS / -1359 ft/min</value></item>
+         <item><name>Glide 65</name><value>65.0 KCAS / -1170 ft/min</value></item>
+         <item><name>Glide 60</name><value>60.0 KCAS / -1016 ft/min</value></item>
+         <item><name>Glide 55</name><value>55.0 KCAS / -894 ft/min</value></item>
+      </page>
+      <page>
+         <item><name>5,000 ft, fixed gear, glide</name></item>
+         <item><name>Best glide</name><value>50.8 KCAS / -878 ft/min</value></item>
+         <item><name>Minimum sink</name><value>38.1 KCAS / -765 ft/min</value></item>
+         <item><name>Glide 70</name><value>70.0 KCAS / -1463 ft/min</value></item>
+         <item><name>Glide 65</name><value>65.0 KCAS / -1260 ft/min</value></item>
+         <item><name>Glide 60</name><value>60.0 KCAS / -1094 ft/min</value></item>
+         <item><name>Glide 55</name><value>55.0 KCAS / -962 ft/min</value></item>
+      </page>
+      <page>
+         <item><name>10,000 ft, fixed gear, glide</name></item>
+         <item><name>Best glide</name><value>50.8 KCAS / -948 ft/min</value></item>
+         <item><name>Minimum sink</name><value>38.1 KCAS / -827 ft/min</value></item>
+         <item><name>Glide 70</name><value>70.0 KCAS / -1580 ft/min</value></item>
+         <item><name>Glide 65</name><value>65.0 KCAS / -1361 ft/min</value></item>
+         <item><name>Glide 60</name><value>60.0 KCAS / -1181 ft/min</value></item>
+         <item><name>Glide 55</name><value>55.0 KCAS / -1039 ft/min</value></item>
+      </page>
+      <page>
+         <item><name>Powered and gear-transition tests do not apply</name></item>
+      </page>
+      <page>
+         <item><name>Free flight, starting at full fuel</name></item>
+         <item><name>Load columns</name><value>Uncrewed, stock payload</value></item>
+         <item><name>10 s releases</name><value>19 pass / 0 fail / 0 no entry</value></item>
+         <item><name>Idle pull, gear fixed</name><value>Fail: 24.2 KCAS min, 3.71 kt/s</value></item>
+         <item><name>Full results and test conditions</name><value>See dev/flight-test-results.md</value></item>
+      </page>
+   </checklist>
+</PropertyList>

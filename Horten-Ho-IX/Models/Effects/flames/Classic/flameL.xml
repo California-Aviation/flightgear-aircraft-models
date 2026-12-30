@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+
+<PropertyList>
+
+  <path>flame.ac</path>
+  <nopreview/>
+
+  <animation>
+    <object-name>Reheat</object-name>
+  </animation>
+
+  <animation>
+    <type>noshadow</type>
+    <object-name>Reheat</object-name>
+  </animation>
+
+  <effect>
+    <inherits-from>Effects/model-transparent</inherits-from>
+    <object-name>Reheat</object-name>
+  </effect>
+
+  <animation>
+    <type>material</type>
+    <object-name>Reheat</object-name>
+    <emission>
+      <!-- <property>controls/engines/engine[0]/throttle</property> -->
+      <property>sim/multiplay/generic/float[7]</property>
+      <red>   1.000 </red>
+      <green> 0.800 </green>
+      <blue>  0.000 </blue>
+    </emission>
+  </animation>
+
+  <animation>
+    <type>spin</type>
+    <object-name>Reheat</object-name>
+    <property>engines/engine[0]/n1</property>
+    <!-- FACTOR DE ROTACIÓN ó VELOCIDAD DE ROTACIÓN (Valor original era 3) -->
+    <factor> 3 </factor>
+    <axis>
+      <x> 1 </x>
+      <y> 0 </y>
+      <z> 0 </z>
+    </axis>
+  </animation>
+
+  <model>
+    <path>combustionL.xml</path>
+  </model>
+
+</PropertyList>

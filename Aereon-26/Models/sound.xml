@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<PropertyList>
+   <fx>
+      <starter>
+         <name>Starter</name><mode>looped</mode><path>Sounds/cranking.wav</path>
+         <property>/engines/engine/cranking</property><volume><offset>.35</offset></volume>
+      </starter>
+      <engine>
+         <name>McCulloch</name><mode>looped</mode><path>Sounds/engine-prop.wav</path>
+         <property>/engines/engine/running</property>
+         <position><x>1.7</x><y>0</y><z>.72</z></position>
+         <volume><property>engines/engine/rpm</property><factor>.00018</factor><max>.85</max></volume>
+         <pitch><property>engines/engine/rpm</property><factor>.00030</factor><offset>.35</offset></pitch>
+      </engine>
+   </fx>
+</PropertyList>

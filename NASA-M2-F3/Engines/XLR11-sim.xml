@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rocket_engine name="XLR11 (simulator approximation)">
+   <isp>240</isp><maxthrottle>1</maxthrottle><minthrottle>.08</minthrottle>
+   <slfuelflowmax unit="LBS/SEC">13</slfuelflowmax><sloxiflowmax unit="LBS/SEC">20.333</sloxiflowmax>
+</rocket_engine>

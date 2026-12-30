@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<piston_engine name="Lycoming O-360">
+   <displacement unit="IN3">360</displacement><bore unit="IN">5.125</bore><stroke unit="IN">4.375</stroke>
+   <cylinders>4</cylinders><maxhp>180</maxhp><cycles>4</cycles><idlerpm>720</idlerpm><maxrpm>2700</maxrpm>
+   <minmp unit="INHG">10</minmp><minthrottle>.11</minthrottle><maxthrottle>1</maxthrottle>
+   <starter-torque>126.0</starter-torque>
+   <static-friction unit="HP">1.1</static-friction>
+</piston_engine>

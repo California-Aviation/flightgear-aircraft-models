@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<!-- Estimated static load and advance-ratio curves for the 1971 fixed-pitch pusher. -->
+<propeller name="Sensenich four-blade pusher" version="1.1">
+   <ixx unit="SLUG*FT2">.24</ixx>
+   <diameter unit="IN">56</diameter><numblades>4</numblades>
+   <gearratio>1</gearratio><minpitch>12</minpitch><maxpitch>12</maxpitch>
+   <table name="C_THRUST" type="internal"><tableData>
+      0.00  .095
+       .15  .087
+       .30  .074
+       .45  .056
+       .60  .036
+       .80  .010
+      1.00 -.014
+      1.40 -.048
+   </tableData></table>
+   <table name="C_POWER" type="internal"><tableData>
+      0.00  .036
+       .15  .035
+       .30  .033
+       .45  .031
+       .60  .027
+       .80  .019
+      1.00  .008
+      1.40 -.020
+   </tableData></table>
+</propeller>

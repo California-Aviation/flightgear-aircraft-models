@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+
+<PropertyList>
+
+  <!--
+    Internal tanks  wings 2 x 2273.65 lbs
+    4 fuel tanks each for 1000, 380, 285 and 200 Liter in each side of the wing.
+  -->
+  <fuel>
+    <tank        n="0">
+      <tank-num  type="int">0</tank-num>
+      <selected  type="bool">false</selected>
+      <level-lbs archive="y">1082.8</level-lbs>
+    </tank>
+    <tank        n="1">
+      <tank-num  type="int">1</tank-num>
+      <selected  type="bool">false</selected>
+      <level-lbs archive="y">1082.8</level-lbs>
+    </tank>
+    <tank        n="2">
+      <tank-num  type="int">2</tank-num>
+      <selected  type="bool">false</selected>
+      <level-lbs archive="y">649.7</level-lbs>
+    </tank>
+    <tank        n="3">
+      <tank-num  type="int">3</tank-num>
+      <selected  type="bool">false</selected>
+      <level-lbs archive="y">649.7</level-lbs>
+    </tank>
+    <tank        n="4">
+      <tank-num  type="int">4</tank-num>
+      <selected  type="bool">false</selected>
+      <level-lbs archive="y">270.7</level-lbs>
+    </tank>
+    <tank        n="5">
+      <tank-num  type="int">5</tank-num>
+      <selected  type="bool">false</selected>
+      <level-lbs archive="y">270.7</level-lbs>
+    </tank>
+    <tank        n="6">
+      <tank-num  type="int">6</tank-num>
+      <selected  type="bool">false</selected>
+      <level-lbs archive="y">270.7</level-lbs>
+    </tank>
+    <tank        n="7">
+      <tank-num  type="int">7</tank-num>
+      <selected  type="bool">false</selected>
+      <level-lbs archive="y">270.7</level-lbs>
+    </tank>
+  </fuel>
+
+</PropertyList>

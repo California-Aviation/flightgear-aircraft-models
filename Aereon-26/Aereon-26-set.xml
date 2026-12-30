@@ -1,0 +1,58 @@
+<?xml version="1.0"?>
+<PropertyList>
+   <sim>
+      <description>Aereon 26 (Deltoid Pumpkin Seed)</description>
+      <long-description>The orange N2627 lifting-body demonstrator in its 1971 flight-test configuration.</long-description>
+      <aircraft-version>0.1</aircraft-version><minimum-fg-version>2020.3</minimum-fg-version>
+      <status>early development</status>
+      <tags><tag>experimental</tag><tag>single-engine</tag><tag>piston</tag></tags>
+      <flight-model>jsb</flight-model><aero>Aereon-26</aero>
+      <model><path>Aircraft/Aereon-26/Models/aereon26.xml</path></model>
+      <sound><path>Aircraft/Aereon-26/Models/sound.xml</path></sound>
+      <previews><preview><path>preview.jpg</path></preview></previews>
+      <chase-distance-m type="double">-17</chase-distance-m>
+      <view n="0">
+         <internal type="bool">true</internal>
+         <config>
+            <x-offset-m type="double">0</x-offset-m>
+            <y-offset-m type="double">.90</y-offset-m>
+            <z-offset-m type="double">-3.61</z-offset-m>
+            <ground-level-nearplane-m type="double">.025</ground-level-nearplane-m>
+            <default-field-of-view-deg type="double">82</default-field-of-view-deg>
+            <pitch-offset-deg type="double">-13</pitch-offset-deg>
+         </config>
+      </view>
+      <help>
+         <title>Aereon 26</title>
+         <key><name>s</name><desc>Hold until the engine starts</desc></key>
+         <key><name>v / Shift+V</name><desc>Cycle views</desc></key>
+         <key><name>b</name><desc>Wheel brakes</desc></key>
+         <key><name>j / k</name><desc>Close / open the rudder airbrake in 20% steps</desc></key>
+         <key><name>Ctrl+B</name><desc>Toggle full rudder airbrake</desc></key>
+      </help>
+      <checklists include="checklists.xml"/>
+   </sim>
+   <controls>
+      <engines><engine n="0">
+         <magnetos type="int">1</magnetos><mixture type="double">.9</mixture>
+         <master-bat type="bool">true</master-bat>
+      </engine></engines>
+      <gear><gear-down type="bool">true</gear-down></gear>
+   </controls>
+   <input><keyboard>
+      <key n="106">
+         <name>j</name><desc>Decrease rudder airbrake</desc><repeatable type="bool">true</repeatable>
+         <binding>
+            <command>property-adjust</command><property>/controls/flight/speedbrake</property>
+            <step>-.2</step><min>0</min><max>1</max><wrap>false</wrap>
+         </binding>
+      </key>
+      <key n="107">
+         <name>k</name><desc>Increase rudder airbrake</desc><repeatable type="bool">true</repeatable>
+         <binding>
+            <command>property-adjust</command><property>/controls/flight/speedbrake</property>
+            <step>.2</step><min>0</min><max>1</max><wrap>false</wrap>
+         </binding>
+      </key>
+   </keyboard></input>
+</PropertyList>

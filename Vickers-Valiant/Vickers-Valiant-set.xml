@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PropertyList>
+   <sim>
+      <description>Vickers Valiant B.1</description>
+      <long-description>The first of the V-bombers, with a compound-swept wing and four Avons buried in its roots. Historical flying model with provisional handling.</long-description>
+      <aircraft-version>0.3.0</aircraft-version>
+      <minimum-fg-version>2020.3</minimum-fg-version>
+      <status>early development</status>
+      <tags><tag>jet</tag></tags>
+      <flight-model>yasim</flight-model>
+      <aero>Vickers-Valiant-yasim</aero>
+      <model><path>Aircraft/Vickers-Valiant/Models/airframe.xml</path></model>
+      <sound><path>Aircraft/Vickers-Valiant/Sounds/engine.xml</path></sound>
+      <systems><path>Aircraft/Vickers-Valiant/Systems/flight-instruments.xml</path></systems>
+      <valiant><cold-start type="bool">false</cold-start></valiant>
+       <flaps><setting n="0">0</setting><setting n="1">0.5</setting><setting n="2">1</setting></flaps>
+       <view n="0">
+         <internal type="bool">true</internal>
+         <config>
+            <from-model type="bool">true</from-model>
+            <from-model-idx type="int">0</from-model-idx>
+            <x-offset-m type="double">-0.6</x-offset-m>
+            <y-offset-m type="double">2.08</y-offset-m>
+            <z-offset-m type="double">5.02</z-offset-m>
+            <ground-level-nearplane-m type="double">0.05</ground-level-nearplane-m>
+             <default-field-of-view-deg type="double">81</default-field-of-view-deg>
+             <pitch-offset-deg type="double">-15</pitch-offset-deg>
+         </config>
+      </view>
+       
+       <view n="1"><config><target-z-offset-m type="double">16.50</target-z-offset-m></config></view>
+      <view n="2"><config><target-z-offset-m type="double">16.50</target-z-offset-m></config></view>
+      <view n="5"><config><target-z-offset-m type="double">16.50</target-z-offset-m></config></view>
+      <view n="100">
+         <name>Flight Deck</name><type>lookfrom</type><internal type="bool">true</internal>
+         <config>
+            <from-model type="bool">true</from-model><from-model-idx type="int">0</from-model-idx>
+            <x-offset-m type="double">0</x-offset-m><y-offset-m type="double">2.01</y-offset-m>
+            <z-offset-m type="double">5.53</z-offset-m><pitch-offset-deg type="double">-22</pitch-offset-deg>
+            <default-field-of-view-deg type="double">87</default-field-of-view-deg>
+            <ground-level-nearplane-m type="double">0.05</ground-level-nearplane-m>
+         </config>
+      </view>
+       <chase-distance-m type="double">-66.22</chase-distance-m>
+      <weight n="0"><name>Pilot</name><weight-lb type="double">170</weight-lb><min-lb type="double">0</min-lb><max-lb type="double">300</max-lb></weight>
+      <weight n="1"><name>Co-pilot</name><weight-lb type="double">170</weight-lb><min-lb type="double">0</min-lb><max-lb type="double">300</max-lb></weight>
+      <weight n="2"><name>Navigator</name><weight-lb type="double">170</weight-lb><min-lb type="double">0</min-lb><max-lb type="double">300</max-lb></weight>
+      <weight n="3"><name>Rear crew 1</name><weight-lb type="double">170</weight-lb><min-lb type="double">0</min-lb><max-lb type="double">300</max-lb></weight>
+      <weight n="4"><name>Rear crew 2</name><weight-lb type="double">170</weight-lb><min-lb type="double">0</min-lb><max-lb type="double">300</max-lb></weight>
+      <help>
+         <title>Vickers Valiant B.1</title>
+         <key><name>s / START</name><desc>Start the four Avons in sequence with throttles closed (optional cold start)</desc></key>
+         <key><name>g / G</name><desc>Retract / extend landing gear</desc></key>
+         <key><name>[ / ]</name><desc>Retract / extend flaps</desc></key>
+         <key><name>Shift+B</name><desc>Toggle parking brake</desc></key>
+      </help>
+   </sim>
+   <consumables><fuel><tank n="0"><name>Forward reserve pair</name></tank><tank n="1"><name>Forward main pair</name></tank><tank n="2"><name>Centre main pair</name></tank><tank n="3"><name>Aft main pair</name></tank><tank n="4"><name>Aft transfer pair</name></tank><tank n="5"><name>Port wing No. 1</name></tank><tank n="6"><name>Port wing No. 2</name></tank><tank n="7"><name>Starboard wing No. 1</name></tank><tank n="8"><name>Starboard wing No. 2</name></tank></fuel></consumables>
+   <controls>
+      <flight>
+         <elevator-trim type="double">-0.25</elevator-trim>
+         <aileron-trim type="double">0</aileron-trim>
+      </flight>
+      <gear><gear-down type="bool">true</gear-down></gear>
+   </controls>
+   <fdm><yasim><respect-external-gear-state type="bool">true</respect-external-gear-state></yasim></fdm>
+   <input><keyboard><key n="115">
+      <name>s</name><desc>Start the Avons</desc><repeatable type="bool">false</repeatable>
+      <binding><command>nasal</command><script>valiant.start();</script></binding>
+   </key></keyboard></input>
+   <nasal><valiant><file>Aircraft/Vickers-Valiant/Nasal/valiant.nas</file></valiant></nasal>
+</PropertyList>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PropertyList>
+   <fx>
+      <engine><name>Engine 1</name><mode>looped</mode><path>Sounds/jet.wav</path><property>engines/engine[0]/running</property><volume><factor>0.13</factor></volume><pitch><property>engines/engine[0]/n2</property><factor>0.012</factor><min>.43</min><max>1.25</max></pitch></engine>
+   </fx>
+</PropertyList>

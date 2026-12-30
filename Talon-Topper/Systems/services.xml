@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PropertyList>
+   <pitot/>
+   <static><tau>.4</tau></static>
+</PropertyList>

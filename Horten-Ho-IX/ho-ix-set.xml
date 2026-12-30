@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+
+<PropertyList   include="Systems/ho-ix-base.xml">
+
+  <sim>
+
+    <description>Horten Ho IX/Gotha Go 229 V3 (YASim)</description>
+    <authors>
+      <author   n="0">
+        <name>BARANGER Emmanuel</name>
+      </author>
+      <author   n="1">
+        <name>voodoo</name>
+      </author>
+      <author   n="2">
+        <name>Cpt Goosen</name>
+      </author>
+      <author   n="3">
+        <name>Cpt Haddock</name>
+      </author>
+    </authors>
+
+    <aircraft-version>1.8</aircraft-version>
+    <status>alpha</status>
+    <minimum-fg-version>2018.2.0</minimum-fg-version>
+
+    <flight-model>yasim</flight-model>
+    <aero>Systems/ho-ix-yasim</aero>
+
+    <rating>
+      <FDM      type="int"> 3 </FDM>
+      <systems  type="int"> 2 </systems>
+      <cockpit  type="int"> 3 </cockpit>
+      <model    type="int"> 4 </model>
+    </rating>
+
+    <previews>
+      <preview>
+        <type>exterior</type>
+        <splash type="bool">true</splash>
+        <path>Previews/hoix-0.png</path>
+      </preview>
+      <preview>
+        <type>interior</type>
+        <splash type="bool">true</splash>
+        <path>Previews/hoix-1.png</path>
+      </preview>
+      <preview>
+        <type>exterior</type>
+        <splash type="bool">true</splash>
+        <path>Previews/hoix-2.png</path>
+      </preview>
+      <preview>
+        <type>exterior</type>
+        <splash type="bool">true</splash>
+        <path>Previews/hoix-3.png</path>
+      </preview>
+      <preview>
+        <type>exterior</type>
+        <splash type="bool">true</splash>
+        <path>Previews/hoix-4.png</path>
+      </preview>
+      <preview>
+        <type>exterior</type>
+        <splash type="bool">true</splash>
+        <path>Previews/hoix-5.png</path>
+      </preview>
+      <preview>
+        <type>exterior</type>
+        <splash type="bool">true</splash>
+        <path>Previews/hoix-6.png</path>
+      </preview>
+    </previews>
+
+    <tags>
+      <tag>horten</tag>
+      <tag>fighter</tag>
+      <tag>bomber</tag>
+      <tag>1940s</tag>
+      <tag>ww2</tag>
+      <tag>jet</tag>
+      <tag>twin-engine</tag>
+      <tag>flying-wing</tag>
+      <tag>tricycle</tag>
+      <tag>retractable-gear</tag>
+      <tag>compositor</tag>
+      <tag>HDR</tag>
+    </tags>
+
+  </sim>
+
+</PropertyList>

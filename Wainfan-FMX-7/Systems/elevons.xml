@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<system name="Elevon mixer">
+   <channel name="Elevons and rudders">
+      <summer name="Pitch command">
+         <input>fcs/elevator-cmd-norm</input><input>fcs/pitch-trim-cmd-norm</input>
+         <clipto><min>-1</min><max>1</max></clipto><output>fcs/elevator-pos-norm</output>
+      </summer>
+      <summer name="Roll command">
+         <input>fcs/aileron-cmd-norm</input><input>fcs/roll-trim-cmd-norm</input>
+         <clipto><min>-1</min><max>1</max></clipto>
+      </summer>
+      <summer name="Left elevon">
+         <input>fcs/elevator-pos-norm</input><input>fcs/roll-command</input>
+         <clipto><min>-1</min><max>1</max></clipto><output>fcs/left-aileron-pos-norm</output>
+      </summer>
+      <summer name="Right elevon">
+         <input>fcs/elevator-pos-norm</input><input>-fcs/roll-command</input>
+         <clipto><min>-1</min><max>1</max></clipto><output>fcs/right-aileron-pos-norm</output>
+      </summer>
+      <summer name="Rudder command">
+         <input>fcs/rudder-cmd-norm</input><input>fcs/yaw-trim-cmd-norm</input>
+         <clipto><min>-1</min><max>1</max></clipto><output>fcs/rudder-pos-norm</output>
+      </summer>
+      <!-- Use achieved elevon positions when either side reaches its travel limit. -->
+      <summer name="Left elevon sum">
+         <input>fcs/left-aileron-pos-norm</input><input>fcs/right-aileron-pos-norm</input>
+      </summer>
+      <summer name="Right elevon difference">
+         <input>fcs/left-aileron-pos-norm</input><input>-fcs/right-aileron-pos-norm</input>
+      </summer>
+      <pure_gain name="Pitch fraction"><input>fcs/left-elevon-sum</input><gain>0.5</gain></pure_gain>
+      <pure_gain name="Roll fraction"><input>fcs/right-elevon-difference</input><gain>0.5</gain></pure_gain>
+   </channel>
+</system>

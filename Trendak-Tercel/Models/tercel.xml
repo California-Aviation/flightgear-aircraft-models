@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PropertyList>
+   <path>tercel.ac</path>
+   <animation><type>rotate</type><object-name>Rotor blades</object-name><object-name>Rotor blur</object-name><object-name>Rotor hub</object-name><object-name>Pitch head</object-name><property>/rotors/main/tilt/pitch-deg</property><factor>1</factor><offset-deg>0</offset-deg><center><x-m>0.02000</x-m><y-m>0.00000</y-m><z-m>2.73000</z-m></center><axis><x>0</x><y>-1</y><z>0</z></axis></animation>
+   <animation><type>rotate</type><object-name>Rotor blades</object-name><object-name>Rotor blur</object-name><object-name>Rotor hub</object-name><object-name>Pitch head</object-name><property>/rotors/main/tilt/roll-deg</property><factor>1</factor><offset-deg>0</offset-deg><center><x-m>0.02000</x-m><y-m>0.00000</y-m><z-m>2.73000</z-m></center><axis><x>1</x><y>0</y><z>0</z></axis></animation>
+   <animation><type>spin</type><object-name>Rotor blades</object-name><object-name>Rotor blur</object-name><object-name>Rotor hub</object-name><property>/rotors/main/rpm</property><factor>1</factor><offset-deg>0</offset-deg><center><x-m>0.00000</x-m><y-m>0.00000</y-m><z-m>2.84000</z-m></center><axis><x>0</x><y>0</y><z>1</z></axis></animation>
+   <animation><type>select</type><object-name>Rotor blades</object-name><condition><not><greater-than><property>/rotors/main/rpm</property><value>260</value></greater-than></not></condition></animation>
+   <animation><type>select</type><object-name>Rotor blur</object-name><condition><greater-than><property>/rotors/main/rpm</property><value>260</value></greater-than></condition></animation>
+   <animation><type>spin</type><object-name>Propeller</object-name><object-name>Propeller spinner</object-name><property>/engines/engine[0]/rpm</property><factor>0.4115226</factor><offset-deg>0</offset-deg><center><x-m>0.82000</x-m><y-m>0.00000</y-m><z-m>1.37500</z-m></center><axis><x>1</x><y>0</y><z>0</z></axis></animation>
+   <animation><type>select</type><object-name>Propeller</object-name><condition><not><greater-than><property>/engines/engine[0]/rpm</property><value>1400</value></greater-than></not></condition></animation>
+   <animation><type>select</type><object-name>Propeller blur</object-name><condition><greater-than><property>/engines/engine[0]/rpm</property><value>1400</value></greater-than></condition></animation>
+   <animation><type>rotate</type><object-name>NoseFork</object-name><object-name>WheelN</object-name><property>/controls/flight/rudder</property><factor>14</factor><offset-deg>0</offset-deg><center><x-m>-1.41000</x-m><y-m>0.00000</y-m><z-m>0.56000</z-m></center><axis><x>0</x><y>0</y><z>1</z></axis></animation>
+   <animation><type>rotate</type><object-name>RudderL</object-name><object-name>RudderR</object-name><property>/surface-positions/rudder-pos-norm</property><factor>-24</factor><offset-deg>0</offset-deg><center><x-m>2.43000</x-m><y-m>0.00000</y-m><z-m>1.10000</z-m></center><axis><x>0</x><y>0</y><z>1</z></axis></animation>
+   <animation><type>rotate</type><object-name>Throttle</object-name><property>/controls/engines/engine[0]/throttle</property><factor>-26</factor><offset-deg>0</offset-deg><center><x-m>-0.98000</x-m><y-m>0.02300</y-m><z-m>0.67400</z-m></center><axis><x>0</x><y>1</y><z>0</z></axis></animation>
+   <animation><type>rotate</type><object-name>Prerotation lever</object-name><property>/controls/rotor/prerotator</property><factor>22</factor><offset-deg>0</offset-deg><center><x-m>-0.80000</x-m><y-m>-0.05800</y-m><z-m>0.65900</z-m></center><axis><x>0</x><y>1</y><z>0</z></axis></animation>
+   <animation><type>rotate</type><object-name>Ignition</object-name><property>/controls/engines/engine[0]/magnetos</property><factor>30</factor><offset-deg>0</offset-deg><center><x-m>-1.35500</x-m><y-m>-0.08880</y-m><z-m>0.80206</z-m></center><axis><x>1</x><y>0</y><z>0</z></axis></animation>
+   <animation><type>rotate</type><object-name>DoorL</object-name><property>/sim/model/doors/left/position-norm</property><factor>-72</factor><offset-deg>0</offset-deg><center><x-m>-1.21000</x-m><y-m>-0.56000</y-m><z-m>1.18000</z-m></center><axis><x>0</x><y>0</y><z>1</z></axis></animation>
+   <animation><type>rotate</type><object-name>StickL</object-name><property>/controls/flight/elevator</property><factor>20</factor><offset-deg>0</offset-deg><center><x-m>-0.94000</x-m><y-m>-0.31900</y-m><z-m>0.62200</z-m></center><axis><x>0</x><y>1</y><z>0</z></axis></animation>
+   <animation><type>rotate</type><object-name>StickL</object-name><property>/controls/flight/aileron</property><factor>19</factor><offset-deg>0</offset-deg><center><x-m>-0.94000</x-m><y-m>-0.31900</y-m><z-m>0.62200</z-m></center><axis><x>1</x><y>0</y><z>0</z></axis></animation>
+   <animation><type>rotate</type><object-name>DoorR</object-name><property>/sim/model/doors/right/position-norm</property><factor>72</factor><offset-deg>0</offset-deg><center><x-m>-1.21000</x-m><y-m>0.56000</y-m><z-m>1.18000</z-m></center><axis><x>0</x><y>0</y><z>1</z></axis></animation>
+   <animation><type>rotate</type><object-name>StickR</object-name><property>/controls/flight/elevator</property><factor>20</factor><offset-deg>0</offset-deg><center><x-m>-0.94000</x-m><y-m>0.31900</y-m><z-m>0.62200</z-m></center><axis><x>0</x><y>1</y><z>0</z></axis></animation>
+   <animation><type>rotate</type><object-name>StickR</object-name><property>/controls/flight/aileron</property><factor>19</factor><offset-deg>0</offset-deg><center><x-m>-0.94000</x-m><y-m>0.31900</y-m><z-m>0.62200</z-m></center><axis><x>1</x><y>0</y><z>0</z></axis></animation>
+   <animation><type>spin</type><object-name>WheelN</object-name><property>/gear/gear[0]/rollspeed-ms</property><factor>54.5674</factor><offset-deg>0</offset-deg><center><x-m>-1.42000</x-m><y-m>0.00000</y-m><z-m>0.17500</z-m></center><axis><x>0</x><y>1</y><z>0</z></axis></animation>
+   <animation><type>spin</type><object-name>WheelL</object-name><property>/gear/gear[1]/rollspeed-ms</property><factor>54.5674</factor><offset-deg>0</offset-deg><center><x-m>0.25000</x-m><y-m>-1.09750</y-m><z-m>0.17500</z-m></center><axis><x>0</x><y>1</y><z>0</z></axis></animation>
+   <animation><type>spin</type><object-name>WheelR</object-name><property>/gear/gear[2]/rollspeed-ms</property><factor>54.5674</factor><offset-deg>0</offset-deg><center><x-m>0.25000</x-m><y-m>1.09750</y-m><z-m>0.17500</z-m></center><axis><x>0</x><y>1</y><z>0</z></axis></animation>
+   <animation><type>rotate</type><object-name>IAS</object-name><property>/velocities/airspeed-kt</property><interpolation><entry><ind>0</ind><dep>-140</dep></entry><entry><ind>120</ind><dep>140</dep></entry></interpolation><center><x-m>-1.33500</x-m><y-m>0.04366</y-m><z-m>0.89900</z-m></center><axis><x>-1</x><y>0</y><z>0</z></axis></animation>
+   <animation><type>rotate</type><object-name>VSI</object-name><property>/velocities/vertical-speed-fps</property><interpolation><entry><ind>-33.333</ind><dep>-140</dep></entry><entry><ind>33.333</ind><dep>140</dep></entry></interpolation><center><x-m>-1.33500</x-m><y-m>-0.12136</y-m><z-m>0.89900</z-m></center><axis><x>-1</x><y>0</y><z>0</z></axis></animation>
+   <animation><type>rotate</type><object-name>RotorRPM</object-name><property>/rotors/main/rpm</property><interpolation><entry><ind>0</ind><dep>-135</dep></entry><entry><ind>500</ind><dep>135</dep></entry></interpolation><center><x-m>-1.33500</x-m><y-m>0.11618</y-m><z-m>0.99446</z-m></center><axis><x>-1</x><y>0</y><z>0</z></axis></animation>
+   <animation><type>rotate</type><object-name>EngineRPM</object-name><property>/engines/engine[0]/rpm</property><interpolation><entry><ind>0</ind><dep>-135</dep></entry><entry><ind>6000</ind><dep>135</dep></entry></interpolation><center><x-m>-1.33500</x-m><y-m>0.11618</y-m><z-m>1.08326</z-m></center><axis><x>-1</x><y>0</y><z>0</z></axis></animation>
+   <animation><type>rotate</type><object-name>Fuel</object-name><property>/consumables/fuel/tank/level-norm</property><interpolation><entry><ind>0</ind><dep>-100</dep></entry><entry><ind>1</ind><dep>100</dep></entry></interpolation><center><x-m>-1.33500</x-m><y-m>0.12654</y-m><z-m>0.89900</z-m></center><axis><x>-1</x><y>0</y><z>0</z></axis></animation>
+   <animation><type>rotate</type><object-name>Alt</object-name><property>/instrumentation/altimeter/indicated-altitude-ft</property><factor>0.36</factor><offset-deg>0</offset-deg><center><x-m>-1.33500</x-m><y-m>-0.04070</y-m><z-m>0.89900</z-m></center><axis><x>-1</x><y>0</y><z>0</z></axis></animation>
+   <animation>
+      <type>pick</type>
+      <object-name>Ignition</object-name>
+      <action>
+         <name>Ignition</name>
+         <button>0</button>
+         <binding><command>nasal</command><script>tercel.ignition()</script></binding>
+      </action>
+   </animation>
+   <animation>
+      <type>pick</type>
+      <object-name>Starter</object-name>
+      <action>
+         <name>Starter</name>
+         <button>0</button>
+         <binding><command>nasal</command><script>controls.startEngine(1,0)</script></binding>
+         <mod-up>
+            <binding><command>nasal</command><script>controls.startEngine(0,0)</script></binding>
+         </mod-up>
+      </action>
+   </animation>
+   <animation>
+      <type>pick</type>
+      <object-name>Prerotation lever</object-name>
+      <action>
+         <name>Rotor pre-rotation</name>
+         <button>0</button>
+         <binding><command>nasal</command><script>tercel.prerotator(1)</script></binding>
+         <mod-up>
+            <binding><command>nasal</command><script>tercel.prerotator(0)</script></binding>
+         </mod-up>
+      </action>
+   </animation>
+   <animation>
+      <type>pick</type>
+      <object-name>DoorL</object-name>
+      <action>
+         <name>Left door</name>
+         <button>0</button>
+         <binding><command>nasal</command><script>tercel.left.toggle()</script></binding>
+      </action>
+   </animation>
+   <animation>
+      <type>pick</type>
+      <object-name>DoorR</object-name>
+      <action>
+         <name>Right door</name>
+         <button>0</button>
+         <binding><command>nasal</command><script>tercel.right.toggle()</script></binding>
+      </action>
+   </animation>
+</PropertyList>

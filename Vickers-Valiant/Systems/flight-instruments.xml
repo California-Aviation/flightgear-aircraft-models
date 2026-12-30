@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PropertyList>
+   <!-- The aircraft supplies gyro power when an Avon is on line. -->
+   <electrical><path>Aircraft/Generic/generic-electrical.xml</path></electrical>
+   <pitot/>
+   <static><tau>1</tau></static>
+</PropertyList>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PropertyList>
+   <checklist>
+      <title>HL-10 Glide &amp; Landing</title>
+      <auto-tutorial type="bool">false</auto-tutorial>
+      <page>
+         <item><name>Battery and gyros</name><value>BAT on; check attitude, heading, fuel and oxidizer</value></item>
+         <item><name>Approach setup</name><value>Throttle closed, parking brake off, gear UP; align with a long runway</value></item>
+         <item><name>A - Steep final</name><value>300 KIAS cue; leave enough height for the preflare</value></item>
+         <item><name>Preflare</name><value>Start near 1,800 ft AGL in practice; ease into a shallow descent</value></item>
+         <item><name>G - Extend gear</name><value>Near 230 KIAS as energy permits; allow 2.4 s and confirm DOWN</value></item>
+         <item><name>T - Touchdown</name><value>185 KIAS cue; prioritize low sink and runway alignment</value></item>
+         <item><name>Rollout</name><value>Lower the nose; steer with rudder pedals; b applies wheel brakes</value></item>
+      </page>
+      <page>
+         <item><name>NASA final and flare</name><value>300 kt on 16-18 degree descent; 1.5 g flare near 1,000 ft (RP-1332)</value></item>
+         <item><name>NASA gear extension</name><value>220-240 kt at about 100 ft AGL (RP-1332)</value></item>
+         <item><name>NASA measured touchdowns</name><value>185-229 KTAS among reported entries (TN D-6708, Table 3)</value></item>
+         <item><name>NASA flight envelope</name><value>400 psf structural q boundary (TN D-7537); Mach 1.86 observed peak</value></item>
+         <item><name>ASI marks A / G / T</name><value>Practice cues; no VLO, stall speed or fixed IAS redline implied</value></item>
+      </page>
+      <page>
+         <item><name>JSBSim glide</name><value>Empty / 25% propellant: 287 / 290 KCAS at preflare</value></item>
+         <item><name>JSBSim gear selected / down</name><value>249 / 259 KCAS selected; 232 / 242 KCAS down</value></item>
+         <item><name>JSBSim contact</name><value>179 / 191 KTAS at 8.5 / 7.9 ft/s sink</value></item>
+         <item><name>FlightGear 2020.3.18, PHNL 08R</name><value>25% propellant: 294 KIAS preflare; gear at 257, down at 240</value></item>
+         <item><name>FlightGear contact</name><value>189 KIAS / 193 KTAS at 4.0 ft/s sink</value></item>
+         <item><name>JSBSim full-tank boost</name><value>Mach 1.92 peak (329 KCAS), above the historical Mach 1.86</value></item>
+      </page>
+   </checklist>
+</PropertyList>
