@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<PropertyList include="Cavalon-915IS-yasim-cnf.xml">
+
+  <sim>
+    <description>Cavalon-915IS Autogyro (YASim)</description>
+    <author>Sergei "Skydive" Solyshko</author>
+    <status>Alpha 0.80</status>
+    <minimum-fg-version>2020.3.13</minimum-fg-version>
+     <rating>
+    <FDM type="int">4</FDM>
+    <systems type="int">3</systems>
+    <model type="int">4</model>
+    <cockpit type="int">4</cockpit>
+  </rating>
+
+  	<tags>
+      <tag>autogyro</tag>
+	  <tag>gyrocopter</tag>
+      <tag>ga</tag>
+      <tag>trainer</tag>
+      <tag>2011</tag>
+      <tag>piston</tag>
+      <tag>1-engine</tag>
+    </tags>
+    
+    <long-description>
+	  The Cavalon is a gyroplane developed by AutoGyro.
+      It has two seats positioned side-by-side. 
+	  It features a single main rotor, an enclosed cockpit 
+	  with a complete aerodynamic cockpit fairing, tricycle 
+	  landing gear with wheel pants and a four-cylinder, air 
+	  and liquid-cooled, four-stroke, dual-ignition turbocharged 
+	  141 hp (104 kW) Rotax 915iS engine in pusher configuration.
+    </long-description>
+
+  <previews>
+      <preview>
+        		<type>panel</type>
+        		<splash type="bool">false</splash>
+        		<path>gui/Previews/screen1.png</path>
+			    </preview>
+			<preview>
+        		<type>exterior</type>
+        		<splash type="bool">false</splash>
+        		<path>gui/Previews/screen2.png</path>
+			</preview>
+			<preview>
+        		<type>exterior</type>
+        		<splash type="bool">false</splash>
+        		<path>gui/Previews/screen3.png</path>
+			</preview>
+			<preview>
+        		<type>exterior</type>
+        		<splash type="bool">false</splash>
+        		<path>gui/Previews/screen4.png</path>
+			</preview>
+			<preview>
+        		<type>exterior</type>
+        		<splash type="bool">false</splash>
+        		<path>gui/Previews/screen5.png</path>
+			</preview>
+			<preview>
+        		<type>exterior</type>
+        		<splash type="bool">false</splash>
+        		<path>gui/Previews/screen6.png</path>
+			</preview>
+			<preview>
+        		<type>exterior</type>
+        		<splash type="bool">false</splash>
+        		<path>gui/Previews/screen7.png</path>
+			</preview>
+			<preview>
+        		<type>exterior</type>
+        		<splash type="bool">false</splash>
+        		<path>gui/Previews/screen8.png</path>
+			</preview>
+		</previews>
+  
+  </sim>
+
+</PropertyList>
+
