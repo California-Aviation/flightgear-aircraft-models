@@ -39,7 +39,7 @@
          <cockpit type="int">2</cockpit>
       </rating>
       <aero>c172rg</aero>
-      <model><path>Aircraft/c172rg/Models/c172p.xml</path></model>
+      <model><path>Aircraft/C172RG/Models/c172p.xml</path></model>
       <systems>
          <property-rule n="108"><path>Systems/electrical.xml</path></property-rule>
       </systems>

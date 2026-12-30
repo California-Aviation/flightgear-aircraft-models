@@ -1,5 +1,7 @@
 # Royal Aircraft Factory S.E.5a
 
+The command-line aircraft ID is `RAF-SE5a`.
+
 **Status: open-cockpit iteration (0.2.0).** The Wolseley Viper S.E.5a has a low framed windscreen and padded cockpit rim. The new period-style panel has an airspeed dial in **mph** on the left and a tachometer in **hundreds of rpm** on the right, both with live needles. Their appearance and layout are approximate, informed by [period cockpit photos](https://flyingmachines.ru/Site2/Crafts/Craft25441.htm). Tail-skid steering and wheel braking are simulator conveniences.
 
 The steering input now turns the simulated tail skid opposite a nosewheel.

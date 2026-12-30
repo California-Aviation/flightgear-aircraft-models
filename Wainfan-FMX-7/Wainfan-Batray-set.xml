@@ -5,10 +5,10 @@
       <aircraft-version>0.2.0</aircraft-version><minimum-fg-version>2020.3</minimum-fg-version>
       <status>early development</status><flight-model>jsb</flight-model><aero>Wainfan-Batray</aero>
       <tags><tag>piston</tag></tags>
-      <model><path>Aircraft/Wainfan-Batray/Models/airframe.xml</path></model>
-      <sound><path>Aircraft/Wainfan-Batray/Sounds/engine.xml</path></sound>
-      <systems><path>Aircraft/Wainfan-Batray/Systems/services.xml</path></systems>
-      <instrumentation><path>Aircraft/Wainfan-Batray/Systems/instruments.xml</path></instrumentation>
+      <model><path>Aircraft/Wainfan-FMX-7/Models/airframe.xml</path></model>
+      <sound><path>Aircraft/Wainfan-FMX-7/Sounds/engine.xml</path></sound>
+      <systems><path>Aircraft/Wainfan-FMX-7/Systems/services.xml</path></systems>
+      <instrumentation><path>Aircraft/Wainfan-FMX-7/Systems/instruments.xml</path></instrumentation>
       <view n="0">
          <internal type="bool">true</internal>
          <config>
@@ -86,5 +86,5 @@
       </key>
    </keyboard>
 </input>
-<nasal><tailless><file>Aircraft/Wainfan-Batray/Nasal/aircraft.nas</file></tailless></nasal>
+<nasal><tailless><file>Aircraft/Wainfan-FMX-7/Nasal/aircraft.nas</file></tailless></nasal>
 </PropertyList>
