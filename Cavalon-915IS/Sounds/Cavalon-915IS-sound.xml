@@ -516,6 +516,9 @@
       <type>avionics</type>
       <condition>
         <and>
+          <not>
+            <property>/sim/sound/disable-warning-beep</property>
+          </not>
           <property>controls/switches/master-avionics</property>
           <or>
           <less-than>

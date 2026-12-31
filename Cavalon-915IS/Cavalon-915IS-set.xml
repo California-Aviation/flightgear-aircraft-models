@@ -34,6 +34,28 @@
 	  141 hp (104 kW) Rotax 915iS engine in pusher configuration.
     </long-description>
 
+  <checklists>
+    <auto-tutorials type="bool">false</auto-tutorials>
+    <checklist>
+      <title>Start and takeoff</title>
+      <item><name>Hot start</name><value>e: engine and avionics on</value></item>
+      <item><name>Parking brake</name><value>Set</value></item>
+      <item><name>Engine</name><value>2,000 RPM, fine pitch</value></item>
+      <item><name>Stick forward</name><value>Hold r to 300 rotor RPM</value></item>
+      <item><name>Release r</name><value>Stick aft, B to release brake</value></item>
+      <item><name>Full power</name><value>Balance nosewheel just clear</value></item>
+      <item><name>Sim lift-off at 560 kg</name><value>67-68 KIAS</value></item>
+      <item><name>Climb</name><value>60-63 KIAS</value></item>
+    </checklist>
+    <checklist>
+      <title>Approach and landing</title>
+      <item><name>Approach</name><value>50 KIAS, control sink with power</value></item>
+      <item><name>Round out low</name><value>Close throttle, nose slightly up</value></item>
+      <item><name>After touchdown</name><value>Let rotor slow, brake gently</value></item>
+      <item><name>Stopped</name><value>B to park, Shift+R to brake rotor</value></item>
+    </checklist>
+  </checklists>
+
   <previews>
       <preview>
         		<type>panel</type>

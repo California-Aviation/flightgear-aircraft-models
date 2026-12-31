@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PropertyList>
+   <checklist>
+      <title>Speeds and checks</title>
+      <auto-tutorial type="bool">false</auto-tutorial>
+      <page>
+         <item><name>FlightGear estimates in KIAS - two crew, calm air</name></item>
+         <item><name>65% fuel</name><value>About 35,900 lb</value></item>
+         <item><name>VR / VLOF</name><value>115 / about 140, half flap, dry thrust</value></item>
+         <item><name>Initial climb</name><value>160-170; accelerate through 200 clean</value></item>
+         <item><name>Gear / flap selection</name><value>Below 200 for practice; VLO, VLE and VFE unverified</value></item>
+         <item><name>VAPP / VREF</name><value>150 / 145, gear down, full flap, airbrakes in</value></item>
+         <item><name>Touchdown</name><value>135-140 on the mains</value></item>
+         <item><name>VS1 clean / VS0 landing</name><value>About 135 / 120 at onset of rapid sink; avoid high alpha</value></item>
+         <item><name>Full fuel - about 40,000 lb</name></item>
+         <item><name>VR / VLOF / climb</name><value>115 / about 147 / 170-180; allow extra runway</value></item>
+         <item><name>VAPP / VREF / touchdown</name><value>160 / 153 / 140-145</value></item>
+         <item><name>Published level speeds</name><value>610 kt sea level / Mach 0.93 at height; VNE unverified</value></item>
+      </page>
+      <page>
+         <item><name>Start and taxi</name><value>Long dry runway; check fuel and both throttles closed</value></item>
+         <item><name>Parking brake</name><value>SET (Shift+B toggles); check three greens</value></item>
+         <item><name>Cold start only</name><value>Tap s at idle; allow 18 s for both Sapphires</value></item>
+         <item><name>Before moving</name><value>Check both RPM, fuel, attitude and heading; allow gyro spin-up</value></item>
+         <item><name>Taxi</name><value>Release parking brake; test steering and brakes</value></item>
+         <item><name>Line up</name><value>20 deg flap (] once); airbrakes IN; trim -0.24</value></item>
+         <item><name>Takeoff</name><value>Advance both throttles fully; rotate gently at 115 KIAS</value></item>
+         <item><name>Positive climb</name><value>Gear UP (g); flaps UP ([) near 170; retrim nose down</value></item>
+         <item><name>Reheat</name><value>Last 7% of throttle travel only at or above 20,000 ft</value></item>
+      </page>
+      <page>
+         <item><name>Descent</name><value>Ctrl+B toggles airbrakes; stow before final</value></item>
+         <item><name>Below 200 KIAS</name><value>Gear DOWN (G); confirm three greens; select half flap</value></item>
+         <item><name>On final</name><value>Full flap (40 deg); retrim; use page 1 speeds for weight</value></item>
+         <item><name>Threshold</name><value>Check sink rate, ease off power, flare gently</value></item>
+         <item><name>Touchdown</name><value>Mains first; lower nose before braking (b)</value></item>
+         <item><name>Go around</name><value>Full dry thrust; arrest descent; half flap; gear up in climb</value></item>
+         <item><name>Clear of runway</name><value>Flaps UP; airbrakes IN; set parking brake when stopped</value></item>
+      </page>
+   </checklist>
+</PropertyList>

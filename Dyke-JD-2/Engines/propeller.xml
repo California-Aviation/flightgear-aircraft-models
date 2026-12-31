@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Estimated fixed-pitch propeller curves. J is advance ratio. -->
 <propeller name="Estimated direct-drive fixed-pitch" version="1.1">
-   <ixx unit="SLUG*FT2">0.19</ixx>
+   <ixx unit="SLUG*FT2">1.35</ixx>
    <diameter unit="IN">72</diameter>
    <numblades>2</numblades>
    <gearratio>1</gearratio>

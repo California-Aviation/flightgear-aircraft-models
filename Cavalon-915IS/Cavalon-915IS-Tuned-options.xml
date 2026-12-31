@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PropertyList>
+   <systems>
+      <property-rule n="100">
+         <name>Cavalon roll trim</name>
+         <path>Aircraft/Cavalon-915IS/Cavalon-915IS-Tuned-trim.xml</path>
+      </property-rule>
+   </systems>
+   <sound>
+      <!-- A normal flare can trigger the loop below 20 KIAS. -->
+      <disable-warning-beep type="bool">true</disable-warning-beep>
+   </sound>
+</PropertyList>

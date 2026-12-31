@@ -11,47 +11,80 @@
       <aero>Trendak-Tercel-yasim</aero>
       <model><path>Aircraft/Trendak-Tercel/Models/tercel.xml</path></model>
       <sound><path>Aircraft/Trendak-Tercel/Sounds/tercel.xml</path></sound>
+      <hud>
+         <path n="1">Aircraft/Trendak-Tercel/hud.xml</path>
+         <enable3d n="1" type="bool">false</enable3d>
+      </hud>
       <fuel-fraction type="double">0.50</fuel-fraction>
       <chase-distance-m type="double">-11.5</chase-distance-m>
       <view n="0"><internal type="bool">true</internal><config>
          <from-model type="bool">true</from-model>
          <from-model-idx type="int">0</from-model-idx>
-         <x-offset-m type="double">-.316</x-offset-m>
+         <x-offset-m type="double">.316</x-offset-m>
          <y-offset-m type="double">1.24</y-offset-m>
          <z-offset-m type="double">-.735</z-offset-m>
          <default-field-of-view-deg type="double">82</default-field-of-view-deg>
          <ground-level-nearplane-m type="double">.035</ground-level-nearplane-m>
          <pitch-offset-deg type="double">-10</pitch-offset-deg>
-         <heading-offset-deg type="double">-8</heading-offset-deg>
+         <heading-offset-deg type="double">8</heading-offset-deg>
       </config></view>
       <view n="100">
-         <name>Right seat</name><type>lookfrom</type><internal type="bool">true</internal>
+         <name>Left seat</name><type>lookfrom</type><internal type="bool">true</internal>
          <config>
             <from-model type="bool">true</from-model>
-            <x-offset-m type="double">.316</x-offset-m>
+            <x-offset-m type="double">-.316</x-offset-m>
             <y-offset-m type="double">1.24</y-offset-m>
             <z-offset-m type="double">-.735</z-offset-m>
             <default-field-of-view-deg type="double">82</default-field-of-view-deg>
             <ground-level-nearplane-m type="double">.035</ground-level-nearplane-m>
             <pitch-offset-deg type="double">-10</pitch-offset-deg>
-            <heading-offset-deg type="double">8</heading-offset-deg>
+            <heading-offset-deg type="double">-8</heading-offset-deg>
          </config>
       </view>
-      <weight n="0"><name>Left seat</name><weight-lb type="double">176.4</weight-lb><min-lb>0</min-lb><max-lb>242.5</max-lb></weight>
-      <weight n="1"><name>Right seat / solo ballast</name><weight-lb type="double">17.6</weight-lb><min-lb>0</min-lb><max-lb>242.5</max-lb></weight>
+      <weight n="0"><name>Left seat / solo ballast</name><weight-lb type="double">24.25</weight-lb><min-lb>0</min-lb><max-lb>242.5</max-lb></weight>
+      <weight n="1"><name>Right seat / pilot</name><weight-lb type="double">176.4</weight-lb><min-lb>0</min-lb><max-lb>242.5</max-lb></weight>
       <help>
          <title>Trendak Tercel</title>
-         <key><name>s</name><desc>Crank engine with ignition on</desc></key>
-         <key><name>Shift+R</name><desc>Hold to engage rotor pre-rotation</desc></key>
-         <key><name>r</name><desc>Hold rotor brake below 150 RPM on ground</desc></key>
+         <key><name>e</name><desc>Hot start: engine and avionics on</desc></key>
+         <key><name>r</name><desc>Hold to pre-rotate; release to disengage</desc></key>
          <key><name>B</name><desc>Toggle parking brake</desc></key>
-         <key><name>d / D</name><desc>Toggle left / right door</desc></key>
-         <line>Parking brake set: turn on the red ignition switch, or select both magnetos with }.</line>
-         <line>Open the throttle slightly and hold s. Keep the stick near neutral for pre-rotation.</line>
-         <line>Hold Shift+R or the red centre-console lever until the rotor reaches 180–200 RPM.</line>
-         <line>Release pre-rotation, ease the stick aft, release the wheel brake and add power.</line>
-         <line>Balance the nosewheel just clear of the runway. Build speed before climbing at 57 KIAS.</line>
+         <text>START AND TAKEOFF
+1. Tap e at rest. Leave the brake set. Let the engine settle near 3,200 RPM.
+2. Press h for engine and rotor RPM. Stick near neutral. Hold r to 180-200 rotor RPM.
+3. Release r, ease stick aft, press B to release brake. Add full power.
+4. Balance the nosewheel just clear. Let it lift off near 50 KIAS.
+5. Accelerate in ground effect. Climb at 57 KIAS.
+APPROACH AND LANDING
+Approach at 49 KIAS. Adjust power to control descent.
+Round out low, reduce to idle and touch down on the main wheels.
+Once stopped, hold Shift+R for rotor brake below 150 rotor RPM.
+OTHER CONTROLS
+Solo from the right seat: expect right roll as the wheels unload.
+Ctrl+4 / Ctrl+6: trim left / right. Ctrl+5 clears all trims.
+Manual start: brake set, } for both magnetos, crack throttle, hold s.
+The red console lever also pre-rotates. Increase power gradually.
+d / D: left / right door.</text>
       </help>
+      <checklists>
+         <auto-tutorials type="bool">false</auto-tutorials>
+         <checklist>
+            <title>Start and takeoff</title>
+            <item><name>Hot start</name><value>e: engine and avionics on</value></item>
+            <item><name>Parking brake</name><value>Set, about 3,200 engine RPM</value></item>
+            <item><name>Stick near neutral</name><value>Hold r to 180-200 rotor RPM</value></item>
+            <item><name>Release r</name><value>Ease stick aft, B to release brake</value></item>
+            <item><name>Full power</name><value>Balance nosewheel just clear</value></item>
+            <item><name>Sim lift-off</name><value>About 50 KIAS</value></item>
+            <item><name>Climb</name><value>57 KIAS</value></item>
+         </checklist>
+         <checklist>
+            <title>Approach and landing</title>
+            <item><name>Approach</name><value>49 KIAS, control sink with power</value></item>
+            <item><name>Round out low</name><value>Idle, main wheels first</value></item>
+            <item><name>Stopped</name><value>B to set parking brake</value></item>
+            <item><name>Below 150 rotor RPM</name><value>Hold Shift+R to brake rotor</value></item>
+         </checklist>
+      </checklists>
    </sim>
    <input><keyboard include="keyboard.xml"/></input>
    <controls>

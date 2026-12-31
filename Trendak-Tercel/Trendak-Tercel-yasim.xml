@@ -2,7 +2,7 @@
 <airplane mass-kg="326" mtow-kg="560" version="2018.1">
    <approach speed="49" aoa="0"/>
    <cruise speed="70" alt="1000"/>
-   <cockpit x="0.735" y="0.316" z="1.24"/>
+   <cockpit x="0.735" y="-0.316" z="1.24"/>
 
    <!-- Rotor dimensions and mass are from AFM 1.3.1. Blade pitch, polar and
         equivalent inertia are estimates for the two-blade teetering rotor. -->
@@ -70,14 +70,14 @@
       <control-input axis="/controls/flight/rudder-trim" control="FLAP0" invert="true"/>
    </vstab>
 
-   <gear x="1.42" y="0" z="0" compression=".085" sfric=".82" dfric=".67">
+   <gear x="1.42" y="0" z="0" compression=".085" sfric=".82" dfric=".67" stiction="1">
       <control-input axis="/controls/flight/rudder" control="STEER" src0="-1" src1="1" dst0="-.24" dst1=".24"/>
    </gear>
-   <gear x="-.25" y="1.0975" z="0" compression=".12" sfric=".86" dfric=".70">
+   <gear x="-.25" y="1.0975" z="0" compression=".12" sfric=".86" dfric=".70" stiction="1">
       <control-input axis="/controls/gear/brake-left" control="BRAKE"/>
       <control-input axis="/controls/gear/brake-parking" control="BRAKE"/>
    </gear>
-   <gear x="-.25" y="-1.0975" z="0" compression=".12" sfric=".86" dfric=".70">
+   <gear x="-.25" y="-1.0975" z="0" compression=".12" sfric=".86" dfric=".70" stiction="1">
       <control-input axis="/controls/gear/brake-right" control="BRAKE"/>
       <control-input axis="/controls/gear/brake-parking" control="BRAKE"/>
    </gear>

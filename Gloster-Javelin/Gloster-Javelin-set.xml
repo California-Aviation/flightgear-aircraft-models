@@ -3,14 +3,22 @@
    <sim>
       <description>Gloster Javelin FAW.9</description>
       <long-description>The distinctive twin-Sapphire all-weather interceptor, with a broad delta wing and a high T-tail. Historical flying model with provisional handling.</long-description>
-      <aircraft-version>0.2.0</aircraft-version>
+      <aircraft-version>0.3.0</aircraft-version>
       <minimum-fg-version>2020.3</minimum-fg-version>
       <status>early development</status>
       <tags><tag>jet</tag></tags>
       <flight-model>yasim</flight-model>
       <aero>Gloster-Javelin-yasim</aero>
-      <model><path>Aircraft/Gloster-Javelin/Models/airframe.xml</path></model>
+      <model><path>Aircraft/Gloster-Javelin/Models/airframe.xml</path><material><instruments><factor type="double">0.60</factor></instruments></material></model>
       <sound><path>Aircraft/Gloster-Javelin/Sounds/engine.xml</path></sound>
+      <systems><path>Aircraft/Gloster-Javelin/Systems/flight-instruments.xml</path></systems>
+      <checklists include="checklists.xml"/>
+      <previews>
+         <preview><type>exterior</type><path>Previews/exterior.jpg</path></preview>
+         <preview><type>cockpit</type><path>Previews/pilot.jpg</path></preview>
+         <preview><type>cockpit</type><path>Previews/panel.jpg</path></preview>
+         <preview><type>cockpit</type><path>Previews/navigator.jpg</path></preview>
+      </previews>
        <flaps><setting n="0">0</setting><setting n="1">0.5</setting><setting n="2">1</setting></flaps>
        <view n="0">
          <internal type="bool">true</internal>
@@ -18,11 +26,11 @@
             <from-model type="bool">true</from-model>
             <from-model-idx type="int">0</from-model-idx>
             <x-offset-m type="double">0</x-offset-m>
-            <y-offset-m type="double">1.36</y-offset-m>
-            <z-offset-m type="double">4.62</z-offset-m>
+            <y-offset-m type="double">1.115</y-offset-m>
+            <z-offset-m type="double">4.66</z-offset-m>
             <ground-level-nearplane-m type="double">0.05</ground-level-nearplane-m>
-            <default-field-of-view-deg type="double">75</default-field-of-view-deg>
-            <pitch-offset-deg type="double">-12</pitch-offset-deg>
+            <default-field-of-view-deg type="double">78</default-field-of-view-deg>
+            <pitch-offset-deg type="double">-11</pitch-offset-deg>
          </config>
       </view>
        <view n="100">
@@ -32,11 +40,25 @@
             <from-model type="bool">true</from-model>
             <from-model-idx type="int">0</from-model-idx>
             <x-offset-m type="double">0</x-offset-m>
-            <y-offset-m type="double">1.45</y-offset-m>
-            <z-offset-m type="double">5.88</z-offset-m>
+            <y-offset-m type="double">1.09</y-offset-m>
+            <z-offset-m type="double">6.03</z-offset-m>
             <ground-level-nearplane-m type="double">0.05</ground-level-nearplane-m>
-            <default-field-of-view-deg type="double">75</default-field-of-view-deg>
-            <pitch-offset-deg type="double">-20</pitch-offset-deg>
+            <default-field-of-view-deg type="double">73</default-field-of-view-deg>
+            <pitch-offset-deg type="double">-26</pitch-offset-deg>
+         </config>
+      </view>
+      <view n="101">
+         <name>Instrument Panel View</name><type>lookfrom</type><enabled type="bool">true</enabled>
+         <internal type="bool">true</internal>
+         <config>
+            <from-model type="bool">true</from-model>
+            <from-model-idx type="int">0</from-model-idx>
+            <x-offset-m type="double">0</x-offset-m>
+            <y-offset-m type="double">1.115</y-offset-m>
+            <z-offset-m type="double">4.66</z-offset-m>
+            <ground-level-nearplane-m type="double">0.05</ground-level-nearplane-m>
+            <default-field-of-view-deg type="double">51</default-field-of-view-deg>
+            <pitch-offset-deg type="double">-32</pitch-offset-deg>
          </config>
       </view>
        <view n="1"><config><target-z-offset-m type="double">8.65</target-z-offset-m></config></view>
@@ -49,17 +71,29 @@
          <title>Gloster Javelin FAW.9</title>
          <key><name>g / G</name><desc>Retract / extend landing gear</desc></key>
          <key><name>[ / ]</name><desc>Retract / extend flaps</desc></key>
+         <key><name>s</name><desc>Start both Sapphires at idle (cold start)</desc></key>
          <key><name>Ctrl+B</name><desc>Toggle wing airbrakes</desc></key>
          <key><name>Shift+B</name><desc>Toggle parking brake</desc></key>
       </help>
    </sim>
    <consumables><fuel><tank n="0"><name>Main</name></tank></fuel></consumables>
    <controls>
+      <engines><engine n="0"><master-bat type="bool">true</master-bat></engine></engines>
+      <circuit-breakers><turn-coordinator type="bool">true</turn-coordinator></circuit-breakers>
       <flight>
          <elevator-trim type="double">-0.24</elevator-trim>
          <aileron-trim type="double">0</aileron-trim>
       </flight>
       <gear><gear-down type="bool">true</gear-down></gear>
    </controls>
+   <input>
+      <keyboard>
+         <key n="115">
+            <name>s</name><desc>Start Sapphires</desc><repeatable>false</repeatable>
+            <binding><command>nasal</command><script>javelin.start();</script></binding>
+         </key>
+      </keyboard>
+   </input>
+   <nasal><javelin><file>Aircraft/Gloster-Javelin/Nasal/javelin.nas</file></javelin></nasal>
    <fdm><yasim><respect-external-gear-state type="bool">true</respect-external-gear-state></yasim></fdm>
 </PropertyList>

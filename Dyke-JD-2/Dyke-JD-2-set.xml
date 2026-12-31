@@ -2,10 +2,10 @@
 <PropertyList>
    <sim>
       <description>Dyke JD-2 Delta</description>
-      <aircraft-version>0.2.0</aircraft-version><minimum-fg-version>2020.3</minimum-fg-version>
+      <aircraft-version>0.3.0</aircraft-version><minimum-fg-version>2020.3</minimum-fg-version>
       <status>early development</status><flight-model>jsb</flight-model><aero>Dyke-JD-2</aero>
       <tags><tag>piston</tag></tags>
-      <model><path>Aircraft/Dyke-JD-2/Models/airframe.xml</path></model>
+      <model><path>Aircraft/Dyke-JD-2/Models/airframe.xml</path><material><instruments><factor type="double">.24</factor></instruments></material></model>
       <sound><path>Aircraft/Dyke-JD-2/Sounds/engine.xml</path></sound>
       <systems><path>Aircraft/Dyke-JD-2/Systems/services.xml</path></systems>
       <instrumentation><path>Aircraft/Dyke-JD-2/Systems/instruments.xml</path></instrumentation>
@@ -15,11 +15,11 @@
             <from-model type="bool">true</from-model>
             <from-model-idx type="int">0</from-model-idx>
             <x-offset-m type="double">0</x-offset-m>
-            <y-offset-m type="double">0.7</y-offset-m>
-            <z-offset-m type="double">1.97</z-offset-m>
+            <y-offset-m type="double">0.605</y-offset-m>
+            <z-offset-m type="double">1.99</z-offset-m>
             <ground-level-nearplane-m type="double">0.05</ground-level-nearplane-m>
-            <default-field-of-view-deg type="double">75</default-field-of-view-deg>
-            <pitch-offset-deg type="double">-16</pitch-offset-deg>
+            <default-field-of-view-deg type="double">80</default-field-of-view-deg>
+            <pitch-offset-deg type="double">-10</pitch-offset-deg>
          </config>
       </view>
       <view n="1"><config><target-z-offset-m type="double">2.87</target-z-offset-m></config></view>
@@ -32,11 +32,11 @@
             <from-model type="bool">true</from-model>
             <from-model-idx type="int">0</from-model-idx>
             <x-offset-m type="double">0</x-offset-m>
-            <y-offset-m type="double">0.7</y-offset-m>
-            <z-offset-m type="double">1.97</z-offset-m>
+            <y-offset-m type="double">0.605</y-offset-m>
+            <z-offset-m type="double">1.99</z-offset-m>
             <ground-level-nearplane-m type="double">0.05</ground-level-nearplane-m>
-            <default-field-of-view-deg type="double">75</default-field-of-view-deg>
-            <pitch-offset-deg type="double">-32</pitch-offset-deg>
+            <default-field-of-view-deg type="double">64</default-field-of-view-deg>
+            <pitch-offset-deg type="double">-26</pitch-offset-deg>
          </config>
       </view>
       <view n="101">
@@ -45,17 +45,18 @@
          <config>
             <from-model type="bool">true</from-model>
             <from-model-idx type="int">0</from-model-idx>
-            <x-offset-m type="double">0.31</x-offset-m>
-            <y-offset-m type="double">0.67</y-offset-m>
-            <z-offset-m type="double">3.0</z-offset-m>
+            <x-offset-m type="double">0.39</x-offset-m>
+            <y-offset-m type="double">0.54</y-offset-m>
+            <z-offset-m type="double">2.78</z-offset-m>
             <ground-level-nearplane-m type="double">0.05</ground-level-nearplane-m>
-            <default-field-of-view-deg type="double">75</default-field-of-view-deg>
-            <pitch-offset-deg type="double">-13</pitch-offset-deg>
+            <default-field-of-view-deg type="double">81</default-field-of-view-deg>
+            <pitch-offset-deg type="double">-12</pitch-offset-deg>
          </config>
       </view>
       <chase-distance-m type="double">-12.06</chase-distance-m>
       <tailless><engine-count type="int">1</engine-count><jet type="bool">false</jet>
-      <drag-rudder type="bool">false</drag-rudder></tailless>
+      <drag-rudder type="bool">false</drag-rudder>
+      <turn-gyro type="bool">true</turn-gyro></tailless>
       <help>
          <title>Dyke JD-2 Delta</title>
          <key><name>Arrow keys</name><desc>Pitch and roll</desc></key>
@@ -71,7 +72,8 @@
          <key><name>Ctrl+V</name><desc>Return to the cockpit view</desc></key>
          <line>Ground starts are cold with the parking brake set.</line>
          <line>Release the parking brake after startup when ready to taxi.</line>
-         <line>Three panel lamps show the gear down. Views include the rear bench.</line>
+         <line>Elevons control pitch and roll. No separate landing flaps.</line>
+         <line>Three green lamps indicate gear down. Cycle views for the panel and rear bench.</line>
       </help>
    </sim>
    <controls>

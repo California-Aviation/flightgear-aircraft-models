@@ -3,7 +3,7 @@ Cavalon 915iS (autogyro)
 For FlightGear   
 Release 0.80 (Alpha) 
 Upstream tested on FlightGear 2020.3.13; local revision checked on 2020.3.18.
-See readme.md for the local fidelity changes and measured simulator performance.
+See readme.md for variant selection, fidelity changes and measured simulator performance.
 
 Author: Sergei "Skydive" Solyshko
 
@@ -17,7 +17,7 @@ The aircraft is supplied as a complete ready-to-fly-aircraft
 _____________________________________________________________________________________________________
 GENERAL SPECIFICATIONS
 
-Specifications and performance figures below describe the reference aircraft.
+Specifications and performance figures below describe the reference landplane.
 
 Seats: ....................................... Two/Side by Side
 Empty Weight: ................................ 661 lb (300 kg nominal)
@@ -134,11 +134,14 @@ INSTALLATION
 From the directory containing Cavalon-915IS, run:
   fgfs --fg-aircraft="$PWD" --aircraft=Cavalon-915IS
 
-SIMULATOR CONTROLS
-Hold lowercase s to crank with ignition ON. With the engine running,
-the aircraft stationary, and the stick forward, hold Shift+R or either
-cockpit stick button to pre-rotate. Hold lowercase r to brake the rotor.
-See readme.md for the full startup and pre-rotation sequence.
+SIMULATOR CONTROLS (DEFAULT LANDPLANE)
+Tap e for a hot start with avionics, or add --prop:bool:/sim/hot-start=true.
+For manual starting, hold s to crank with ignition ON.
+Brake set, 2,000 engine RPM, stick forward: hold r to 300 rotor RPM.
+Release r, bring the stick aft, press B to release the brake and add full
+power smoothly. Ease forward to balance the nosewheel just clear.
+Sim lift-off at 560 kg: 67-68 KIAS. Climb: 60-63 KIAS. Approach: 50 KIAS.
+Hold Shift+R to brake the rotor when stopped. Press ? for aircraft help.
 
 LINKS
 http://en.wikipedia.org/wiki/Autogyro

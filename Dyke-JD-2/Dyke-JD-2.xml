@@ -2,7 +2,7 @@
 <fdm_config name="Dyke-JD-2" version="2.0" release="ALPHA">
    <metrics>
       <wingarea unit="M2">15.51</wingarea><wingspan unit="M">6.7</wingspan><chord unit="M">2.3149</chord>
-      <location name="AERORP" unit="M"><x>2.87</x><y>0</y><z>0</z></location><location name="EYEPOINT" unit="M"><x>1.97</x><y>0</y><z>0.7</z></location><location name="VRP" unit="M"><x>0</x><y>0</y><z>0</z></location>
+      <location name="AERORP" unit="M"><x>2.87</x><y>0</y><z>0</z></location><location name="EYEPOINT" unit="M"><x>1.99</x><y>0</y><z>0.605</z></location><location name="VRP" unit="M"><x>0</x><y>0</y><z>0</z></location>
    </metrics>
    <mass_balance>
       <emptywt unit="LBS">1000</emptywt>
@@ -14,35 +14,35 @@
    </mass_balance>
    <ground_reactions>
       <contact type="BOGEY" name="Nose">
-         <location unit="M"><x>0.95</x><y>0</y><z>-0.91</z></location>
+         <location unit="M"><x>0.95</x><y>0</y><z>-0.995</z></location>
          <static_friction>.81</static_friction><dynamic_friction>.57</dynamic_friction><rolling_friction>.029</rolling_friction>
          <spring_coeff unit="LBS/FT">3645.8</spring_coeff><damping_coeff unit="LBS/FT/SEC">278.3</damping_coeff>
          <max_steer unit="DEG">20</max_steer><brake_group>NONE</brake_group><retractable>1</retractable>
       </contact>
       <contact type="BOGEY" name="Left main">
-         <location unit="M"><x>3.19</x><y>-0.97</y><z>-0.94</z></location>
+         <location unit="M"><x>3.19</x><y>-0.97</y><z>-1.025</z></location>
          <static_friction>.81</static_friction><dynamic_friction>.57</dynamic_friction><rolling_friction>.029</rolling_friction>
          <spring_coeff unit="LBS/FT">7583.3</spring_coeff><damping_coeff unit="LBS/FT/SEC">578.9</damping_coeff>
          <max_steer unit="DEG">0</max_steer><brake_group>LEFT</brake_group><retractable>1</retractable>
       </contact>
       <contact type="BOGEY" name="Right main">
-         <location unit="M"><x>3.19</x><y>0.97</y><z>-0.94</z></location>
+         <location unit="M"><x>3.19</x><y>0.97</y><z>-1.025</z></location>
          <static_friction>.81</static_friction><dynamic_friction>.57</dynamic_friction><rolling_friction>.029</rolling_friction>
          <spring_coeff unit="LBS/FT">7583.3</spring_coeff><damping_coeff unit="LBS/FT/SEC">578.9</damping_coeff>
          <max_steer unit="DEG">0</max_steer><brake_group>RIGHT</brake_group><retractable>1</retractable>
       </contact>
       <contact type="STRUCTURE" name="Left tip">
-         <location unit="M"><x>4.630000000000001</x><y>-3.35</y><z>0.47</z></location>
+         <location unit="M"><x>3.305</x><y>-3.35</y><z>0.055</z></location>
          <static_friction>.48</static_friction><dynamic_friction>.39</dynamic_friction>
          <spring_coeff unit="LBS/FT">7000</spring_coeff><damping_coeff unit="LBS/FT/SEC">227.5</damping_coeff>
       </contact>
       <contact type="STRUCTURE" name="Right tip">
-         <location unit="M"><x>4.630000000000001</x><y>3.35</y><z>0.47</z></location>
+         <location unit="M"><x>3.305</x><y>3.35</y><z>0.055</z></location>
          <static_friction>.48</static_friction><dynamic_friction>.39</dynamic_friction>
          <spring_coeff unit="LBS/FT">7000</spring_coeff><damping_coeff unit="LBS/FT/SEC">227.5</damping_coeff>
       </contact>
       <contact type="STRUCTURE" name="Tail">
-         <location unit="M"><x>5.78</x><y>0</y><z>0.06000000000000001</z></location>
+         <location unit="M"><x>5.08</x><y>0</y><z>-0.117</z></location>
          <static_friction>.48</static_friction><dynamic_friction>.39</dynamic_friction>
          <spring_coeff unit="LBS/FT">7000</spring_coeff><damping_coeff unit="LBS/FT/SEC">227.5</damping_coeff>
       </contact>

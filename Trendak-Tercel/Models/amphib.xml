@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PropertyList>
+   <path>floats.ac</path>
+   <model>
+      <path>Aircraft/Trendak-Tercel/Models/tercel.xml</path>
+   </model>
+   <!-- Retain the main gear mounts as float strut attachments. -->
+   <animation>
+      <type>select</type>
+      <object-name>NoseFork</object-name>
+      <object-name>Spring leg</object-name>
+      <object-name>WheelN</object-name>
+      <object-name>WheelL</object-name>
+      <object-name>WheelR</object-name>
+      <condition><false/></condition>
+   </animation>
+   <animation>
+      <type>translate</type>
+      <object-name>Nose leg</object-name>
+      <object-name>Nose wheels</object-name>
+      <property>gear/gear[0]/position-norm</property>
+      <factor>-0.62</factor><offset-m>0.62</offset-m>
+      <axis><x>0</x><y>0</y><z>1</z></axis>
+   </animation>
+   <animation>
+      <type>rotate</type>
+      <object-name>Nose leg</object-name>
+      <object-name>Nose wheels</object-name>
+      <property>gear/amphib-steer-rad</property>
+      <factor>-57.29578</factor>
+      <center><x-m>-1.64</x-m><y-m>0</y-m><z-m>-0.51</z-m></center>
+      <axis><x>0</x><y>0</y><z>1</z></axis>
+   </animation>
+   <animation>
+      <type>translate</type>
+      <object-name>Main wheels</object-name>
+      <object-name>Main forks</object-name>
+      <property>gear/gear[1]/position-norm</property>
+      <factor>-0.324</factor><offset-m>0.324</offset-m>
+      <axis><x>0</x><y>0</y><z>1</z></axis>
+   </animation>
+   <animation>
+      <type>spin</type>
+      <object-name>Nose wheels</object-name>
+      <property>gear/gear[0]/rollspeed-ms</property>
+      <factor>85.26</factor>
+      <center><x-m>-1.64</x-m><y-m>0</y-m><z-m>-0.51</z-m></center>
+      <axis><x>0</x><y>-1</y><z>0</z></axis>
+   </animation>
+   <animation>
+      <type>spin</type>
+      <object-name>Main wheels</object-name>
+      <property>gear/gear[1]/rollspeed-ms</property>
+      <factor>64.96</factor>
+      <center><x-m>0.34</x-m><y-m>0</y-m><z-m>-0.475</z-m></center>
+      <axis><x>0</x><y>-1</y><z>0</z></axis>
+   </animation>
+   <animation>
+      <type>rotate</type>
+      <object-name>Water rudder</object-name>
+      <property>controls/flight/rudder</property>
+      <factor>30</factor>
+      <center><x-m>2.30</x-m><y-m>0.88</y-m><z-m>-0.16</z-m></center>
+      <axis><x>0</x><y>0</y><z>1</z></axis>
+   </animation>
+   <animation>
+      <type>rotate</type>
+      <object-name>Water rudder</object-name>
+      <property>gear/water-rudder/position-norm</property>
+      <factor>-100</factor><offset-deg>100</offset-deg>
+      <center><x-m>2.30</x-m><y-m>0.88</y-m><z-m>-0.16</z-m></center>
+      <axis><x>0</x><y>-1</y><z>0</z></axis>
+   </animation>
+   <animation>
+      <type>material</type><object-name>Gear lettering</object-name>
+      <emission><red>0.75</red><green>0.75</green><blue>0.7</blue></emission>
+   </animation>
+   <animation>
+      <type>material</type><object-name>Land</object-name>
+      <emission><red>0.03</red><green>0.85</green><blue>0.15</blue></emission>
+   </animation>
+   <animation>
+      <type>material</type><object-name>Sea</object-name>
+      <emission><red>0.05</red><green>0.5</green><blue>1</blue></emission>
+   </animation>
+   <animation>
+      <type>material</type><object-name>Rudder down</object-name>
+      <emission><red>1</red><green>0.54</green><blue>0.05</blue></emission>
+   </animation>
+   <animation>
+      <type>select</type><object-name>Land</object-name>
+      <condition><greater-than><property>gear/gear[0]/position-norm</property><value>0.999</value></greater-than></condition>
+   </animation>
+   <animation>
+      <type>select</type><object-name>Sea</object-name>
+      <condition><less-than><property>gear/gear[0]/position-norm</property><value>0.001</value></less-than></condition>
+   </animation>
+   <animation>
+      <type>select</type><object-name>Rudder down</object-name>
+      <condition><greater-than><property>gear/water-rudder/position-norm</property><value>0.99</value></greater-than></condition>
+   </animation>
+</PropertyList>

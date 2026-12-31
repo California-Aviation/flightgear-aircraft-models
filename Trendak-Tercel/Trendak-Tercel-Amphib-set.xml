@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PropertyList include="Trendak-Tercel-set.xml">
+   <sim>
+      <description>Trendak Tercel Amphib</description>
+      <variant-of>Trendak-Tercel</variant-of>
+      <long-description>Experimental float conversion of the twin-boom Tercel.
+         Twin stepped floats, retractable wheels and a folding water rudder.
+         Check weight and fuel before flying. Press ? for instructions.</long-description>
+      <tags>
+         <tag n="4">amphibious</tag>
+         <tag n="5">floats</tag>
+         <tag n="6">retractable-gear</tag>
+      </tags>
+      <aero>Trendak-Tercel-Amphib-yasim</aero>
+      <thumbnail>amphib.jpg</thumbnail>
+      <startup><splash-texture>Aircraft/Trendak-Tercel/amphib.jpg</splash-texture></startup>
+      <previews><preview>
+         <type>exterior</type><splash type="bool">true</splash><path>amphib.jpg</path>
+      </preview></previews>
+      <model><path>Aircraft/Trendak-Tercel/Models/amphib.xml</path></model>
+      <help>
+         <title>Trendak Tercel Amphib</title>
+         <key n="2"><name>B</name><desc>Toggle parking brake or simulated mooring</desc></key>
+         <text>START AND TAKEOFF
+560 kg max. Left trim preset for solo. Dual: Ctrl+5, then trim left.
+1. Tap e at rest. Brake or mooring set. h for engine and rotor RPM.
+2. Water: g for SEA (blue). Runway: G for LAND (green). RUD off.
+3. About 3,200 engine RPM. Stick near neutral. Hold r to 180-200 rotor RPM.
+4. Release r, ease stick aft, press B to release. Advance to full power.
+5. Level floats. Ease forward as nose rises. Clear near 48-53 KIAS.
+6. Climb at 57 KIAS. Retract runway wheels with g once clear.
+APPROACH AND LANDING
+49 KIAS. SEA for water, LAND for runway. Water rudder stowed.
+Control sink with power. Round out low, reduce to idle and land level.
+w: toggle water rudder for slow taxi only. B: moor below 3 kt or park.
+Stopped, below 150 rotor RPM: hold Shift+R to brake rotor.
+Ctrl+4 / Ctrl+6: trim left / right. Recheck as power changes.</text>
+      </help>
+      <checklists>
+         <checklist n="0">
+            <item n="0"><name>e: hot start, 560 kg max</name><value>Dual: Ctrl+5, then trim left</value></item>
+            <item n="1"><name>Brake or mooring</name><value>Set, about 3,200 engine RPM</value></item>
+            <item n="2"><name>Wheels / water rudder</name><value>g: SEA / G: LAND, RUD off</value></item>
+            <item n="3"><name>Stick near neutral</name><value>Hold r to 180-200 rotor RPM</value></item>
+            <item n="4"><name>Release r</name><value>Stick aft, B to release</value></item>
+            <item n="5"><name>Full power</name><value>Level floats, clear at 48-53 KIAS</value></item>
+            <item n="6"><name>Climb</name><value>57 KIAS, retract wheels (g)</value></item>
+         </checklist>
+         <checklist n="1">
+            <item n="0"><name>Wheels / water rudder</name><value>SEA or LAND, RUD off</value></item>
+            <item n="1"><name>Approach</name><value>49 KIAS, control sink with power</value></item>
+            <item n="2"><name>Round out low</name><value>Idle, floats level</value></item>
+            <item n="3"><name>Slow taxi</name><value>w: rudder, B: moor or park</value></item>
+            <item n="4"><name>Below 150 rotor RPM</name><value>Hold Shift+R to brake rotor</value></item>
+         </checklist>
+      </checklists>
+   </sim>
+   <gear><amphib-down type="bool">true</amphib-down></gear>
+   <controls>
+      <gear><water-rudder type="bool">false</water-rudder></gear>
+      <!-- Initial manual trim for the default right-seat pilot and 11 kg left ballast. -->
+      <flight><aileron-trim type="double">-0.28</aileron-trim></flight>
+   </controls>
+   <input><keyboard>
+      <key n="119">
+         <name>w</name><desc>Toggle water rudder</desc>
+         <binding><command>property-toggle</command><property>/controls/gear/water-rudder</property></binding>
+      </key>
+   </keyboard></input>
+   <nasal><tercel><file n="1">Aircraft/Trendak-Tercel/Nasal/amphib.nas</file></tercel></nasal>
+</PropertyList>

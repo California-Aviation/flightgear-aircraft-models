@@ -1,12 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <PropertyList>
-   <key n="82">
-      <name>R</name><desc>Pre-rotate</desc>
+   <!-- X11 can send Ctrl+4/5/6 as control codes instead of modified digits. -->
+   <key n="28">
+      <repeatable type="bool">true</repeatable>
+      <mod-ctrl><desc>Trim left</desc><binding>
+         <command>property-adjust</command><property>/controls/flight/aileron-trim</property>
+         <step type="double">-0.01</step><min type="double">-1</min>
+      </binding></mod-ctrl>
+   </key>
+   <key n="29">
+      <mod-ctrl><desc>Clear all trims</desc>
+         <binding><command>property-assign</command><property>/controls/flight/elevator-trim</property><value>0</value></binding>
+         <binding><command>property-assign</command><property>/controls/flight/aileron-trim</property><value>0</value></binding>
+         <binding><command>property-assign</command><property>/controls/flight/rudder-trim</property><value>0</value></binding>
+      </mod-ctrl>
+   </key>
+   <key n="30">
+      <repeatable type="bool">true</repeatable>
+      <mod-ctrl><desc>Trim right</desc><binding>
+         <command>property-adjust</command><property>/controls/flight/aileron-trim</property>
+         <step type="double">0.01</step><max type="double">1</max>
+      </binding></mod-ctrl>
+   </key>
+   <key n="101">
+      <name>e</name><desc>Hot start with avionics</desc>
+      <binding><command>nasal</command><script>tercel.hot_start()</script></binding>
+   </key>
+   <key n="114">
+      <name>r</name><desc>Pre-rotate</desc>
       <binding><command>nasal</command><script>tercel.prerotator(1)</script></binding>
       <mod-up><binding><command>nasal</command><script>tercel.prerotator(0)</script></binding></mod-up>
    </key>
-   <key n="114">
-      <name>r</name><desc>Brake rotor</desc>
+   <key n="82">
+      <name>R</name><desc>Brake rotor</desc>
       <binding><command>nasal</command><script>tercel.brake(1)</script></binding>
       <mod-up><binding><command>nasal</command><script>tercel.brake(0)</script></binding></mod-up>
    </key>

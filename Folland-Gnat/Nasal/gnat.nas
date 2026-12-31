@@ -57,7 +57,7 @@ if (!getprop("/sim/presets/onground") and vc >= 200) {
    setprop("/controls/gear/gear-down", 0);
    # Initial trim estimate from level-flight trials, linear in 1/q.
    var trim = "/controls/flight/elevator-trim";
-   if (math.abs(getprop(trim)+.02) < .00001) setprop(trim, math.min(-.004,.03-9000/(vc*vc)));
+   if (math.abs(getprop(trim)+.166667) < .00001) setprop(trim, math.min(-.006,.048-14500/(vc*vc)));
 }
 setprop("/controls/gear/gnat-down", getprop("/controls/gear/gear-down"));
 
@@ -104,7 +104,9 @@ var update = func {
    # schedule and the 3.5 degree datum change beyond the airbrake stop.
    var mach = getprop("/velocities/mach") or 0;
    var gearing = math.clamp(1 - .002*(speed-200) + 2*math.max(0,mach-.82),.32,1);
-   setprop("/controls/flight/gnat-elevator", gearing * (getprop("/controls/flight/elevator") or 0));
+   # Approximate the progressive cam with 40% gain at neutral and full travel at the stops.
+   var pitch = getprop("/controls/flight/elevator") or 0;
+   setprop("/controls/flight/gnat-elevator", gearing * pitch * (.4 + .6*math.abs(pitch)));
    setprop("/controls/flight/gnat-datum", -travel*3.5/15);
 
    # Display modification: full throw below 190 kt with three greens,

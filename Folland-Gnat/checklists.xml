@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PropertyList>
+   <group>
+      <name>Normal</name>
+      <checklist>
+         <title>Takeoff</title>
+         <auto-tutorial type="bool">false</auto-tutorial>
+         <item><name>Tailplane</name><value>6 deg nose-up</value></item>
+         <item><name>Flaps</name><value>0 or 20 deg</value></item>
+         <item><name>Airbrake</name><value>IN</value></item>
+         <item><name>Static power</name><value>82% THR / 90% RPM</value></item>
+         <item><name>Takeoff power</name><value>100% THR / 98-101% RPM</value></item>
+         <item><name>VR</name><value>100 KIAS</value></item>
+         <item><name>VLOF</name><value>135 KIAS</value></item>
+         <item><name>Gear UP</name><value>Above 145 KIAS</value></item>
+         <item><name>Flaps UP</name><value>Before 200 KIAS</value></item>
+      </checklist>
+      <checklist>
+         <title>Climb and cruise</title>
+         <auto-tutorial type="bool">false</auto-tutorial>
+         <item><name>Climb schedule</name><value>350 KIAS to M 0.82</value></item>
+         <item><name>Climb at 5,000 ft</name><value>100% THR / 94% RPM</value></item>
+         <item><name>Cruise at 3,500 ft</name><value>300 KIAS, clean</value></item>
+         <item><name>Cruise power</name><value>39% THR / 59% RPM</value></item>
+         <item><name>MMO to 9,500 ft</name><value>M 0.92</value></item>
+         <item><name>VMO above 9,500 ft</name><value>525 KIAS</value></item>
+      </checklist>
+      <checklist>
+         <title>Circuit</title>
+         <auto-tutorial type="bool">false</auto-tutorial>
+         <item><name>Joining fuel</name><value>400 lb MIN</value></item>
+         <item><name>VLO / VLE</name><value>250 KIAS</value></item>
+         <item><name>Flap selection to 20 deg</name><value>300 KIAS / M 0.70 MAX</value></item>
+         <item><name>VFE over 20 deg</name><value>200 KIAS</value></item>
+         <item><name>Downwind entry</name><value>200 KIAS</value></item>
+         <item><name>Airbrake / gear</name><value>IN / DOWN</value></item>
+         <item><name>Downwind</name><value>170 KIAS, 10 deg flap</value></item>
+         <item><name>Level power</name><value>23% THR / 50% RPM</value></item>
+      </checklist>
+      <checklist>
+         <title>Final and landing</title>
+         <auto-tutorial type="bool">false</auto-tutorial>
+         <item><name>Final turn</name><value>150 KIAS MIN</value></item>
+         <item><name>Flaps in turn</name><value>30 deg as required</value></item>
+         <item><name>Wings level</name><value>160 KIAS</value></item>
+         <item><name>VAPP</name><value>150 KIAS, 50 deg flap</value></item>
+         <item><name>3 deg approach</name><value>40% THR / 60% RPM</value></item>
+         <item><name>Until committed</name><value>55% RPM MIN</value></item>
+         <item><name>VREF at threshold</name><value>140 KIAS</value></item>
+         <item><name>Touchdown</name><value>130-135 KIAS</value></item>
+      </checklist>
+      <checklist>
+         <title>Go-around</title>
+         <auto-tutorial type="bool">false</auto-tutorial>
+         <item><name>Throttle</name><value>100%</value></item>
+         <item><name>Climb speed</name><value>160 KIAS</value></item>
+         <item><name>Gear</name><value>UP in climb</value></item>
+         <item><name>Flaps</name><value>UP at safe height</value></item>
+      </checklist>
+   </group>
+   <group>
+      <name>Emergency</name>
+      <checklist>
+         <title>Engine failure</title>
+         <auto-tutorial type="bool">false</auto-tutorial>
+         <item><name>Glide speed</name><value>180 KIAS</value></item>
+         <item><name>Glide range</name><value>2 NM per 1,000 ft</value></item>
+         <item><name>Sink, gear UP</name><value>2,500 ft/min</value></item>
+         <item><name>Sink, gear DOWN</name><value>3,500 ft/min</value></item>
+      </checklist>
+   </group>
+</PropertyList>

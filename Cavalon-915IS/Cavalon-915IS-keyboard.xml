@@ -2,8 +2,17 @@
 
 <PropertyList>  
   
-	<key n="82">
-		<name>R</name>
+	<key n="101">
+		<name>e</name>
+		<desc>Hot start with avionics</desc>
+		<binding>
+			<command>nasal</command>
+			<script>gyro.hot_start()</script>
+		</binding>
+	</key>
+
+	<key n="114">
+		<name>r</name>
 		<desc>Hold to pre-rotate the rotor</desc>
 		<binding>
 			<command>property-assign</command>
@@ -19,8 +28,8 @@
 		</mod-up>
 	</key>
 
-	<key n="114">
-	<name>r</name>
+	<key n="82">
+	<name>R</name>
 		<desc>Apply rotor brake</desc>
 		<binding>
 			<command>nasal</command>

@@ -50,14 +50,26 @@
 		<width>2</width>
 		<height>2</height>
 		<y>-120</y>
-		<x>-260</x>
+		<x>-278</x>
 		
-		<format>Rotor rpm:%5.0f</format>
+		<format>Rotor rpm:%6.0f</format>
 		<halign>center</halign>
 		<input>
 			<property>/rotors/main/rpm</property>
 		</input>
 		
+	</label>
+
+	<label>
+		<width>2</width>
+		<height>2</height>
+		<y>-136</y>
+		<x>-278</x>
+		<format>Engine rpm:%5.0f</format>
+		<halign>center</halign>
+		<input>
+			<property>/engines/engine[0]/rpm</property>
+		</input>
 	</label>
 
 </PropertyList>

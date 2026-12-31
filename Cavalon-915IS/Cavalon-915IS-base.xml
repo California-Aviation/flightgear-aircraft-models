@@ -144,76 +144,25 @@
 	</flight-recorder>  
 	
     <help>
-			<key>
-                <name>s</name>
-                <desc>Crank engine (ignition ON)</desc>
-            </key>
-			<key>
-                <name>B</name>
-                <desc>Toggle parking brake</desc>
-            </key>
-			<key>
-                <name>R</name>
-                <desc>Hold to pre-rotate the rotor</desc>
-            </key>
-			<key>
-                <name>r</name>
-                <desc>Apply rotor brake</desc>
-            </key>
-			<key>
-                <name>k</name>
-                <desc>Toggle Look Up</desc>
-            </key>
-			<key>
-                <name>l</name>
-                <desc>Toggle Look Down</desc>
-            </key>
-
-      <key>
-                <name>d</name>
-                <desc>Toggle Pilot Door</desc>
-            </key>
-
-      <key>
-                <name>D</name>
-                <desc>Toggle Copilot Door</desc>
-            </key>
-			
       <title>Cavalon-915IS (Autogyro)</title>
-      <line></line>
-      <line>   Start And Take Off</line>
-      <line>1: Set parking brake, turn ignition ON and hold lowercase s to start.</line>
-      <line>2: Turn avionics on; select fine propeller pitch (n, or the panel switch).</line>
-      <line>3: At about 2000 engine RPM, hold the stick forward and hold Shift+R</line>
-      <line>   (or a stick button) until rotor speed reaches about 300 RPM.</line>
-      <line>4: Release pre-rotation, bring the stick aft, release the brake (B)</line>
-      <line>   and progressively apply take-off power.</line>
-      <line>5: As you start rolling, ease the stick toward mid travel and check</line>
-      <line>   that rotor RPM increases. Balance the nosewheel just off the runway.</line>
-      <line>6: The handbook's lift-off reference is about 45 KIAS; this model needs more.</line>
-      <line>   Build airspeed in ground effect before climbing.</line>
-      <line></line>
-      <line>   Landing</line>
-      <line>1:Reduce power to 1/4</line>
-      <line>2:Wait to slow down. Don't force forward pitch.</line>
-      <line>3:When you slow down to 40-50 pitch down and hold ~50kt</line>
-      <line>4:Over the runway round off then reduce power and pitch up a little</line>
-      <line>5:Touch down and wait rotor to slow down somewhat.</line>
-      <line>6:Pull the stick full back to use rotor to slow down.</line>
-      <line></line>
-      <line>   Good to know</line>
-      <line>The rotor accelerates faster the more you pull the stick</line>
-      <line>This aircraft doesn't stall, but the rotor can slow down.</line>
-      <line>Keep rotor speed above 300 RPM in flight; limit 610 RPM.</line>
-      <line>VNE at sea level is 105 KIAS.</line>
-      <line></line>
-      <line>   Warning!</line>
-      <line>Avoid sudden movements. This can cause Pilot Induced Oscillation (PIO).</line>
-	    <line>Never force forward pitch. This can cause negative G.</line>
-	    <line>Use throttle first, stick later.</line>
-	    <line>Avoid flying at zero G! It is dangerous!</line>
-	    <line>Negative and zero G can cause a Power Pushover (PPO).</line>
-	  </help>
+      <key><name>e</name><desc>Hot start: engine and avionics on</desc></key>
+      <key><name>r</name><desc>Hold to pre-rotate; release to disengage</desc></key>
+      <key><name>B</name><desc>Toggle parking brake</desc></key>
+      <text>START AND TAKEOFF
+1. Tap e at rest. Leave the brake set. Check 2,000 engine RPM.
+2. Stick forward. Hold lowercase r to 300 rotor RPM, then release r.
+3. Bring the stick aft. Press B to release the brake. Add full power smoothly.
+4. Ease forward as the nose rises. Hold the nosewheel just clear.
+5. Let it lift off (about 67-68 KIAS at 560 kg in this model).
+6. Stay low until flying steadily. Climb at about 60-63 KIAS.
+APPROACH AND LANDING
+Approach at 50 KIAS. Control sink with power. Round out low, then idle.
+Touch down slightly nose up. When stopped, hold Shift+R to brake rotor.
+IN FLIGHT: 300-610 rotor RPM. Sea-level VNE 105 KIAS.
+Avoid abrupt inputs and zero or negative G. Never force the nose down.
+Manual: brake set, } both mags, crack throttle, hold s. Avionics on. n: fine pitch.
+k / l: look up / down.  d / D: pilot / copilot door.</text>
+    </help>
 
     <hud>
       <path n="1">Aircraft/Cavalon-915IS/Cavalon-915IS_hud.xml</path>

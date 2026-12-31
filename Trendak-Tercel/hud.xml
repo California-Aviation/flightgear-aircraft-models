@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PropertyList>
+   <name>Trendak Tercel HUD</name>
+   <import><path>Huds/default.xml</path></import>
+   <label>
+      <x>-260</x><y>-120</y>
+      <width>2</width><height>2</height>
+      <format>Rotor rpm:%6.0f</format>
+      <halign>center</halign>
+      <input><property>/rotors/main/rpm</property></input>
+   </label>
+   <label>
+      <x>-260</x><y>-136</y>
+      <width>2</width><height>2</height>
+      <format>Engine rpm:%5.0f</format>
+      <halign>center</halign>
+      <input><property>/engines/engine[0]/rpm</property></input>
+   </label>
+</PropertyList>

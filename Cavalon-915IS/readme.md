@@ -8,7 +8,7 @@ Cavalon has been designed and produced by a German company AutoGyro GmbH of Hild
 It was introduced at the 2011 Aero show in Friedrichshafen.
 The aircraft is supplied as a complete ready-to-fly-aircraft
 
-## General characteristics
+## General characteristics of the landplane
 
 Figures describe the reference aircraft. See the flight checks below for
 measured simulator performance.
@@ -31,8 +31,9 @@ measured simulator performance.
 
 ## Upstream release 0.80 (Alpha)
 
-Sergei “Skydive” Solyshko's add-on uses YASim and is based on the JT-5B by
-Edin Hozic (mr_no). Upstream tested on FlightGear 2020.3.13.
+Sergei “Skydive” Solyshko's [Cavalon add-on](https://github.com/Sky4Viper/Cavalon-915IS)
+uses YASim and is based on the JT-5B by Edin Hozic (mr_no). Upstream tested
+on FlightGear 2020.3.13. See [LICENSE](LICENSE) for redistribution terms.
 
 ## Installation and simulator controls
 
@@ -44,22 +45,43 @@ revision was tested with FlightGear 2020.3.18. From the directory containing
 fgfs --fg-aircraft="$PWD" --aircraft=Cavalon-915IS
 ```
 
-1. Set the parking brake (`B`), turn the cockpit ignition key to ON (or
-   select both mags with `}`), open the throttle slightly, then hold lowercase
-   `s` to crank the engine.
-2. Turn on the avionics and select fine propeller pitch (`n` or the cockpit
-   propeller switch).
-3. With the aircraft stationary, the rotor brake released, and the stick
-   forward, set about 2,000 engine RPM. Hold **Shift+R** or click and hold either
-   cockpit stick button until the rotor reaches about 300 RPM. The CLUTCH
-   light indicates that the simulated drive is engaged.
-4. Release the pre-rotator before moving the stick aft, releasing the parking
-   brake, and starting the takeoff roll. See **Help → Aircraft Help** for the
-   remaining takeoff sequence.
+Keep the `Amphib` subdirectory inside `Cavalon-915IS`. In the launcher,
+select the Cavalon and use the arrows beside its name to change variants.
+For command-line use, replace the `--aircraft` value above:
 
-Hold lowercase `r` to apply the rotor brake.
+| Aircraft ID | FlightGear model |
+| --- | --- |
+| `Cavalon-915IS` | Default landplane described below |
+| `Cavalon-915IS-Tuned` | [Experimental landplane](Tuned.md), revised rotor and roll trim |
+| `Cavalon-915IS-Amphib` | [Amphibian](Amphib/readme.md), 8.8 m rotor and retractable gear |
+| `Cavalon-915IS-Amphib-Tuned` | [Amphibian with revised flight dynamics](Amphib/readme.md#tuned-amphibian) |
 
-## Assessment
+Press `?` for the selected variant's instructions or open **Help → Checklists**.
+Speeds below are for the default landplane. KIAS means knots indicated.
+
+1. Tap **`e`** at rest for a hot start, or add `--prop:bool:/sim/hot-start=true`
+   to the launch command. This sets the parking brake, enables avionics,
+   selects fine pitch and starts the engine. Let it settle near 2,000 RPM.
+2. With the rotor brake released, hold the stick forward. Hold lowercase
+   **`r`** or either cockpit stick button until the rotor reaches **300 RPM**.
+   The CLUTCH light indicates drive engagement.
+3. Release `r`, bring the stick aft, press `B` to release the parking brake
+   and advance smoothly to full power. Ease the stick forward as the nose
+   rises and balance the nosewheel just clear of the runway.
+4. Let the aircraft lift off. At 560 kg the model needed **67–68 KIAS**.
+   Stay low until flying steadily, then settle into a **60–63 KIAS** climb.
+5. Approach at about **50 KIAS**. Control descent with power, round out
+   low and close the throttle. Touch down slightly nose up and allow the
+   rotor to slow. Once stopped, hold `Shift+R` to brake the rotor.
+
+For a manual start, leave the brake set, turn the ignition on (`}` selects
+both magnetos), crack the throttle and hold `s`. Switch on the avionics,
+select fine propeller pitch (`n`) and set about 2,000 RPM before step 2.
+
+Avoid abrupt stick inputs and pilot-induced oscillations. Use power first.
+Forcing the nose down risks zero or negative G and a power pushover.
+
+## Assessment of the default landplane
 
 The reference is the early **915iS with the Woodcomp KW-30 and the 8.4 m TOPP
 rotor**, using the [915iS handbook](https://auto-gyro.com/wp-content/uploads/2023/03/POH_CV915_1.1_EN.pdf)

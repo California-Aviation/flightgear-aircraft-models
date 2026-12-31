@@ -8,8 +8,34 @@ var ignition = func {
    setprop(mags, getprop(mags) ? 0 : 3);
 }
 
+var start_pending = getprop("/sim/hot-start");
+var starter_until = nil;
+var hot_start = func {
+   start_pending = 0;
+   if (starter_until != nil or getprop("/velocities/groundspeed-kt") >= 3) return;
+   var engine = "/controls/engines/engine[0]/";
+   setprop(engine ~ "master-bat", 1);
+   setprop(engine ~ "master-alt", 1);
+   setprop("/controls/switches/master-avionics", 1);
+   if (getprop("/engines/engine[0]/running")) return;
+   setprop("/controls/gear/brake-parking", 1);
+   setprop(engine ~ "magnetos", 3);
+   setprop(engine ~ "mixture", .77);
+   setprop(engine ~ "throttle", .24);
+   setprop(engine ~ "starter", 1);
+   starter_until = getprop("/sim/time/elapsed-sec") + 8;
+}
+
+var supported = func { return getprop("/gear/gear[1]/wow") and getprop("/gear/gear[2]/wow"); }
+
 var update = func {
-   var grounded = getprop("/gear/gear[1]/wow") and getprop("/gear/gear[2]/wow");
+   if (start_pending and getprop("/sim/sceneryloaded")) hot_start();
+   if (starter_until != nil and (getprop("/engines/engine[0]/running")
+         or getprop("/sim/time/elapsed-sec") >= starter_until)) {
+      setprop("/controls/engines/engine[0]/starter", 0);
+      starter_until = nil;
+   }
+   var grounded = supported();
    var rotor_rpm = getprop("/rotors/main/rpm") or 0;
    var brake_on = grounded and getprop("/controls/rotor/brake-command") and rotor_rpm <= 150;
    var engaged = grounded and (getprop("/velocities/groundspeed-kt") or 0) < 4
@@ -26,6 +52,9 @@ var update = func {
 var timer = maketimer(.05, update);
 setlistener("/sim/signals/fdm-initialized", func { timer.start() });
 setlistener("/sim/signals/reinit", func {
+   if (starter_until != nil) setprop("/controls/engines/engine[0]/starter", 0);
+   starter_until = nil;
+   start_pending = getprop("/sim/hot-start");
    prerotator(0);
    brake(0);
    setprop("/controls/rotor/prerotator-engaged", 0);

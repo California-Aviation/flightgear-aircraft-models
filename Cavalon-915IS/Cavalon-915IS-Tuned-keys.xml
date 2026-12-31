@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PropertyList>
+   <!-- On X11, Ctrl+4/5/6 may arrive as ASCII control characters. -->
+   <key n="28">
+      <repeatable type="bool">true</repeatable>
+      <mod-ctrl><desc>Trim left</desc><binding>
+         <command>property-adjust</command><property>/controls/flight/aileron-trim</property>
+         <step type="double">-0.01</step><min type="double">-1</min>
+      </binding></mod-ctrl>
+   </key>
+   <key n="29">
+      <mod-ctrl><desc>Clear manual trims</desc>
+         <binding><command>property-assign</command><property>/controls/flight/elevator-trim</property><value>0</value></binding>
+         <binding><command>property-assign</command><property>/controls/flight/aileron-trim</property><value>0</value></binding>
+         <binding><command>property-assign</command><property>/controls/flight/rudder-trim</property><value>0</value></binding>
+      </mod-ctrl>
+   </key>
+   <key n="30">
+      <repeatable type="bool">true</repeatable>
+      <mod-ctrl><desc>Trim right</desc><binding>
+         <command>property-adjust</command><property>/controls/flight/aileron-trim</property>
+         <step type="double">0.01</step><max type="double">1</max>
+      </binding></mod-ctrl>
+   </key>
+</PropertyList>
