@@ -1,0 +1,267 @@
+<fdm_config name="Douglas-D-558-II" version="2.0" release="ALPHA">
+   <metrics>
+      <wingarea unit="FT2">175</wingarea>
+      <wingspan unit="M">7.62</wingspan>
+      <chord unit="FT">7.000000</chord>
+      <location name="AERORP" unit="M"><x>6.81600</x><y>0.00000</y><z>0.00000</z></location>
+      <location name="EYEPOINT" unit="M"><x>3.28600</x><y>0.00000</y><z>0.80300</z></location>
+      <location name="VRP" unit="M"><x>0.00000</x><y>0.00000</y><z>0.00000</z></location>
+   </metrics>
+   <mass_balance>
+      <emptywt unit="LBS">9687</emptywt>
+      <location name="CG" unit="M"><x>6.81600</x><y>0.00000</y><z>0.00000</z></location>
+      <ixx unit="SLUG*FT2">9526.4106</ixx>
+      <iyy unit="SLUG*FT2">30584.1729</iyy>
+      <izz unit="SLUG*FT2">37287.7351</izz>
+   </mass_balance>
+   <ground_reactions>
+      <contact type="BOGEY" name="Nose">
+         <location unit="M"><x>2.77600</x><y>0.00000</y><z>-1.60500</z></location>
+         <static_friction>.78</static_friction><dynamic_friction>.57</dynamic_friction>
+         <rolling_friction>0.022</rolling_friction>
+         <spring_coeff unit="LBS/FT">20336.81</spring_coeff>
+         <damping_coeff unit="LBS/FT/SEC">1961.69</damping_coeff>
+         <max_steer unit="DEG">14</max_steer>
+         <brake_group>NONE</brake_group>
+         <retractable>1</retractable>
+      </contact>
+      <contact type="BOGEY" name="Left">
+         <location unit="M"><x>7.46300</x><y>-1.52000</y><z>-1.60500</z></location>
+         <static_friction>.78</static_friction><dynamic_friction>.57</dynamic_friction>
+         <rolling_friction>0.022</rolling_friction>
+         <spring_coeff unit="LBS/FT">35678.62</spring_coeff>
+         <damping_coeff unit="LBS/FT/SEC">3441.57</damping_coeff>
+         <max_steer unit="DEG">0</max_steer>
+         <brake_group>LEFT</brake_group>
+         <retractable>1</retractable>
+      </contact>
+      <contact type="BOGEY" name="Right">
+         <location unit="M"><x>7.46300</x><y>1.52000</y><z>-1.60500</z></location>
+         <static_friction>.78</static_friction><dynamic_friction>.57</dynamic_friction>
+         <rolling_friction>0.022</rolling_friction>
+         <spring_coeff unit="LBS/FT">35678.62</spring_coeff>
+         <damping_coeff unit="LBS/FT/SEC">3441.57</damping_coeff>
+         <max_steer unit="DEG">0</max_steer>
+         <brake_group>RIGHT</brake_group>
+         <retractable>1</retractable>
+      </contact>
+      <contact type="STRUCTURE" name="Keel 0">
+         <location unit="M"><x>1.30000</x><y>0.00000</y><z>-0.34600</z></location>
+         <static_friction>.63</static_friction><dynamic_friction>.52</dynamic_friction>
+         <spring_coeff unit="LBS/FT">29061</spring_coeff>
+         <damping_coeff unit="LBS/FT/SEC">2421.75</damping_coeff>
+      </contact>
+      <contact type="STRUCTURE" name="Keel 1">
+         <location unit="M"><x>4.89000</x><y>0.00000</y><z>-0.76900</z></location>
+         <static_friction>.63</static_friction><dynamic_friction>.52</dynamic_friction>
+         <spring_coeff unit="LBS/FT">29061</spring_coeff>
+         <damping_coeff unit="LBS/FT/SEC">2421.75</damping_coeff>
+      </contact>
+      <contact type="STRUCTURE" name="Keel 2">
+         <location unit="M"><x>11.48000</x><y>0.00000</y><z>-0.49300</z></location>
+         <static_friction>.63</static_friction><dynamic_friction>.52</dynamic_friction>
+         <spring_coeff unit="LBS/FT">29061</spring_coeff>
+         <damping_coeff unit="LBS/FT/SEC">2421.75</damping_coeff>
+      </contact>
+      <contact type="STRUCTURE" name="Keel 3">
+         <location unit="M"><x>12.80000</x><y>0.00000</y><z>-0.39400</z></location>
+         <static_friction>.63</static_friction><dynamic_friction>.52</dynamic_friction>
+         <spring_coeff unit="LBS/FT">29061</spring_coeff>
+         <damping_coeff unit="LBS/FT/SEC">2421.75</damping_coeff>
+      </contact>
+   </ground_reactions>
+   <propulsion>
+      <engine file="drive">
+         <feed>0</feed>
+         <thruster file="direct">
+            <location unit="M"><x>6.81600</x><y>0.00000</y><z>0.00000</z></location>
+            <orient unit="DEG"><roll>0</roll><pitch>0</pitch><yaw>0</yaw></orient>
+         </thruster>
+      </engine>
+      <tank type="FUEL" number="0">
+         <location unit="M"><x>6.81600</x><y>0.00000</y><z>0.00000</z></location>
+         <capacity unit="LBS">6100</capacity><contents unit="LBS">6100</contents>
+      </tank>
+   </propulsion>
+   <flight_control name="Research controls">
+      <property value="0">test/run</property>
+      <property value="0">test/mode</property>
+      <channel name="Actuators">
+         <fcs_function name="fcs/elevator-pos-norm">
+            <function>
+               <sum><property>fcs/elevator-cmd-norm</property><property>fcs/pitch-trim-cmd-norm</property></sum>
+            </function>
+            <clipto><min>-1</min><max>1</max></clipto>
+         </fcs_function>
+         <fcs_function name="fcs/aileron-pos-norm">
+            <function>
+               <sum><property>fcs/aileron-cmd-norm</property><property>fcs/roll-trim-cmd-norm</property></sum>
+            </function>
+            <clipto><min>-1</min><max>1</max></clipto>
+         </fcs_function>
+         <fcs_function name="fcs/rudder-pos-norm">
+            <function>
+               <sum><property>fcs/rudder-cmd-norm</property><property>fcs/yaw-trim-cmd-norm</property></sum>
+            </function>
+            <clipto><min>-1</min><max>1</max></clipto>
+         </fcs_function>
+         <fcs_function name="fcs/left-aileron-pos-norm">
+            <function>
+               <sum><product><value>1</value><property>fcs/aileron-pos-norm</property></product><product><value>0</value><property>fcs/elevator-pos-norm</property></product></sum>
+            </function>
+            <clipto><min>-1</min><max>1</max></clipto>
+         </fcs_function>
+         <fcs_function name="fcs/right-aileron-pos-norm">
+            <function>
+               <sum><product><value>-1</value><property>fcs/aileron-pos-norm</property></product><product><value>0</value><property>fcs/elevator-pos-norm</property></product></sum>
+            </function>
+            <clipto><min>-1</min><max>1</max></clipto>
+         </fcs_function>
+         <kinematic name="gear/gear-pos-norm">
+            <input>gear/gear-cmd-norm</input>
+            <traverse>
+               <setting><position>0</position><time>0</time></setting>
+               <setting><position>1</position><time>2.3</time></setting>
+            </traverse>
+         </kinematic>
+         <kinematic name="fcs/flap-pos-norm">
+            <input>fcs/flap-cmd-norm</input>
+            <traverse>
+               <setting><position>0</position><time>0</time></setting>
+               <setting><position>1</position><time>3</time></setting>
+            </traverse>
+         </kinematic>
+         <fcs_function name="test/power">
+            <function>
+               <product><value>1</value><property>fcs/throttle-cmd-norm</property></product>
+            </function>
+            <clipto><min>0</min><max>1</max></clipto>
+         </fcs_function>
+         <fcs_function name="test/firing">
+            <function>
+               <product>
+                  <property>test/run</property>
+                  <table>
+                     <independentVar lookup="row">propulsion/tank/contents-lbs</independentVar>
+                     <tableData>
+                        0 0
+                        0.01 1
+                     </tableData>
+                  </table>
+               </product>
+            </function>
+         </fcs_function>
+         <fcs_function name="test/output">
+            <function>
+               <product>
+                  <property>test/firing</property>
+                  <table>
+                     <independentVar lookup="row">test/power</independentVar>
+                     <tableData>
+                        0 0
+                        0.0499 0
+                        0.05 0.25
+                        0.2999 0.25
+                        0.3 0.5
+                        0.5499 0.5
+                        0.55 0.75
+                        0.7999 0.75
+                        0.8 1
+                     </tableData>
+                  </table>
+               </product>
+            </function>
+         </fcs_function>
+         <fcs_function name="fcs/throttle-pos-norm">
+            <function>
+               <product><value>1</value><property>test/output</property></product>
+            </function>
+         </fcs_function>
+         <fcs_function name="test/thrust-lb">
+            <function>
+               <product><value>6000</value><value>1</value><property>test/output</property></product>
+            </function>
+         </fcs_function>
+      </channel>
+   </flight_control>
+   <aerodynamics>
+      <function name="aero/test-cl">
+         <sum>
+            <table>
+               <independentVar lookup="row">aero/alpha-deg</independentVar>
+               <tableData>
+                  -90 0
+                  -35 -0.47
+                  -14 -0.733
+                  15.20968 1.078
+                  21.20968 0.77616
+                  45 0.54
+                  90 0
+               </tableData>
+            </table>
+            <product><value>0.374</value><property>fcs/flap-pos-norm</property></product>
+         </sum>
+      </function>
+      <axis name="LIFT">
+         <function name="aero/research-lift">
+            <product><product><property>aero/qbar-psf</property><property>metrics/Sw-sqft</property></product><property>aero/test-cl</property></product>
+         </function>
+      </axis>
+      <axis name="DRAG">
+         <function name="aero/research-drag">
+            <product>
+               <product><property>aero/qbar-psf</property><property>metrics/Sw-sqft</property></product>
+               <sum>
+                  <value>0.014</value>
+                  <product><value>0.12</value><property>aero/test-cl</property><property>aero/test-cl</property></product>
+                  <table>
+                     <independentVar lookup="row">aero/alpha-deg</independentVar>
+                     <tableData>
+                        -90 1.2
+                        -18 0.045
+                        -10 0
+                        15.20968 0
+                        35 0.37
+                        90 1.2
+                     </tableData>
+                  </table>
+                  <product><value>0.062</value><property>fcs/flap-pos-norm</property></product>
+                  <product><value>0.026</value><property>gear/gear-pos-norm</property></product>
+                  <table>
+                     <independentVar lookup="row">velocities/mach</independentVar>
+                     <tableData>
+                        0 0
+                        0.78 0
+                        0.93 0.00506
+                        1.05 0.022
+                        1.3 0.01892
+                        2 0.01408
+                        3.3 0.00858
+                     </tableData>
+                  </table>
+               </sum>
+            </product>
+         </function>
+      </axis>
+      <axis name="SIDE">
+         <function name="aero/research-side">
+            <product><product><property>aero/qbar-psf</property><property>metrics/Sw-sqft</property></product><sum><product><value>-0.53</value><property>aero/beta-rad</property></product><product><value>0.052</value><property>fcs/rudder-pos-norm</property></product></sum></product>
+         </function>
+      </axis>
+      <axis name="ROLL">
+         <function name="aero/research-roll">
+            <sum><value>0</value><product><product><product><property>aero/qbar-psf</property><property>metrics/Sw-sqft</property></product><value>1</value><property>metrics/bw-ft</property></product><sum><product><value>-0.075</value><property>aero/beta-rad</property></product><product><value>-0.48</value><property>aero/bi2vel</property><property>velocities/p-rad_sec</property></product><product><value>0.043</value><property>fcs/aileron-pos-norm</property></product></sum></product></sum>
+         </function>
+      </axis>
+      <axis name="PITCH">
+         <function name="aero/research-pitch">
+            <sum><value>0</value><product><product><product><property>aero/qbar-psf</property><property>metrics/Sw-sqft</property></product><value>1</value><property>metrics/cbarw-ft</property></product><sum><product><value>0.009</value><sum><value>3.58</value><product><value>-1</value><property>aero/alpha-deg</property></product></sum></product><product><value>-0.189</value><property>fcs/elevator-pos-norm</property></product><product><value>-6</value><property>aero/ci2vel</property><property>velocities/q-rad_sec</property></product></sum></product></sum>
+         </function>
+      </axis>
+      <axis name="YAW">
+         <function name="aero/research-yaw">
+            <sum><value>0</value><product><product><product><property>aero/qbar-psf</property><property>metrics/Sw-sqft</property></product><value>1</value><property>metrics/bw-ft</property></product><sum><product><value>0.125</value><property>aero/beta-rad</property></product><product><value>-0.29</value><property>aero/bi2vel</property><property>velocities/r-rad_sec</property></product><product><value>-0.035</value><property>fcs/rudder-pos-norm</property></product></sum></product></sum>
+         </function>
+      </axis>
+   </aerodynamics>
+</fdm_config>

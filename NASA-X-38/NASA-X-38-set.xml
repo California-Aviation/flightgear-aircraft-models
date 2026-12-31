@@ -1,0 +1,113 @@
+<PropertyList>
+   <sim>
+      <description>NASA X-38 (V-131R)</description>
+      <long-description>NASA X-38 (V-131R). Experimental JSBSim model. See Aircraft Checklists for test settings.</long-description>
+      <status>early development</status>
+      <aircraft-version>0.1.0</aircraft-version>
+      <minimum-fg-version>2020.3</minimum-fg-version>
+      <flight-model>jsb</flight-model>
+      <aero>NASA-X-38</aero>
+      <presets>
+         <altitude-ft type="double">20000</altitude-ft><airspeed-kt type="double">200</airspeed-kt>
+         <trim type="bool">true</trim>
+         <speed-set>knots</speed-set><onground type="bool">false</onground>
+      </presets>
+      <fuel-fraction type="double">1</fuel-fraction>
+      <model>
+         <path>Aircraft/NASA-X-38/Models/airframe.xml</path>
+         <material><instruments><factor type="double">.65</factor></instruments></material>
+      </model>
+      <sound><path>Aircraft/NASA-X-38/sound.xml</path></sound>
+      <systems><path>Aircraft/NASA-X-38/systems.xml</path></systems>
+      <view n="0">
+         <internal type="bool">true</internal>
+         <config>
+            <from-model type="bool">true</from-model>
+            <from-model-idx type="int">0</from-model-idx>
+            <x-offset-m type="double">0</x-offset-m>
+            <y-offset-m type="double">1.19</y-offset-m>
+            <z-offset-m type="double">1.42</z-offset-m>
+            <ground-level-nearplane-m type="double">0.05</ground-level-nearplane-m>
+            <default-field-of-view-deg type="double">78</default-field-of-view-deg>
+            <pitch-offset-deg type="double">-12</pitch-offset-deg>
+         </config>
+      </view>
+      <view n="100">
+         <name>Test Panel View</name><type>lookfrom</type><enabled type="bool">true</enabled>
+         <internal type="bool">true</internal>
+         <config>
+            <from-model type="bool">true</from-model>
+            <from-model-idx type="int">0</from-model-idx>
+            <x-offset-m type="double">0</x-offset-m>
+            <y-offset-m type="double">1.19</y-offset-m>
+            <z-offset-m type="double">1.42</z-offset-m>
+            <ground-level-nearplane-m type="double">0.05</ground-level-nearplane-m>
+            <default-field-of-view-deg type="double">57</default-field-of-view-deg>
+            <pitch-offset-deg type="double">-23</pitch-offset-deg>
+         </config>
+      </view>
+      <view n="1"><config><target-z-offset-m type="double">4.34</target-z-offset-m></config></view>
+      <view n="2"><config><target-z-offset-m type="double">4.34</target-z-offset-m></config></view>
+      <view n="5"><config><target-z-offset-m type="double">4.34</target-z-offset-m></config></view>
+      <chase-distance-m type="double">-16.076</chase-distance-m>
+      <help>
+         <title>NASA X-38 (V-131R)</title>
+         <key><name>j</name><desc>Deploy recovery system</desc></key>
+         <text>See Aircraft Checklists for flight phases and test speeds.</text>
+      </help>
+      <checklists>
+         <checklist>
+            <title>Drop and glide</title>
+            <auto-tutorial type="bool">false</auto-tutorial>
+            <item><name>Release</name><value>20,000 ft / 200 KCAS</value></item>
+            <item><name>Body flaps</name><value>Neutral / gear up</value></item>
+            <item><name>Glide</name><value>175-210 KCAS / AOA 10-14</value></item>
+            <item><name>VS1</name><value>138 KCAS / 16,000 lb</value></item>
+         </checklist>
+         <checklist>
+            <title>Recovery</title>
+            <auto-tutorial type="bool">false</auto-tutorial>
+            <item><name>Below 210 KCAS</name><value>Above 3,000 ft AGL</value></item>
+            <item><name>Drogue</name><value>j once / allow 12 s</value></item>
+            <item><name>Parafoil</name><value>33 kt GS / 1,140 fpm down</value></item>
+            <item><name>Steering</name><value>Small lateral inputs</value></item>
+            <item><name>Skids</name><value>G / confirm 100%</value></item>
+         </checklist>
+         <checklist>
+            <title>Flare</title>
+            <auto-tutorial type="bool">false</auto-tutorial>
+            <item><name>Line up</name><value>Wings level / into wind</value></item>
+            <item><name>40 ft AGL</name><value>Full aft / 100% brake</value></item>
+            <item><name>Touchdown</name><value>Hold aft to skid contact</value></item>
+            <item><name>Canopy</name><value>Automatic release</value></item>
+         </checklist>
+      </checklists>
+   </sim>
+   <controls>
+      <gear><gear-down type="bool">false</gear-down><brake-parking type="double">0</brake-parking></gear>
+      <engines><engine><master-bat type="bool">true</master-bat><throttle type="double">0</throttle></engine></engines>
+   </controls>
+   <input>
+      <keyboard>
+         <key n="106"><name>j</name><desc>Deploy recovery system</desc><binding><command>nasal</command><script>setprop('fdm/jsbsim/test/mode',1)</script></binding></key>
+      </keyboard>
+   </input>
+   <nasal>
+      <research>
+         <script><![CDATA[
+         var timer = maketimer(.02,func {
+            setprop("systems/vacuum/suction-inhg",getprop("controls/engines/engine/master-bat") ? 5 : 0);
+         });
+         setlistener("sim/signals/fdm-initialized",func {
+            if (getprop("sim/signals/fdm-initialized")) {
+               if (!getprop("sim/presets/onground")) {
+                  foreach (var a; ["aileron-trim","elevator-trim","rudder-trim"]) setprop("controls/flight/"~a,0);
+                  setprop("controls/engines/engine/throttle",0);
+               }
+               timer.start();
+            }
+         },1);
+         ]]></script>
+      </research>
+   </nasal>
+</PropertyList>

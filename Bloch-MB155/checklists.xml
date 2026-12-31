@@ -1,0 +1,39 @@
+<PropertyList>
+   <checklist>
+      <title>Start and takeoff</title>
+      <auto-tutorial type="bool">false</auto-tutorial>
+      <item><name>Test load</name><value>2,900 kg / sea level / IAS</value></item>
+      <item><name>Start</name><value>8% / rich / fine / hold s</value></item>
+      <item><name>Flap / trim</name><value>1 step (]) / -2%</value></item>
+      <item><name>Takeoff</name><value>100% / 2500 RPM / 914 mmHg</value></item>
+      <item><name>Tail</name><value>Light back pressure to tail rise</value></item>
+      <item><name>VLOF</name><value>167 km/h / gear up (g) in climb</value></item>
+   </checklist>
+   <checklist>
+      <title>Climb</title>
+      <auto-tutorial type="bool">false</auto-tutorial>
+      <item><name>Power</name><value>100% / 2500 RPM / 914 mmHg</value></item>
+      <item><name>Flaps up ([)</name><value>Above 181 km/h</value></item>
+      <item><name>Clean Vx / Vy</name><value>276 / 296 km/h</value></item>
+      <item><name>VS1</name><value>169 km/h clean / idle</value></item>
+      <item><name>VNO / VNE</name><value>455 / 575 km/h (sim)</value></item>
+   </checklist>
+   <checklist>
+      <title>Approach and landing</title>
+      <auto-tutorial type="bool">false</auto-tutorial>
+      <item><name>VFE</name><value>275 km/h (sim)</value></item>
+      <item><name>Gear / flap</name><value>G / full (37 deg)</value></item>
+      <item><name>VAPP</name><value>209 km/h / 3 deg</value></item>
+      <item><name>Final</name><value>29% / 2100 RPM / 444 mmHg</value></item>
+      <item><name>VREF</name><value>200 km/h / idle in flare</value></item>
+      <item><name>VS0</name><value>152 km/h / idle</value></item>
+   </checklist>
+   <checklist>
+      <title>Go-around</title>
+      <auto-tutorial type="bool">false</auto-tutorial>
+      <item><name>Power</name><value>100% / 2500 RPM / 914 mmHg</value></item>
+      <item><name>VAPP</name><value>209 km/h / flap to 1 step</value></item>
+      <item><name>Positive rate</name><value>Gear up (g)</value></item>
+      <item><name>Clean Vy</name><value>296 km/h / 2500 RPM</value></item>
+   </checklist>
+</PropertyList>

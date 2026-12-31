@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PropertyList>
+   <sim>
+      <description>Breguet Br.693 AB2</description>
+      <long-description>French WWII production variant, with a flight-test cockpit and provisional YASim performance.</long-description>
+      <aircraft-version>0.1.0</aircraft-version>
+      <minimum-fg-version>2020.3</minimum-fg-version>
+      <status>early development</status>
+      <tags><tag>piston</tag><tag>retractable-gear</tag></tags>
+      <flight-model>yasim</flight-model>
+      <aero>Breguet-Br693-yasim</aero>
+      <model>
+         <path>Aircraft/Breguet-Br693/Models/airframe.xml</path>
+         <material><instruments><factor type="double">.65</factor></instruments></material>
+      </model>
+      <sound><path>Aircraft/Breguet-Br693/Sounds/engine.xml</path></sound>
+      <checklists include="checklists.xml"/>
+      <flaps><setting n="0">0</setting><setting n="1">.35</setting><setting n="2">.67</setting><setting n="3">1</setting></flaps>
+      <view n="0">
+         <internal type="bool">true</internal>
+         <config>
+            <from-model type="bool">true</from-model>
+            <from-model-idx type="int">0</from-model-idx>
+            <x-offset-m type="double">0</x-offset-m>
+            <y-offset-m type="double">0.99</y-offset-m>
+            <z-offset-m type="double">2.05</z-offset-m>
+            <ground-level-nearplane-m type="double">0.05</ground-level-nearplane-m>
+            <default-field-of-view-deg type="double">80</default-field-of-view-deg>
+            <pitch-offset-deg type="double">-9.5</pitch-offset-deg>
+         </config>
+      </view>
+      <view n="100">
+         <name>Flight Test Panel View</name><type>lookfrom</type><enabled type="bool">true</enabled>
+         <internal type="bool">true</internal>
+         <config>
+            <from-model type="bool">true</from-model>
+            <from-model-idx type="int">0</from-model-idx>
+            <x-offset-m type="double">0</x-offset-m>
+            <y-offset-m type="double">0.99</y-offset-m>
+            <z-offset-m type="double">2.05</z-offset-m>
+            <ground-level-nearplane-m type="double">0.05</ground-level-nearplane-m>
+            <default-field-of-view-deg type="double">58</default-field-of-view-deg>
+            <pitch-offset-deg type="double">-24</pitch-offset-deg>
+         </config>
+      </view>
+      <view n="1"><config><target-z-offset-m type="double">4.75</target-z-offset-m></config></view>
+      <view n="2"><config><target-z-offset-m type="double">4.75</target-z-offset-m></config></view>
+      <view n="5"><config><target-z-offset-m type="double">4.75</target-z-offset-m></config></view>
+      <chase-distance-m type="double">-26.112</chase-distance-m>
+      <weight n="0"><name>Pilot</name><weight-lb type="double">178.574</weight-lb><min-lb type="double">0</min-lb><max-lb type="double">308.647</max-lb></weight>
+      <weight n="1"><name>Observer</name><weight-lb type="double">178.574</weight-lb><min-lb type="double">0</min-lb><max-lb type="double">308.647</max-lb></weight>
+      <weight n="2"><name>Test load</name><weight-lb type="double">2345.718</weight-lb><min-lb type="double">0</min-lb><max-lb type="double">2345.718</max-lb></weight>
+      <help>
+         <title>Breguet Br.693 AB2</title>
+         <key><name>s (hold)</name><desc>Crank the selected engine(s); check RPM</desc></key>
+         <key><name>g / G</name><desc>Gear up / down</desc></key>
+         <key><name>[ / ]</name><desc>Flaps up / down one step</desc></key>
+         <key><name>Shift+B</name><desc>Toggle parking brake</desc></key>
+      </help>
+   </sim>
+   <controls>
+      <engines>
+         <engine n="0"><magnetos type="int">3</magnetos><mixture type="double">1</mixture><propeller-pitch type="double">1</propeller-pitch><throttle type="double">0.08</throttle></engine>
+         <engine n="1"><magnetos type="int">3</magnetos><mixture type="double">1</mixture><propeller-pitch type="double">1</propeller-pitch><throttle type="double">0.08</throttle></engine>
+      </engines>
+      <flight><elevator-trim type="double">-0.04</elevator-trim></flight>
+      <gear><gear-down type="bool">true</gear-down></gear>
+   </controls>
+   <engines><engine n="0"><rpm type="double">0</rpm></engine><engine n="1"><rpm type="double">0</rpm></engine></engines>
+   <fdm><yasim><respect-external-gear-state type="bool">true</respect-external-gear-state></yasim></fdm>
+   <nasal><french><script><![CDATA[
+   # Reduce tailwheel travel above taxi speed. As its load falls, damp the
+   # ground loop about the mains with rudder. YASim +Z is up, rate in rad/s.
+   var reference = nil;
+   var ground = maketimer(.01, func {
+      var speed = getprop("/velocities/groundspeed-kt") or 0;
+      var blend = math.clamp((speed-12)/18,0,1);
+      var rudder = getprop("/controls/flight/rudder") or 0;
+      setprop("/controls/flight/tailwheel",rudder*(1-.85*blend));
+      var wow = getprop("/gear/gear[1]/wow") or getprop("/gear/gear[2]/wow");
+      var rate = getprop("/fdm/yasim/velocities/vrot-z") or 0;
+      var heading = getprop("/orientation/heading-deg");
+      # Release the heading reference when steering or braking.
+      if (reference==nil or !wow or speed<25 or abs(rudder)>.025 or
+          getprop("/controls/gear/brake-left") or getprop("/controls/gear/brake-right")) reference=heading;
+      var error = math.periodic(-180,180,reference-heading);
+      var gain = blend*math.min(1,70/math.max(speed,1));
+      var assist = gain*(28*rate+math.clamp(.14*error,-.35,.35));
+      setprop("/controls/flight/ground-damping",wow ? math.clamp(assist,-.82,.82) : 0);
+   });
+   var fuel = maketimer(.25, func {
+      var total = 0;
+      for (var i=0; i<2; i+=1) {
+         var f = getprop("/consumables/fuel/tank[" ~ i ~ "]/level-lbs");
+         if (f != nil) total += f;
+      }
+      setprop("/sim/french/fuel-percent", total*0.06872612);
+   });
+   setlistener("/sim/signals/fdm-initialized", func {
+      if (!getprop("/sim/signals/fdm-initialized")) return;
+      ground.start();
+      fuel.start();
+      if (getprop("/sim/presets/onground")) return;
+      for (var i=0; i<2; i+=1) {
+         var c = "/controls/engines/engine[" ~ i ~ "]/throttle";
+         var e = "/engines/engine[" ~ i ~ "]/rpm";
+         if (getprop(e) < 500) setprop(e, 1900);
+         if (getprop(c) <= .08) setprop(c, .66);
+      }
+   }, 1);
+   ]]></script></french></nasal>
+</PropertyList>

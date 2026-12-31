@@ -1,0 +1,24 @@
+<PropertyList>
+   <fx>
+      <engine>
+         <name>Radial 1</name><mode>looped</mode><path>Sounds/engine-prop.wav</path><property>engines/engine[0]/running</property>
+         <position x="-0.64000" y="2.08000" z="-0.12000"/>
+         <volume><property>engines/engine[0]/rpm</property><factor>.00014</factor><min>.08</min><max>.42</max></volume>
+         <pitch><property>engines/engine[0]/rpm</property><factor>.00048</factor><min>.34</min><max>1.4</max></pitch>
+      </engine>
+      <starter>
+         <name>Starter 1</name><mode>looped</mode><path>Sounds/cranking.wav</path>
+         <property>engines/engine[0]/cranking</property><volume><factor>.38</factor></volume>
+      </starter>
+      <engine>
+         <name>Radial 2</name><mode>looped</mode><path>Sounds/engine-prop.wav</path><property>engines/engine[1]/running</property>
+         <position x="-0.64000" y="-2.08000" z="-0.12000"/>
+         <volume><property>engines/engine[1]/rpm</property><factor>.00014</factor><min>.08</min><max>.42</max></volume>
+         <pitch><property>engines/engine[1]/rpm</property><factor>.00048</factor><min>.34</min><max>1.4</max></pitch>
+      </engine>
+      <starter>
+         <name>Starter 2</name><mode>looped</mode><path>Sounds/cranking.wav</path>
+         <property>engines/engine[1]/cranking</property><volume><factor>.38</factor></volume>
+      </starter>
+   </fx>
+</PropertyList>

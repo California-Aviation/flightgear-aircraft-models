@@ -1,0 +1,8 @@
+<PropertyList>
+   <fx>
+      <wind>
+         <name>Slipstream</name><mode>looped</mode><path>Sounds/wind.wav</path>
+         <volume><property>velocities/airspeed-kt</property><factor>.00068</factor><max>.32</max></volume>
+      </wind>
+   </fx>
+</PropertyList>

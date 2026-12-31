@@ -1,0 +1,14 @@
+<PropertyList>
+   <fx>
+      <drive>
+         <name>Powerplant</name><mode>looped</mode><path>Sounds/turboprop1.wav</path>
+         <property>fdm/jsbsim/test/output</property>
+         <volume><property>fdm/jsbsim/test/output</property><factor>.44</factor><min>.07</min></volume>
+         <pitch><property>fdm/jsbsim/test/output</property><factor>.83</factor><offset>.4</offset></pitch>
+      </drive>
+      <wind>
+         <name>Slipstream</name><mode>looped</mode><path>Sounds/wind.wav</path>
+         <volume><property>velocities/airspeed-kt</property><factor>.00068</factor><max>.32</max></volume>
+      </wind>
+   </fx>
+</PropertyList>

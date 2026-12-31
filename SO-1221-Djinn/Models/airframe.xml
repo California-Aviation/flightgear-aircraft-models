@@ -1,0 +1,81 @@
+<PropertyList>
+   <path>airframe.ac</path>
+   <animation><type>rotate</type><object-name>Rotor head</object-name><object-name>Head cap</object-name><object-name>Flybar</object-name><object-name>Flybar fulcrum</object-name><object-name>Paddle -1</object-name><object-name>Paddle 1</object-name><object-name>Grip 0</object-name><object-name>Pitch link 0</object-name><object-name>Blade 0</object-name><object-name>Nozzle 0</object-name><object-name>Outlet 0</object-name><object-name>Grip 1</object-name><object-name>Pitch link 1</object-name><object-name>Blade 1</object-name><object-name>Nozzle 1</object-name><object-name>Outlet 1</object-name><property>rotors/main/blade[0]/position-deg</property><factor>1</factor><offset-deg>0</offset-deg><center><x-m>0.00000</x-m><y-m>0.00000</y-m><z-m>2.62000</z-m></center><axis><x>0</x><y>0</y><z>1</z></axis></animation>
+   <animation><type>rotate</type><object-name>Cyclic 0</object-name><object-name>Cyclic 0 grip</object-name><property>controls/flight/elevator</property><factor>-13</factor><offset-deg>0</offset-deg><center><x-m>-0.68500</x-m><y-m>-0.23500</y-m><z-m>0.80000</z-m></center><axis><x>0</x><y>1</y><z>0</z></axis></animation>
+   <animation><type>rotate</type><object-name>Cyclic 0</object-name><object-name>Cyclic 0 grip</object-name><property>controls/flight/aileron</property><factor>-13</factor><offset-deg>0</offset-deg><center><x-m>-0.68500</x-m><y-m>-0.23500</y-m><z-m>0.80000</z-m></center><axis><x>1</x><y>0</y><z>0</z></axis></animation>
+   <animation><type>rotate</type><object-name>Collective 0</object-name><property>controls/rotor/collective</property><factor>34</factor><offset-deg>0</offset-deg><center><x-m>-0.38000</x-m><y-m>-0.44000</y-m><z-m>0.91000</z-m></center><axis><x>0</x><y>1</y><z>0</z></axis></animation>
+   <animation><type>rotate</type><object-name>Cyclic 1</object-name><object-name>Cyclic 1 grip</object-name><property>controls/flight/elevator</property><factor>-13</factor><offset-deg>0</offset-deg><center><x-m>-0.68500</x-m><y-m>0.23500</y-m><z-m>0.80000</z-m></center><axis><x>0</x><y>1</y><z>0</z></axis></animation>
+   <animation><type>rotate</type><object-name>Cyclic 1</object-name><object-name>Cyclic 1 grip</object-name><property>controls/flight/aileron</property><factor>-13</factor><offset-deg>0</offset-deg><center><x-m>-0.68500</x-m><y-m>0.23500</y-m><z-m>0.80000</z-m></center><axis><x>1</x><y>0</y><z>0</z></axis></animation>
+   <animation><type>rotate</type><object-name>Collective 1</object-name><property>controls/rotor/collective</property><factor>34</factor><offset-deg>0</offset-deg><center><x-m>-0.38000</x-m><y-m>0.03000</y-m><z-m>0.91000</z-m></center><axis><x>0</x><y>1</y><z>0</z></axis></animation>
+   <animation><type>rotate</type><object-name>Fin 0</object-name><property>controls/rotor/yaw</property><factor>-22</factor><offset-deg>0</offset-deg><center><x-m>3.32240</x-m><y-m>0.00000</y-m><z-m>0.87000</z-m></center><axis><x>0</x><y>0</y><z>1</z></axis></animation>
+   <animation><type>rotate</type><object-name>Blade 0</object-name><object-name>Nozzle 0</object-name><object-name>Outlet 0</object-name><property>rotors/main/blade[0]/flap-deg</property><factor>1</factor><offset-deg>0</offset-deg><center><x-m>0.00000</x-m><y-m>0.00000</y-m><z-m>2.62000</z-m></center><axis><x>1.0</x><y>0.0</y><z>0</z></axis></animation>
+   <animation><type>rotate</type><object-name>Blade 0</object-name><object-name>Nozzle 0</object-name><object-name>Outlet 0</object-name><property>rotors/main/blade[0]/incidence-deg</property><factor>1</factor><offset-deg>0</offset-deg><center><x-m>0.00000</x-m><y-m>0.00000</y-m><z-m>2.62000</z-m></center><axis><x>-0.0</x><y>1.0</y><z>0</z></axis></animation>
+   <animation><type>select</type><object-name>Blade 0</object-name><condition><not><greater-than><property>controls/rotor/nr</property><value>0.55</value></greater-than></not></condition></animation>
+   <animation><type>select</type><object-name>Nozzle 0</object-name><condition><not><greater-than><property>controls/rotor/nr</property><value>0.55</value></greater-than></not></condition></animation>
+   <animation><type>select</type><object-name>Outlet 0</object-name><condition><not><greater-than><property>controls/rotor/nr</property><value>0.55</value></greater-than></not></condition></animation>
+   <animation><type>rotate</type><object-name>Blade 1</object-name><object-name>Nozzle 1</object-name><object-name>Outlet 1</object-name><property>rotors/main/blade[1]/flap-deg</property><factor>1</factor><offset-deg>0</offset-deg><center><x-m>0.00000</x-m><y-m>0.00000</y-m><z-m>2.62000</z-m></center><axis><x>-1.0</x><y>1.2246467991473532e-16</y><z>0</z></axis></animation>
+   <animation><type>rotate</type><object-name>Blade 1</object-name><object-name>Nozzle 1</object-name><object-name>Outlet 1</object-name><property>rotors/main/blade[1]/incidence-deg</property><factor>1</factor><offset-deg>0</offset-deg><center><x-m>0.00000</x-m><y-m>0.00000</y-m><z-m>2.62000</z-m></center><axis><x>-1.2246467991473532e-16</x><y>-1.0</y><z>0</z></axis></animation>
+   <animation><type>select</type><object-name>Blade 1</object-name><condition><not><greater-than><property>controls/rotor/nr</property><value>0.55</value></greater-than></not></condition></animation>
+   <animation><type>select</type><object-name>Nozzle 1</object-name><condition><not><greater-than><property>controls/rotor/nr</property><value>0.55</value></greater-than></not></condition></animation>
+   <animation><type>select</type><object-name>Outlet 1</object-name><condition><not><greater-than><property>controls/rotor/nr</property><value>0.55</value></greater-than></not></condition></animation>
+   <animation><type>select</type><object-name>Rotor disc</object-name><condition><greater-than><property>controls/rotor/nr</property><value>0.55</value></greater-than></condition></animation>
+   <model><path>Aircraft/Instruments-3d/ai/ai.xml</path><offsets><x-m>-0.90200</x-m><y-m>-0.34300</y-m><z-m>1.53800</z-m></offsets></model>
+   <model><path>Aircraft/Instruments-3d/hi/hi.xml</path><offsets><x-m>-0.90200</x-m><y-m>-0.12700</y-m><z-m>1.53800</z-m></offsets></model>
+   <animation><type>select</type><object-name>attitude slow</object-name><condition><not><greater-than><property>instrumentation/attitude-indicator/spin</property><value>0.9</value></greater-than></not></condition></animation>
+   <animation><type>select</type><object-name>heading slow</object-name><condition><not><greater-than><property>instrumentation/heading-indicator/spin</property><value>0.9</value></greater-than></not></condition></animation>
+   <animation><type>rotate</type><object-name>IAS needle</object-name><property>instrumentation/airspeed-indicator/indicated-speed-kt</property><interpolation><entry><ind>0</ind><dep>-140.0</dep></entry><entry><ind>86.39308855291576</ind><dep>140.0</dep></entry></interpolation><center><x-m>-0.90800</x-m><y-m>-0.42900</y-m><z-m>1.54500</z-m></center><axis><x>-1</x><y>0</y><z>0</z></axis></animation>
+   <animation><type>rotate</type><object-name>Normal range</object-name><object-name>VNE</object-name><property>instrumentation/altimeter/pressure-alt-ft</property><interpolation><entry><ind>0</ind><dep>86.87000000000003</dep></entry><entry><ind>3000</ind><dep>77.14700000000002</dep></entry><entry><ind>6000</ind><dep>70.66500000000002</dep></entry><entry><ind>9000</ind><dep>60.942000000000036</dep></entry></interpolation><center><x-m>-0.90800</x-m><y-m>-0.42900</y-m><z-m>1.54500</z-m></center><axis><x>-1</x><y>0</y><z>0</z></axis></animation>
+   <animation><type>rotate</type><object-name>Kilometres</object-name><property>instrumentation/altimeter/indicated-altitude-ft</property><factor>0.0109728</factor><offset-deg>0</offset-deg><center><x-m>-0.90800</x-m><y-m>-0.23500</y-m><z-m>1.53800</z-m></center><axis><x>-1</x><y>0</y><z>0</z></axis></animation>
+   <animation><type>rotate</type><object-name>Hundreds of metres</object-name><property>instrumentation/altimeter/indicated-altitude-ft</property><factor>0.109728</factor><offset-deg>0</offset-deg><center><x-m>-0.90800</x-m><y-m>-0.23500</y-m><z-m>1.53800</z-m></center><axis><x>-1</x><y>0</y><z>0</z></axis></animation>
+   <animation><type>knob</type><object-name>Pressure knob</object-name>
+   <visible>true</visible><action><binding><command>property-adjust</command>
+   <property>instrumentation/altimeter/setting-hpa</property><factor>1</factor><min>880</min><max>1120</max><wrap>false</wrap>
+</binding></action></animation>
+<text><name>Figure 0</name><type>number-value</type><property>instrumentation/airspeed-indicator/indicated-speed-kt</property>
+<format>%.0f</format><scale>1.852</scale><font>Helvetica-Bold.txf</font><character-size>.0165</character-size>
+<axis-alignment>yz-plane</axis-alignment><alignment>center-center</alignment>
+<offsets><x-m>-0.90700</x-m><y-m>-0.42900</y-m><z-m>1.49900</z-m></offsets></text>
+<text><name>Figure 1</name><type>number-value</type><property>velocities/vertical-speed-fps</property>
+<format>%+.1f</format><scale>0.3048</scale><font>Helvetica-Bold.txf</font><character-size>.0165</character-size>
+<axis-alignment>yz-plane</axis-alignment><alignment>center-center</alignment>
+<offsets><x-m>-0.90700</x-m><y-m>-0.04300</y-m><z-m>1.53500</z-m></offsets></text>
+<text><name>Figure 2</name><type>number-value</type><property>instrumentation/altimeter/setting-hpa</property>
+<format>%.0f hPa</format><scale>1</scale><font>Helvetica-Bold.txf</font><character-size>.0165</character-size>
+<axis-alignment>yz-plane</axis-alignment><alignment>center-center</alignment>
+<offsets><x-m>-0.90700</x-m><y-m>-0.34200</y-m><z-m>1.48200</z-m></offsets></text>
+<text><name>Figure 3</name><type>number-value</type><property>instrumentation/altimeter/indicated-altitude-ft</property>
+<format>%.0f m</format><scale>0.3048</scale><font>Helvetica-Bold.txf</font><character-size>.0165</character-size>
+<axis-alignment>yz-plane</axis-alignment><alignment>center-center</alignment>
+<offsets><x-m>-0.90700</x-m><y-m>-0.23500</y-m><z-m>1.48200</z-m></offsets></text>
+<text><name>Figure 4</name><type>number-value</type><property>instrumentation/heading-indicator/indicated-heading-deg</property>
+<format>%03.0f DEG</format><scale>1</scale><font>Helvetica-Bold.txf</font><character-size>.0165</character-size>
+<axis-alignment>yz-plane</axis-alignment><alignment>center-center</alignment>
+<offsets><x-m>-0.90700</x-m><y-m>-0.12800</y-m><z-m>1.48200</z-m></offsets></text>
+<text><name>Figure 5</name><type>number-value</type><property>velocities/groundspeed-kt</property>
+<format>GS %.1f</format><scale>1.852</scale><font>Helvetica-Bold.txf</font><character-size>.0165</character-size>
+<axis-alignment>yz-plane</axis-alignment><alignment>center-center</alignment>
+<offsets><x-m>-0.90700</x-m><y-m>-0.42700</y-m><z-m>1.48200</z-m></offsets></text>
+<text><name>Figure 6</name><type>number-value</type><property>position/altitude-agl-ft</property>
+<format>%.1f</format><scale>0.3048</scale><font>Helvetica-Bold.txf</font><character-size>.0165</character-size>
+<axis-alignment>yz-plane</axis-alignment><alignment>center-center</alignment>
+<offsets><x-m>-0.90700</x-m><y-m>-0.04300</y-m><z-m>1.48200</z-m></offsets></text>
+<text><name>Figure 7</name><type>number-value</type><property>rotors/main/rpm</property>
+<format>%.0f</format><scale>1</scale><font>Helvetica-Bold.txf</font><character-size>.0165</character-size>
+<axis-alignment>yz-plane</axis-alignment><alignment>center-center</alignment>
+<offsets><x-m>-0.90700</x-m><y-m>-0.41600</y-m><z-m>1.43400</z-m></offsets></text>
+<text><name>Figure 8</name><type>number-value</type><property>controls/rotor/collective</property>
+<format>%.0f</format><scale>100</scale><font>Helvetica-Bold.txf</font><character-size>.0165</character-size>
+<axis-alignment>yz-plane</axis-alignment><alignment>center-center</alignment>
+<offsets><x-m>-0.90700</x-m><y-m>-0.32100</y-m><z-m>1.43400</z-m></offsets></text>
+<text><name>Figure 9</name><type>number-value</type><property>controls/rotor/fuel-percent</property>
+<format>%.0f</format><scale>1</scale><font>Helvetica-Bold.txf</font><character-size>.0165</character-size>
+<axis-alignment>yz-plane</axis-alignment><alignment>center-center</alignment>
+<offsets><x-m>-0.90700</x-m><y-m>-0.22600</y-m><z-m>1.43400</z-m></offsets></text>
+<text><name>Figure 10</name><type>number-value</type><property>controls/flight/elevator-trim</property>
+<format>%.0f</format><scale>100</scale><font>Helvetica-Bold.txf</font><character-size>.0165</character-size>
+<axis-alignment>yz-plane</axis-alignment><alignment>center-center</alignment>
+<offsets><x-m>-0.90700</x-m><y-m>-0.13100</y-m><z-m>1.43400</z-m></offsets></text>
+<animation><type>select</type><object-name>Rotor ready</object-name><condition><greater-than><property>controls/rotor/nr</property><value>0.95</value></greater-than></condition></animation>
+<animation><type>select</type><object-name>Drive on</object-name><condition><greater-than><property>controls/rotor/lit</property><value>0.5</value></greater-than></condition></animation>
+<animation><type>material</type><object-name>Figure 0</object-name><object-name>Figure 1</object-name><object-name>Figure 2</object-name><object-name>Figure 3</object-name><object-name>Figure 4</object-name><object-name>Figure 5</object-name><object-name>Figure 6</object-name><object-name>Figure 7</object-name><object-name>Figure 8</object-name><object-name>Figure 9</object-name><object-name>Figure 10</object-name><emission><red>.81</red><green>1</green><blue>.82</blue></emission></animation>
+</PropertyList>

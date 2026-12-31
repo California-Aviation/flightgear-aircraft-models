@@ -1,0 +1,5 @@
+<PropertyList>
+   <electrical><path>Aircraft/Generic/generic-electrical.xml</path></electrical>
+   <pitot/>
+   <static><tau>.3</tau></static>
+</PropertyList>

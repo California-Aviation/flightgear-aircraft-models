@@ -1,0 +1,105 @@
+<PropertyList>
+   <sim>
+      <description>Sud-Ouest SO.1221S Djinn</description>
+      <long-description>Two-seat Djinn with Palouste compressor, cold-air rotor tips and exhaust rudder.</long-description>
+      <aircraft-version>0.1.0</aircraft-version>
+      <minimum-fg-version>2020.3</minimum-fg-version>
+      <status>early development</status>
+      <tags><tag>helicopter</tag><tag>experimental</tag></tags>
+      <flight-model>yasim</flight-model>
+      <aero>SO-1221-Djinn-yasim</aero>
+      <model>
+         <path>Aircraft/SO-1221-Djinn/Models/airframe.xml</path>
+         <material><instruments><factor type="double">.65</factor></instruments></material>
+      </model>
+      <systems><path>Aircraft/SO-1221-Djinn/systems.xml</path></systems>
+      <sound><path>Aircraft/SO-1221-Djinn/sound.xml</path></sound>
+      <fuel-fraction type="double">1</fuel-fraction>
+      <weight n="0"><name>Crew and load</name><weight-lb type="double">330.693</weight-lb><min-lb>0</min-lb><max-lb>970.03</max-lb></weight>
+      <tipjet>
+         <rpm type="double">350</rpm><drive-w type="double">105000</drive-w>
+         <fuel-kg type="double">130</fuel-kg><flow type="double">88</flow>
+         <gain type="double">0.062</gain><yaw-gain type="double">0.024</yaw-gain>
+         <prop-rpm type="double">0</prop-rpm><transition-kt type="int">0</transition-kt>
+         <free-pitch-ratio type="double">1</free-pitch-ratio>
+         <entry-deg type="double">0</entry-deg><cruise-deg type="double">0</cruise-deg>
+         <cruise-kt type="double">0</cruise-kt>
+         <helicopter-kt type="double">0</helicopter-kt><free-kt type="double">0</free-kt>
+         <light-rpm type="double">0</light-rpm>
+      </tipjet>
+      <view n="0">
+         <internal type="bool">true</internal>
+         <config>
+            <from-model type="bool">true</from-model>
+            <from-model-idx type="int">0</from-model-idx>
+            <x-offset-m type="double">-0.235</x-offset-m>
+            <y-offset-m type="double">1.73</y-offset-m>
+            <z-offset-m type="double">-0.43</z-offset-m>
+            <ground-level-nearplane-m type="double">0.05</ground-level-nearplane-m>
+            <default-field-of-view-deg type="double">82</default-field-of-view-deg>
+            <pitch-offset-deg type="double">-11</pitch-offset-deg>
+         </config>
+      </view>
+      <view n="100">
+         <name>Rotor Panel View</name><type>lookfrom</type><enabled type="bool">true</enabled>
+         <internal type="bool">true</internal>
+         <config>
+            <from-model type="bool">true</from-model>
+            <from-model-idx type="int">0</from-model-idx>
+            <x-offset-m type="double">-0.235</x-offset-m>
+            <y-offset-m type="double">1.73</y-offset-m>
+            <z-offset-m type="double">-0.43</z-offset-m>
+            <ground-level-nearplane-m type="double">0.05</ground-level-nearplane-m>
+            <default-field-of-view-deg type="double">61</default-field-of-view-deg>
+            <pitch-offset-deg type="double">-26</pitch-offset-deg>
+         </config>
+      </view>
+      <view n="1"><config><target-z-offset-m type="double">0.00</target-z-offset-m></config></view>
+      <view n="2"><config><target-z-offset-m type="double">0.00</target-z-offset-m></config></view>
+      <view n="5"><config><target-z-offset-m type="double">0.00</target-z-offset-m></config></view>
+      <chase-distance-m type="double">-13.530</chase-distance-m>
+      <help>
+         <title>Sud-Ouest SO.1221S Djinn</title>
+         <key><name>s</name><desc>Start</desc></key>
+         <key><name>S</name><desc>Shut down</desc></key>
+         <text>Throttle (Page Up/Down) controls collective. Normal stick and rudder axes. See Aircraft Checklists for the flight sequence.</text>
+      </help>
+      <checklists>
+         <auto-tutorials type="bool">false</auto-tutorials>
+         <checklist>
+            <title>Start and lift</title>
+            <item><name>Test load</name><value>640 kg / sea level</value></item>
+            <item><name>Throttle</name><value>0% collective / tap s</value></item>
+            <item><name>Rotor</name><value>Green / near 345 RPM</value></item>
+            <item><name>Lift</name><value>56% throttle / vertical</value></item>
+            <item><name>Hover</name><value>About 51% / 345 RPM</value></item>
+         </checklist>
+         <checklist>
+            <title>Climb and cruise</title>
+            <item><name>Climb</name><value>56% throttle / 345 RPM</value></item>
+            <item><name>Accelerate</name><value>Ease to 5 deg nose down</value></item>
+            <item><name>91 km/h</name><value>59% throttle / near 345 RPM</value></item>
+            <item><name>RPM falling</name><value>Lower collective / ease nose up</value></item>
+            <item><name>VNE</name><value>130 km/h SL / follow red line</value></item>
+         </checklist>
+         <checklist>
+            <title>Approach and shutdown</title>
+            <item><name>Below 56 km/h</name><value>Aft cyclic to arrest drift</value></item>
+            <item><name>Hover</name><value>0 ground km/h / 51% / 345 RPM</value></item>
+            <item><name>Descent</name><value>About 47% / under 1.5 m/s</value></item>
+            <item><name>Touchdown</name><value>Throttle 0% / Shift+S to stop</value></item>
+         </checklist>
+      </checklists>
+   </sim>
+   <controls>
+      <gear><gear-down type="bool">true</gear-down><brake-parking type="double">1</brake-parking></gear>
+      <rotor><skids type="double">1</skids><run type="int">0</run><free type="int">0</free><prop-command type="double">0</prop-command></rotor>
+   </controls>
+   <input>
+      <keyboard>
+         <key n="115"><name>s</name><desc>Start</desc><binding><command>nasal</command><script>tipjet.start()</script></binding></key>
+         <key n="83"><name>S</name><desc>Shut down</desc><binding><command>nasal</command><script>tipjet.stop()</script></binding></key>
+      </keyboard>
+   </input>
+   <nasal><tipjet><file>Aircraft/SO-1221-Djinn/tipjet.nas</file></tipjet></nasal>
+</PropertyList>

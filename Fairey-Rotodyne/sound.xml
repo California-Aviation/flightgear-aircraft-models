@@ -1,0 +1,22 @@
+<PropertyList>
+   <fx>
+         <rotor>
+               <name>rotor</name><mode>looped</mode><path>Sounds/rotor.wav</path>
+               <property>controls/rotor/nr</property>
+               <volume><property>controls/rotor/nr</property><factor>0.46</factor><max>.55</max></volume>
+               <pitch><property>controls/rotor/nr</property><factor>1</factor><min>.22</min><max>1.6</max></pitch>
+            </rotor>
+            <drive>
+                  <name>drive</name><mode>looped</mode><path>Sounds/jet.wav</path>
+                  <property>controls/rotor/lit</property>
+                  <volume><property>controls/rotor/nr</property><factor>0.34</factor><max>.55</max></volume>
+                  <pitch><property>controls/rotor/nr</property><factor>1</factor><min>.22</min><max>1.6</max></pitch>
+               </drive>
+               <propellers>
+                     <name>propellers</name><mode>looped</mode><path>Sounds/turboprop1.wav</path>
+                     <property>controls/rotor/run</property>
+                     <volume><property>controls/rotor/nr</property><factor>0.28</factor><max>.55</max></volume>
+                     <pitch><property>controls/rotor/nr</property><factor>1</factor><min>.22</min><max>1.6</max></pitch>
+                  </propellers>
+            </fx>
+         </PropertyList>

@@ -1,0 +1,80 @@
+<airplane mass-kg="10900" mtow-kg="14969" version="2018.1">
+   <approach speed="48" aoa="0"/>
+   <cruise speed="160" alt="1000"/>
+   <cockpit x="6.39000" y="0.47000" z="3.10500"/>
+   <rotor name="main" x="0" y="0" z="6.76" nx="0" ny="0" nz="1" fx="1" fy="0" fz="0" ccw="1"
+      diameter="27.43" numblades="4" chord="0.686" rpm="152.8" weightperblade="812.36"
+      relbladecenter=".55" twist="-3" mincollective="0" maxcollective="14" forceatpitch-a="44907"
+      mincyclicail="-9" maxcyclicail="9" mincyclicele="-10" maxcyclicele="10"
+      dynamic="1" delta=".8" rellenflaphinge="0.0444"
+      flap0="-1" flap0factor="0" flapmin="-12" flapmax="14" number-of-parts="8" number-of-segments="8"
+      rel-len-blade-start=".09" rel-len-where-incidence-is-measured=".7" airfoil-lift-coefficient="5.85"
+      airfoil-incidence-no-lift="0" airfoil-drag-coefficient0=".012" airfoil-drag-coefficient1=".32"
+      incidence-stall-zero-speed="15" incidence-stall-half-sonic-speed="12" stall-change-over="8"
+      lift-factor-stall=".2" drag-factor-stall="2" translift-ve="16" translift-maxfactor="1.1"
+      ground-effect-constant=".04" rotor-correction-factor="1.1" dragfactor="0.32" downwashfactor=".24">
+      <control-input axis="/controls/rotor/collective" control="COLLECTIVE" src0="0" src1="1" dst0="-1" dst1="1"/>
+      <control-input axis="/controls/rotor/long" control="CYCLICELE"/>
+      <control-input axis="/controls/rotor/lat" control="CYCLICAIL"/>
+   </rotor>
+   <rotorgear max-power-engine="3900" engine-prop-factor=".018" engine-accel-limit="9"
+      rotorgear-friction="11.700" yasimdragfactor="17" yasimliftfactor="140">
+      <control-input axis="/controls/rotor/power" control="ROTORGEARENGINEON"/>
+   </rotorgear>
+   <fuselage ax="7.83" ay="0" az="2.56" bx="-4.2282" by="0" bz="2.56" width="2.54" taper=".46" midpoint=".55"/>
+   <fuselage ax="-4.2282" ay="0" az="2.56" bx="-9.71" by="0" bz="2.56" width="2.54" taper=".13" midpoint="0"/>
+   <thruster x="0" y="6.8575" z="2.56" vx="-1" vy="0" vz="0" thrust="3995.12677">
+      <control-input axis="/controls/rotor/reaction" control="THROTTLE" src0="-1" src1="1" dst0="-1" dst1="1"/>
+   </thruster>
+   <thruster x="0" y="-6.8575" z="2.56" vx="1" vy="0" vz="0" thrust="3995.12677">
+      <control-input axis="/controls/rotor/reaction" control="THROTTLE" src0="-1" src1="1" dst0="-1" dst1="1"/>
+   </thruster>
+   <wing x="0.646" y="0" z="3.84" chord="3.23" length="7.085" taper="0.9195" incidence="0">
+      <stall aoa="15" width="4" peak="1.4"/>
+      <flap1 start=".64" end=".97" lift="1.25" drag="1.2"/>
+      <control-input axis="/controls/rotor/lat" control="FLAP1" split="1"/>
+      <control-output control="FLAP1" side="left" prop="/surface-positions/left-aileron-pos-norm"/>
+      <control-output control="FLAP1" side="right" prop="/surface-positions/right-aileron-pos-norm"/>
+   </wing>
+   <thruster x="2.97000" y="3.73000" z="2.99000" vx="1" vy="0" vz="0" thrust="11044.7351">
+      <control-input axis="/controls/rotor/prop" control="THROTTLE"/>
+      <control-input axis="/controls/rotor/yaw" control="THROTTLE" src0="-1" src1="1" dst0="-0.2" dst1="0.2"/>
+   </thruster>
+   <thruster x="2.97000" y="-3.73000" z="2.99000" vx="1" vy="0" vz="0" thrust="11044.7351">
+      <control-input axis="/controls/rotor/prop" control="THROTTLE"/>
+      <control-input axis="/controls/rotor/yaw" control="THROTTLE" src0="-1" src1="1" dst0="0.2" dst1="-0.2"/>
+   </thruster>
+   <mstab x="-7.8149999999999995" y="0" z="3.4761" length="3.53" chord="1.9949999999999999" taper=".84" dihedral="0" incidence="-4.5">
+      <stall aoa="16" width="4" peak="1.4"/>
+      <flap0 start=".12" end=".98" lift="1.25" drag="1.24"/>
+      <control-input axis="/controls/rotor/long" control="FLAP0"/>
+      <control-output control="FLAP0" prop="/surface-positions/elevator-pos-norm"/>
+   </mstab>
+   <vstab x="-7.752" y="-3.53" z="1.38" chord="2.1" length="4.11" taper=".75"/>
+   <vstab x="-7.752" y="3.53" z="1.38" chord="2.1" length="4.11" taper=".75"/>
+   <gear x="6.10000" y="0.00000" z="0.00000" compression="0.1368" spring="1.5" damp="1" stiction="1" sfric=".85" dfric=".65">
+      <control-input axis="/controls/gear/gear-down" control="EXTEND"/>
+      <control-speed control="EXTEND" transition-time="5"/>
+      <control-output control="EXTEND" prop="/gear/gear[0]/position-norm"/>
+      <control-input axis="/controls/flight/rudder" control="STEER" src0="-1" src1="1" dst0="-.25" dst1=".25"/>
+   </gear>
+   <gear x="-1.30000" y="3.73000" z="0.00000" compression="0.1968" spring="1.5" damp="1" stiction="1" sfric=".85" dfric=".65">
+      <control-input axis="/controls/gear/gear-down" control="EXTEND"/>
+      <control-speed control="EXTEND" transition-time="5"/>
+      <control-output control="EXTEND" prop="/gear/gear[1]/position-norm"/>
+      <control-input axis="/controls/gear/brake-parking" control="BRAKE"/>
+      <control-input axis="/controls/gear/brake-left" control="BRAKE"/>
+   </gear>
+   <gear x="-1.30000" y="-3.73000" z="0.00000" compression="0.1968" spring="1.5" damp="1" stiction="1" sfric=".85" dfric=".65">
+      <control-input axis="/controls/gear/gear-down" control="EXTEND"/>
+      <control-speed control="EXTEND" transition-time="5"/>
+      <control-output control="EXTEND" prop="/gear/gear[2]/position-norm"/>
+      <control-input axis="/controls/gear/brake-parking" control="BRAKE"/>
+      <control-input axis="/controls/gear/brake-right" control="BRAKE"/>
+   </gear>
+   <ballast x="0" y="0" z="6.76" mass-kg="1472"/>
+   <ballast x="1.13" y="-2.9094" z="1.6640" mass-kg="2507.000"/>
+   <ballast x="1.13" y="2.9094" z="1.6640" mass-kg="2507.000"/>
+   <weight x="0" y="0" z="2.0992" mass-prop="/sim/weight[0]/weight-lb"/>
+   <tank x="0" y="0" z="1.9968" capacity-kg="2100"/>
+</airplane>
