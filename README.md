@@ -4,8 +4,8 @@ California Aviation maintains these models for simulator-based flight training
 and familiarization, and for historical and aeronautical study. The collection
 includes original models and variants or updates of existing FlightGear aircraft.
 The models are at different stages of development; see the aircraft notes for
-fidelity, limitations, and test results. See the individual packages for upstream
-credits and licensing information where provided.
+fidelity, limitations, and test results. See [Asset provenance and licensing](PROVENANCE.md)
+for origins and terms by aircraft.
 
 ## Aircraft
 
@@ -30,6 +30,4 @@ credits and licensing information where provided.
    fgfs --fg-aircraft="$PWD" --aircraft=DH-Vampire
    ```
 
-The repository includes the model files needed to fly. Some aircraft notes
-refer to shared rebuild scripts that are not included in this checkout. Check
-the aircraft notes for dependencies and special starts.
+Check the aircraft notes for dependencies and special starts.
