@@ -1,0 +1,4 @@
+<rocket_engine name="Hybrid equivalent">
+   <isp>234.3750000</isp><maxthrottle>1</maxthrottle><minthrottle>.0001</minthrottle>
+   <slfuelflowmax unit="LBS/SEC">160</slfuelflowmax><sloxiflowmax unit="LBS/SEC">0</sloxiflowmax>
+</rocket_engine>

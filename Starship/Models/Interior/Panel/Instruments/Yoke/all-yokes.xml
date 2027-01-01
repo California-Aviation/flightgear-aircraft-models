@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+
+<PropertyList>
+
+  <!-- Pilot -->
+  <model>
+    <path>yoke.xml</path>
+    <offsets>
+      <x-m>  0.387 </x-m>
+      <y-m> -0.390 </y-m>
+      <z-m>  0.021 </z-m>
+      <pitch-deg> -30 </pitch-deg>
+    </offsets>
+  </model>
+
+  <!-- Copilot -->
+  <model>
+    <path>yoke.xml</path>
+    <offsets>
+      <x-m> 0.387 </x-m>
+      <y-m> 0.390 </y-m>
+      <z-m> 0.021 </z-m>
+      <pitch-deg> -30 </pitch-deg>
+    </offsets>
+  </model>
+
+</PropertyList>

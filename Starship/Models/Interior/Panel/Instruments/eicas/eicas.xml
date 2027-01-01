@@ -1,0 +1,498 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+
+<PropertyList>
+
+  <path>eicas.ac</path>
+
+  <animation>
+    <object-name>tour</object-name>
+    <object-name>back</object-name>
+    <object-name>face</object-name>
+    <object-name>ITTLneedle</object-name>
+    <object-name>ITTL100</object-name>
+    <object-name>ITTL10</object-name>
+    <object-name>ITTL1</object-name>
+    <object-name>ITTRneedle</object-name>
+    <object-name>ITTR100</object-name>
+    <object-name>ITTR10</object-name>
+    <object-name>ITTR1</object-name>
+    <object-name>TORQLneedle</object-name>
+    <object-name>TORQL100</object-name>
+    <object-name>TORQL10</object-name>
+    <object-name>TORQL1</object-name>
+    <object-name>TORQRneedle</object-name>
+    <object-name>TORQR100</object-name>
+    <object-name>TORQR10</object-name>
+    <object-name>TORQR1</object-name>
+    <object-name>N1Lneedle</object-name>
+    <object-name>N1L100</object-name>
+    <object-name>N1L10</object-name>
+    <object-name>N1L1</object-name>
+    <object-name>N1Rneedle</object-name>
+    <object-name>N1R100</object-name>
+    <object-name>N1R10</object-name>
+    <object-name>N1R1</object-name>
+
+    <object-name>vitre</object-name>
+  </animation>
+
+  <animation>
+    <type>noshadow</type>
+    <object-name>tour</object-name>
+    <object-name>back</object-name>
+    <object-name>face</object-name>
+    <object-name>ITTLneedle</object-name>
+    <object-name>ITTL100</object-name>
+    <object-name>ITTL10</object-name>
+    <object-name>ITTL1</object-name>
+    <object-name>ITTRneedle</object-name>
+    <object-name>ITTR100</object-name>
+    <object-name>ITTR10</object-name>
+    <object-name>ITTR1</object-name>
+    <object-name>TORQLneedle</object-name>
+    <object-name>TORQL100</object-name>
+    <object-name>TORQL10</object-name>
+    <object-name>TORQL1</object-name>
+    <object-name>TORQRneedle</object-name>
+    <object-name>TORQR100</object-name>
+    <object-name>TORQR10</object-name>
+    <object-name>TORQR1</object-name>
+    <object-name>N1Lneedle</object-name>
+    <object-name>N1L100</object-name>
+    <object-name>N1L10</object-name>
+    <object-name>N1L1</object-name>
+    <object-name>N1Rneedle</object-name>
+    <object-name>N1R100</object-name>
+    <object-name>N1R10</object-name>
+    <object-name>N1R1</object-name>
+    <object-name>vitre</object-name>
+  </animation>
+
+  <!-- working for Compositor -->
+  <effect>
+    <inherits-from>../../../../Effects/Glass/glass</inherits-from>
+    <object-name>vitre</object-name>
+  </effect>
+
+  <animation>
+    <type>material</type>
+    <object-name>face</object-name>
+    <object-name>ITTLneedle</object-name>
+    <object-name>ITTL100</object-name>
+    <object-name>ITTL10</object-name>
+    <object-name>ITTL1</object-name>
+    <object-name>ITTRneedle</object-name>
+    <object-name>ITTR100</object-name>
+    <object-name>ITTR10</object-name>
+    <object-name>ITTR1</object-name>
+    <object-name>TORQLneedle</object-name>
+    <object-name>TORQL100</object-name>
+    <object-name>TORQL10</object-name>
+    <object-name>TORQL1</object-name>
+    <object-name>TORQRneedle</object-name>
+    <object-name>TORQR100</object-name>
+    <object-name>TORQR10</object-name>
+    <object-name>TORQR1</object-name>
+    <object-name>N1Lneedle</object-name>
+    <object-name>N1L100</object-name>
+    <object-name>N1L10</object-name>
+    <object-name>N1L1</object-name>
+    <object-name>N1Rneedle</object-name>
+    <object-name>N1R100</object-name>
+    <object-name>N1R10</object-name>
+    <object-name>N1R1</object-name>
+    <condition>
+      <property>/controls/electric/battery-switch</property>
+    </condition>
+    <emission>
+      <factor-prop>controls/lighting/instruments-norm</factor-prop>
+      <red>   0.50 </red>
+      <green> 0.40 </green>
+      <blue>  0.30 </blue>
+    </emission>
+  </animation>
+
+  <animation>
+    <type>select</type>
+    <object-name>back</object-name>
+    <condition>
+      <not><property>/controls/electric/battery-switch</property></not>
+    </condition>
+  </animation>
+
+  <!-- ITT -->
+  <animation>
+    <type>rotate</type>
+    <object-name>ITTLneedle</object-name>
+    <property>engines/engine[0]/itt-norm</property>
+    <interpolation>
+      <entry><ind> 0 </ind><dep>   0 </dep></entry>
+      <entry><ind> 1 </ind><dep> 232 </dep></entry>
+    </interpolation>
+    <center>
+      <x-m>  0.00000 </x-m>
+      <y-m> -0.05673 </y-m>
+      <z-m>  0.06092 </z-m>
+    </center>
+    <axis>
+      <x> -1 </x>
+      <y>  0 </y>
+      <z>  0 </z>
+    </axis>
+  </animation>
+
+  <animation>
+    <type>textranslate</type>
+    <object-name>ITTL100</object-name>
+    <property>engines/engine[0]/cht-degC</property>
+    <factor>0.001</factor>
+    <step>100</step>
+    <bias>0.5</bias>
+    <axis>
+      <x> 0 </x>
+      <y> 1 </y>
+      <z> 0 </z>
+    </axis>
+  </animation>
+
+  <animation>
+    <type>textranslate</type>
+    <object-name>ITTL10</object-name>
+    <property>engines/engine[0]/cht-degC</property>
+    <factor>0.01</factor>
+    <step>10</step>
+    <bias>0.5</bias>
+    <axis>
+      <x> 0 </x>
+      <y> 1 </y>
+      <z> 0 </z>
+    </axis>
+  </animation>
+
+  <animation>
+    <type>textranslate</type>
+    <object-name>ITTL1</object-name>
+    <property>engines/engine[0]/cht-degC</property>
+    <factor>0.1</factor>
+    <step>1</step>
+    <bias>0.5</bias>
+    <axis>
+      <x> 0 </x>
+      <y> 1 </y>
+      <z> 0 </z>
+    </axis>
+  </animation>
+
+  <animation>
+    <type>rotate</type>
+    <object-name>ITTRneedle</object-name>
+    <property>engines/engine[1]/itt-norm</property>
+    <interpolation>
+      <entry><ind> 0 </ind><dep>   0 </dep></entry>
+      <entry><ind> 1 </ind><dep> 232 </dep></entry>
+    </interpolation>
+    <center>
+      <x-m>  0.00000 </x-m>
+      <y-m>  0.00705 </y-m>
+      <z-m>  0.06092 </z-m>
+    </center>
+    <axis>
+      <x> -1 </x>
+      <y>  0 </y>
+      <z>  0 </z>
+    </axis>
+  </animation>
+
+  <animation>
+    <type>textranslate</type>
+    <object-name>ITTR100</object-name>
+    <property>engines/engine[1]/cht-degC</property>
+    <factor>0.001</factor>
+    <step>100</step>
+    <bias>0.5</bias>
+    <axis>
+      <x> 0 </x>
+      <y> 1 </y>
+      <z> 0 </z>
+    </axis>
+  </animation>
+
+  <animation>
+    <type>textranslate</type>
+    <object-name>ITTR10</object-name>
+    <property>engines/engine[1]/cht-degC</property>
+    <factor>0.01</factor>
+    <step>10</step>
+    <bias>0.5</bias>
+    <axis>
+      <x> 0 </x>
+      <y> 1 </y>
+      <z> 0 </z>
+    </axis>
+  </animation>
+
+  <animation>
+    <type>textranslate</type>
+    <object-name>ITTR1</object-name>
+    <property>engines/engine[1]/cht-degC</property>
+    <factor>0.1</factor>
+    <step>1</step>
+    <bias>0.5</bias>
+    <axis>
+      <x> 0 </x>
+      <y> 1 </y>
+      <z> 0 </z>
+    </axis>
+  </animation>
+
+  <!-- TORQUE -->
+  <animation>
+    <type>rotate</type>
+    <object-name>TORQLneedle</object-name>
+    <property>engines/engine[0]/torque-pourcent</property>
+    <interpolation>
+      <entry><ind>   0 </ind><dep>   0 </dep></entry>
+      <entry><ind> 100 </ind><dep> 232 </dep></entry>
+    </interpolation>
+    <center>
+      <x-m>  0.00000 </x-m>
+      <y-m> -0.05673 </y-m>
+      <z-m>  0.00213 </z-m>
+    </center>
+    <axis>
+      <x> -1 </x>
+      <y>  0 </y>
+      <z>  0 </z>
+    </axis>
+  </animation>
+
+  <animation>
+    <type>textranslate</type>
+    <object-name>TORQL100</object-name>
+    <property>engines/engine[0]/Torque/unit100</property>
+    <factor>0.1</factor>
+    <step>1</step>
+    <bias>0.5</bias>
+    <axis>
+      <x> 0 </x>
+      <y> 1 </y>
+      <z> 0 </z>
+    </axis>
+  </animation>
+
+  <animation>
+    <type>textranslate</type>
+    <object-name>TORQL10</object-name>
+    <property>engines/engine[0]/Torque/unit10</property>
+    <factor>0.1</factor>
+    <step>1</step>
+    <bias>0.5</bias>
+    <axis>
+      <x> 0 </x>
+      <y> 1 </y>
+      <z> 0 </z>
+    </axis>
+  </animation>
+
+  <animation>
+    <type>textranslate</type>
+    <object-name>TORQL1</object-name>
+    <property>engines/engine[0]/Torque/unit1</property>
+    <factor>0.1</factor>
+    <step>1</step>
+    <bias>0.5</bias>
+    <axis>
+      <x> 0 </x>
+      <y> 1 </y>
+      <z> 0 </z>
+    </axis>
+  </animation>
+
+  <animation>
+    <type>rotate</type>
+    <object-name>TORQRneedle</object-name>
+    <property>engines/engine[1]/torque-pourcent</property>
+    <interpolation>
+      <entry><ind>   0 </ind><dep>   0 </dep></entry>
+      <entry><ind> 100 </ind><dep> 232 </dep></entry>
+    </interpolation>
+    <center>
+      <x-m>  0.00000 </x-m>
+      <y-m>  0.00705 </y-m>
+      <z-m>  0.00213 </z-m>
+    </center>
+    <axis>
+      <x> -1 </x>
+      <y>  0 </y>
+      <z>  0 </z>
+    </axis>
+  </animation>
+
+  <animation>
+    <type>textranslate</type>
+    <object-name>TORQR100</object-name>
+    <property>engines/engine[1]/Torque/unit100</property>
+    <factor>0.1</factor>
+    <step>1</step>
+    <bias>0.5</bias>
+    <axis>
+      <x> 0 </x>
+      <y> 1 </y>
+      <z> 0 </z>
+    </axis>
+  </animation>
+
+  <animation>
+    <type>textranslate</type>
+    <object-name>TORQR10</object-name>
+    <property>engines/engine[1]/Torque/unit10</property>
+    <factor>0.1</factor>
+    <step>1</step>
+    <bias>0.5</bias>
+    <axis>
+      <x> 0 </x>
+      <y> 1 </y>
+      <z> 0 </z>
+    </axis>
+  </animation>
+
+  <animation>
+    <type>textranslate</type>
+    <object-name>TORQR1</object-name>
+    <property>engines/engine[1]/Torque/unit1</property>
+    <factor>0.1</factor>
+    <step>1</step>
+    <bias>0.5</bias>
+    <axis>
+      <x> 0 </x>
+      <y> 1 </y>
+      <z> 0 </z>
+    </axis>
+  </animation>
+
+  <!-- TORQUE -->
+  <animation>
+    <type>rotate</type>
+    <object-name>N1Lneedle</object-name>
+    <property>engines/engine[0]/n1</property>
+    <interpolation>
+      <entry><ind>   0 </ind><dep>   0 </dep></entry>
+      <entry><ind> 100 </ind><dep> 232 </dep></entry>
+    </interpolation>
+    <center>
+      <x-m>  0.00000 </x-m>
+      <y-m> -0.05673 </y-m>
+      <z-m> -0.05676 </z-m>
+    </center>
+    <axis>
+      <x> -1 </x>
+      <y>  0 </y>
+      <z>  0 </z>
+    </axis>
+  </animation>
+
+  <animation>
+    <type>textranslate</type>
+    <object-name>N1L100</object-name>
+    <property>engines/engine[0]/n1</property>
+    <factor>0.001</factor>
+    <step>100</step>
+    <bias>0.5</bias>
+    <axis>
+      <x> 0 </x>
+      <y> 1 </y>
+      <z> 0 </z>
+    </axis>
+  </animation>
+
+  <animation>
+    <type>textranslate</type>
+    <object-name>N1L10</object-name>
+    <property>engines/engine[0]/n1</property>
+    <factor>0.01</factor>
+    <step>10</step>
+    <bias>0.5</bias>
+    <axis>
+      <x> 0 </x>
+      <y> 1 </y>
+      <z> 0 </z>
+    </axis>
+  </animation>
+
+  <animation>
+    <type>textranslate</type>
+    <object-name>N1L1</object-name>
+    <property>engines/engine[0]/n1</property>
+    <factor>0.1</factor>
+    <step>1</step>
+    <bias>0.5</bias>
+    <axis>
+      <x> 0 </x>
+      <y> 1 </y>
+      <z> 0 </z>
+    </axis>
+  </animation>
+
+  <animation>
+    <type>rotate</type>
+    <object-name>N1Rneedle</object-name>
+    <property>engines/engine[1]/n1</property>
+    <interpolation>
+      <entry><ind>   0 </ind><dep>   0 </dep></entry>
+      <entry><ind> 100 </ind><dep> 232 </dep></entry>
+    </interpolation>
+    <center>
+      <x-m>  0.00000 </x-m>
+      <y-m>  0.00705 </y-m>
+      <z-m> -0.05676 </z-m>
+    </center>
+    <axis>
+      <x> -1 </x>
+      <y>  0 </y>
+      <z>  0 </z>
+    </axis>
+  </animation>
+
+  <animation>
+    <type>textranslate</type>
+    <object-name>N1R100</object-name>
+    <property>engines/engine[1]/n1</property>
+    <factor>0.001</factor>
+    <step>100</step>
+    <bias>0.5</bias>
+    <axis>
+      <x> 0 </x>
+      <y> 1 </y>
+      <z> 0 </z>
+    </axis>
+  </animation>
+
+  <animation>
+    <type>textranslate</type>
+    <object-name>N1R10</object-name>
+    <property>engines/engine[1]/n1</property>
+    <factor>0.01</factor>
+    <step>10</step>
+    <bias>0.5</bias>
+    <axis>
+      <x> 0 </x>
+      <y> 1 </y>
+      <z> 0 </z>
+    </axis>
+  </animation>
+
+  <animation>
+    <type>textranslate</type>
+    <object-name>N1R1</object-name>
+    <property>engines/engine[1]/n1</property>
+    <factor>0.1</factor>
+    <step>1</step>
+    <bias>0.5</bias>
+    <axis>
+      <x> 0 </x>
+      <y> 1 </y>
+      <z> 0 </z>
+    </axis>
+  </animation>
+
+</PropertyList>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+
+<PropertyList>
+
+  <setting> 0.00 </setting>
+  <setting> 0.25 </setting> <!--  3.75 deg -->
+  <setting> 0.50 </setting> <!--  7.50 deg -->
+  <setting> 0.75 </setting> <!-- 11.25 deg -->
+  <setting> 1.00 </setting> <!-- 15.00 deg -->
+
+</PropertyList>

@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+
+<PropertyList>
+
+  <path>panel.ac</path>
+
+  <model>
+    <path>Instruments/Yoke/all-yokes.xml</path>
+  </model>
+
+  <model>
+    <path>Instruments/pfd/pfd.xml</path>
+    <offsets>
+      <x-m>  0.202 </x-m>
+      <y-m> -0.348 </y-m>
+      <z-m>  0.260 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>Instruments/mfd/mfd.xml</path>
+    <offsets>
+      <x-m>  0.202 </x-m>
+      <y-m> -0.348 </y-m>
+      <z-m>  0.048 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>Instruments/pfd/pfd.xml</path>
+    <offsets>
+      <x-m> 0.202 </x-m>
+      <y-m> 0.348 </y-m>
+      <z-m> 0.260 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>Instruments/mfd/mfd.xml</path>
+    <offsets>
+      <x-m> 0.202 </x-m>
+      <y-m> 0.348 </y-m>
+      <z-m> 0.048 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>Instruments/cdu/cdu.xml</path>
+    <offsets>
+      <x-m>  0.203 </x-m>
+      <y-m> -0.166 </y-m>
+      <z-m> -0.014 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>Instruments/cdu/cdu.xml</path>
+    <offsets>
+      <x-m>  0.203 </x-m>
+      <y-m>  0.166 </y-m>
+      <z-m> -0.014 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>Instruments/eicas/eicas.xml</path>
+    <offsets>
+      <x-m> 0.202 </x-m>
+      <y-m> 0.000 </y-m>
+      <z-m> 0.260 </z-m>
+    </offsets>
+  </model>
+
+  <text>
+    <name>Left propeller</name>
+    <type>number-value</type>
+    <property>engines/engine[0]/rpm</property>
+    <scale>0.66</scale><format>L %.0f</format>
+    <font>Helvetica-Bold.txf</font>
+    <character-size>0.016</character-size>
+    <axis-alignment>yz-plane</axis-alignment>
+    <alignment>center-center</alignment>
+    <offsets><x-m>0.211</x-m><y-m>-0.050</y-m><z-m>0.125</z-m></offsets>
+  </text>
+  <text>
+    <name>Right propeller</name>
+    <type>number-value</type>
+    <property>engines/engine[1]/rpm</property>
+    <scale>0.66</scale><format>R %.0f</format>
+    <font>Helvetica-Bold.txf</font>
+    <character-size>0.016</character-size>
+    <axis-alignment>yz-plane</axis-alignment>
+    <alignment>center-center</alignment>
+    <offsets><x-m>0.211</x-m><y-m>0.050</y-m><z-m>0.125</z-m></offsets>
+  </text>
+  <animation>
+    <type>material</type>
+    <object-name>Left propeller</object-name>
+    <object-name>Right propeller</object-name>
+    <emission><red>0.55</red><green>0.92</green><blue>0.66</blue></emission>
+  </animation>
+  <animation>
+    <type>select</type>
+    <object-name>Left propeller</object-name>
+    <object-name>Right propeller</object-name>
+    <condition><property>controls/electric/battery-switch</property></condition>
+  </animation>
+
+  <model>
+    <path>Instruments/enav/enav.xml</path>
+    <offsets>
+      <x-m>  0.200 </x-m>
+      <y-m> -0.174 </y-m>
+      <z-m>  0.276 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>Instruments/enav/enav.xml</path>
+    <offsets>
+      <x-m> 0.200 </x-m>
+      <y-m> 0.174 </y-m>
+      <z-m> 0.276 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>Instruments/asi/asi.xml</path>
+    <offsets>
+      <x-m>  0.208 </x-m>
+      <y-m> -0.502 </y-m>
+      <z-m>  0.292 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>Instruments/asi/asi.xml</path>
+    <offsets>
+      <x-m> 0.208 </x-m>
+      <y-m> 0.502 </y-m>
+      <z-m> 0.292 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>Instruments/alt/alt.xml</path>
+    <offsets>
+      <x-m>  0.208 </x-m>
+      <y-m> -0.503 </y-m>
+      <z-m>  0.189 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>Instruments/alt/alt.xml</path>
+    <offsets>
+      <x-m> 0.208 </x-m>
+      <y-m> 0.503 </y-m>
+      <z-m> 0.189 </z-m>
+    </offsets>
+  </model>
+
+</PropertyList>

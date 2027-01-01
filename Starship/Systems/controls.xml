@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+
+<PropertyList>
+
+  <lighting>
+    <instrument-lights type="bool">false</instrument-lights>
+    <nav-lights        type="bool">false</nav-lights>
+    <taxi-lights       type="bool">false</taxi-lights>
+    <beacon            type="bool">false</beacon>
+    <strobe            type="bool">false</strobe>
+    <landing-lights    type="bool">false</landing-lights>
+    <luminosite-lights type="float">1</luminosite-lights>
+    <floods-lights     type="float">0.5</floods-lights>
+  </lighting>
+
+  <engines>
+    <engine            n="0">
+      <on              type="bool">false</on>
+      <rpm             type="float">0</rpm>
+      <boost           type="double">1</boost>
+      <throttle        type="double">0</throttle>+
+      <cutoff          type="bool">false</cutoff>
+    </engine>
+    <engine            n="1">
+      <on              type="bool">false</on>
+      <rpm             type="float">0</rpm>
+      <boost           type="double">1</boost>
+      <throttle        type="double">0</throttle>
+      <cutoff          type="bool">false</cutoff>
+    </engine>
+  </engines>
+
+  <electric>
+    <battery-switch    type="bool">false</battery-switch>
+    <avionics-switch   type="bool">false</avionics-switch>
+    <generator         type="int">0</generator>
+    <engine            n="0">
+      <fuel-pump       type="bool">false</fuel-pump>
+    </engine>
+    <engine            n="1">
+      <fuel-pump       type="bool">false</fuel-pump>
+    </engine>
+    <circuitbreaker>
+      <adc             type="bool">true</adc>
+      <adf             type="bool">true</adf>
+      <ah              type="bool">true</ah>
+      <ahrs            type="bool">true</ahrs>
+      <audio           type="bool">true</audio>
+      <autopilot       type="bool">true</autopilot>
+      <avionicbus      type="bool">true</avionicbus>
+      <avionicctrl     type="bool">true</avionicctrl>
+      <com1            type="bool">true</com1>
+      <com2            type="bool">true</com2>
+      <datalink        type="bool">true</datalink>
+      <deice           type="bool">true</deice>
+      <dme             type="bool">true</dme>
+      <enginstr        type="bool">true</enginstr>
+      <fans            type="bool">true</fans>
+      <flap            type="bool">true</flap>
+      <gearctrl        type="bool">true</gearctrl>
+      <gearwrn         type="bool">true</gearwrn>
+      <gpsnav1         type="bool">true</gpsnav1>
+      <gpsnav2         type="bool">true</gpsnav2>
+      <instlight       type="bool">true</instlight>
+      <landinglight    type="bool">true</landinglight>
+      <leftalt         type="bool">true</leftalt>
+      <leftbat         type="bool">true</leftbat>
+      <leftecua        type="bool">true</leftecua>
+      <leftecub        type="bool">true</leftecub>
+      <leftecubus      type="bool">true</leftecubus>
+      <mfd             type="bool">true</mfd>
+      <oxy             type="bool">true</oxy>
+      <pfd             type="bool">true</pfd>
+      <pitot           type="bool">true</pitot>
+      <rightalt        type="bool">true</rightalt>
+      <rightbat        type="bool">true</rightbat>
+      <rightecua       type="bool">true</rightecua>
+      <rightecub       type="bool">true</rightecub>
+      <rightecubus     type="bool">true</rightecubus>
+      <stallwrn        type="bool">true</stallwrn>
+      <taxilight       type="bool">true</taxilight>
+      <wx500           type="bool">true</wx500>
+      <wxrdr           type="bool">true</wxrdr>
+      <xpcom           type="bool">true</xpcom>
+    </circuitbreaker>
+  </electric>
+
+  <fuel>
+    <tank              n="0">
+      <lock            type="bool">false</lock>
+      <position        type="double">0</position>
+    </tank>
+    <tank              n="1">
+      <lock            type="bool">false</lock>
+      <position        type="double">0</position>
+    </tank>
+    <tank              n="2">
+      <lock            type="bool">false</lock>
+      <position        type="double">0</position>
+    </tank>
+  </fuel>
+
+  <gear>
+    <brake-parking     type="bool">true</brake-parking>
+    <emergency         type="bool">false</emergency>
+  </gear>
+
+  <flight>
+    <rudder-trim       type="float"> 0.000 </rudder-trim>
+    <aileron-trim      type="float"> 0.000 </aileron-trim>
+    <elevator-trim     type="float"> 0.043 </elevator-trim>
+  </flight>
+
+</PropertyList>

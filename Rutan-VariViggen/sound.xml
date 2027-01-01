@@ -1,0 +1,16 @@
+<PropertyList>
+   <fx>
+      <piston>
+         <name>piston</name><mode>looped</mode><path>Sounds/engine-prop.wav</path>
+         <property>engines/engine/rpm</property>
+         <volume><property>engines/engine/rpm</property><factor>0.00017037037037037037</factor><max>.54</max></volume>
+         <pitch><property>engines/engine/rpm</property><factor>0.0003333333333333333</factor><offset>.32</offset></pitch>
+      </piston>
+      <wind>
+         <name>wind</name><mode>looped</mode><path>Sounds/wind.wav</path>
+         <property>velocities/airspeed-kt</property>
+         <volume><property>velocities/airspeed-kt</property><factor>0.00184</factor><max>.54</max></volume>
+         <pitch><property>velocities/airspeed-kt</property><factor>0.0036000000000000003</factor><offset>.32</offset></pitch>
+      </wind>
+   </fx>
+</PropertyList>

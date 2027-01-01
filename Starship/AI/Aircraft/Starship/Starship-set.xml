@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+
+<PropertyList include="Models/g1.xml">
+
+  <model>
+    <path>AI/Aircraft/Fokker-G1/Models/g1.xml</path>
+  </model>
+
+</PropertyList>

@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+
+<PropertyList   include="Systems/starship-base.xml">
+
+  <sim>
+
+    <description>Beechcraft Starship (PT6A-67A)</description>
+    <systems><path>Aircraft/Starship/Systems/gyro.xml</path></systems>
+    <help><key n="10"><name>s</name><desc>Start both PT6s</desc></key></help>
+    <checklists>
+      <checklist>
+        <title>Start and takeoff</title>
+        <auto-tutorial type="bool">false</auto-tutorial>
+        <item><name>Idle / s once</name><value>Allow 16 s / both 70% Ng</value></item>
+        <item><name>Flaps up / fine</name><value>100% / B release</value></item>
+        <item><name>Both engines</name><value>99% torque / 770 C ITT</value></item>
+        <item><name>Rotate</name><value>105 kt / ease to 10 deg</value></item>
+        <item><name>Positive climb</name><value>g / accelerate 140 kt</value></item>
+      </checklist>
+      <checklist>
+        <title>Climb and cruise</title>
+        <auto-tutorial type="bool">false</auto-tutorial>
+        <item><name>Climb full power</name><value>150 kt / 2000 prop rpm</value></item>
+        <item><name>Level 19,000 ft</name><value>80% / fine to start</value></item>
+        <item><name>Cruise target</name><value>307 KTAS / +1 deg</value></item>
+        <item><name>Reduce torque</name><value>Match left and right</value></item>
+      </checklist>
+      <checklist>
+        <title>Approach and landing</title>
+        <auto-tutorial type="bool">false</auto-tutorial>
+        <item><name>Downwind</name><value>140 kt / 30% / fine</value></item>
+        <item><name>Gear G</name><value>Allow 6 s / flaps up</value></item>
+        <item><name>Final initial</name><value>120 kt / 8% / +2 deg</value></item>
+        <item><name>Shallow glide</name><value>22% torque / 480 C ITT</value></item>
+        <item><name>Threshold</name><value>110 kt / ease to idle</value></item>
+        <item><name>Clean stall ref</name><value>97 kt at gross</value></item>
+      </checklist>
+    </checklists>
+    <author>Emmanuel BARANGER (3D/FDM)</author>
+
+    <aircraft-version>0.5</aircraft-version>
+    <status>Alpha</status>
+    <minimum-fg-version>2018.2.0</minimum-fg-version>
+
+    <flight-model>yasim</flight-model>
+    <aero>Systems/starship-yasim</aero>
+
+    <rating>
+      <FDM      type="int"> 3 </FDM>
+      <systems  type="int"> 2 </systems>
+      <cockpit  type="int"> 3 </cockpit>
+      <model    type="int"> 4 </model>
+    </rating>
+
+    <previews>
+      <preview>
+        <type>interior</type>
+        <splash type="bool">true</splash>
+        <path>Previews/starship-0.png</path>
+      </preview>
+      <preview>
+        <type>exterior</type>
+        <splash type="bool">true</splash>
+        <path>Previews/starship-1.png</path>
+      </preview>
+      <preview>
+        <type>exterior</type>
+        <splash type="bool">true</splash>
+        <path>Previews/starship-2.png</path>
+      </preview>
+      <preview>
+        <type>exterior</type>
+        <splash type="bool">true</splash>
+        <path>Previews/starship-3.png</path>
+      </preview>
+      <preview>
+        <type>exterior</type>
+        <splash type="bool">true</splash>
+        <path>Previews/starship-4.png</path>
+      </preview>
+      <preview>
+        <type>exterior</type>
+        <splash type="bool">true</splash>
+        <path>Previews/starship-5.png</path>
+      </preview>
+      <preview>
+        <type>exterior</type>
+        <splash type="bool">true</splash>
+        <path>Previews/starship-6.png</path>
+      </preview>
+    </previews>
+
+    <tags>
+      <tag>Beechcraft</tag>
+      <tag>transport</tag>
+      <tag>1980s</tag>
+      <tag>1990s</tag>
+      <tag>2000s</tag>
+      <tag>2010s</tag>
+      <tag>2020s</tag>
+      <tag>retractable-gear</tag>
+      <tag>turboprop</tag>
+      <tag>propeller</tag>
+      <tag>twin-engine</tag>
+      <tag>compositor</tag>
+      <tag>HDR</tag>
+    </tags>
+
+  </sim>
+
+  <input><keyboard>
+    <key n="115">
+      <name>s</name><desc>Start both PT6s</desc>
+      <binding><command>nasal</command><script><![CDATA[
+        if (!getprop("sim/autostart/started")) {
+          setprop("controls/electric/avionics-switch",1);
+          for (var i=0; i<2; i+=1) {
+            setprop("controls/electric/engine["~i~"]/generator",1);
+            setprop("controls/engines/engine["~i~"]/propeller-pitch",1);
+            setprop("consumables/fuel/tank["~i~"]/selected",1);
+          }
+          engines.autostart();
+        }
+      ]]></script></binding>
+    </key>
+  </keyboard></input>
+</PropertyList>

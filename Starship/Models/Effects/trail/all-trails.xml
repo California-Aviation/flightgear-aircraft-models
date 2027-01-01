@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+
+<PropertyList>
+
+  <!-- Left -->
+  <model>
+    <path>trailL.xml</path>
+    <offsets>
+      <x-m>  4.17319 </x-m>
+      <y-m> -2.12730 </y-m>
+      <z-m>  0.19280 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>trailL.xml</path>
+    <offsets>
+      <x-m>  4.17319 </x-m>
+      <y-m> -0.98691 </y-m>
+      <z-m>  0.19280 </z-m>
+    </offsets>
+  </model>
+
+  <!-- Right -->
+  <model>
+    <path>trailR.xml</path>
+    <offsets>
+      <x-m> 4.17319 </x-m>
+      <y-m> 0.98691 </y-m>
+      <z-m> 0.19280 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>trailR.xml</path>
+    <offsets>
+      <x-m> 4.17319 </x-m>
+      <y-m> 2.12730 </y-m>
+      <z-m> 0.19280 </z-m>
+    </offsets>
+  </model>
+
+</PropertyList>

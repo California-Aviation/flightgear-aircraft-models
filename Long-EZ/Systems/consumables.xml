@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+
+<PropertyList>
+
+  <fuel>
+  <!--
+       Left and right fuel tanks. 26 US Gallon (98.42 litres each) at 0.72 kg/l
+       Fuel at F.S. 104.5
+   -->
+    <tank        n="0">
+      <tank-num  type="int">0</tank-num>
+      <selected  type="bool">true</selected>
+      <level-lbs archive="y">155</level-lbs>
+    </tank>
+    <tank        n="1">
+      <tank-num  type="int">1</tank-num>
+      <selected  type="bool">true</selected>
+      <level-lbs archive="y">155</level-lbs>
+    </tank>
+  </fuel>
+
+</PropertyList>

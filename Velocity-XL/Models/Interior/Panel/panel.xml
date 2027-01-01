@@ -1,0 +1,334 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+
+<PropertyList>
+
+  <path>panel.ac</path>
+
+  <animation>
+    <!-- Objets opaques -->
+    <object-name>panel</object-name>
+    <object-name>panel2</object-name>
+
+    <!-- Objets transparents -->
+  </animation>
+
+  <animation>
+    <type>material</type>
+    <object-name>panel</object-name>
+    <emission>
+      <factor-prop>controls/switches/panel-light</factor-prop>
+      <red>   0.8 </red>
+      <green> 0.8 </green>
+      <blue>  0.8 </blue>
+    </emission>
+  </animation>
+
+  <!-- AI -->
+  <model>
+    <path>Instruments/ai/ai.xml</path>
+    <offsets>
+      <x-m>  0.300 </x-m>
+      <y-m> -0.283 </y-m>
+      <z-m>  0.235 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>Instruments/ai/ai.xml</path>
+    <offsets>
+      <x-m> 0.300 </x-m>
+      <y-m> 0.283 </y-m>
+      <z-m> 0.235 </z-m>
+    </offsets>
+  </model>
+
+  <!-- ALT -->
+  <model>
+    <path>Instruments/alt/alt.xml</path>
+    <offsets>
+      <x-m>  0.300 </x-m>
+      <y-m> -0.181 </y-m>
+      <z-m>  0.235 </z-m>
+    </offsets>
+  </model>
+
+  <!-- ASI -->
+  <model>
+    <path>Instruments/asi/asi-260-knot.xml</path>
+    <offsets>
+      <x-m>  0.302 </x-m>
+      <y-m> -0.383 </y-m>
+      <z-m>  0.235 </z-m>
+    </offsets>
+  </model>
+
+  <model>
+    <path>Instruments/asi/asi-260-knot.xml</path>
+    <offsets>
+      <x-m> 0.302 </x-m>
+      <y-m> 0.383 </y-m>
+      <z-m> 0.235 </z-m>
+    </offsets>
+  </model>
+
+  <!-- Mixture -->
+  <model>
+    <path>Instruments/divers/mixture.xml</path>
+    <offsets>
+      <x-m>  0.300 </x-m>
+      <y-m> -0.463 </y-m>
+      <z-m>  0.098 </z-m>
+    </offsets>
+  </model>
+
+  <!-- LANDING LIGHT -->
+  <model>
+    <path>Instruments/divers/nav.xml</path>
+    <offsets>
+      <x-m>  0.300 </x-m>
+      <y-m> -0.150 </y-m>
+      <z-m>  0.062 </z-m>
+    </offsets>
+  </model>
+
+  <!-- LIGHTS -->
+  <model>
+    <path>Instruments/divers/nav1.xml</path>
+    <offsets>
+      <x-m>  0.300 </x-m>
+      <y-m> -0.169 </y-m>
+      <z-m>  0.062 </z-m>
+    </offsets>
+  </model>
+
+  <!-- STROBE LIGHTS -->
+  <model>
+    <path>Instruments/divers/nav2.xml</path>
+    <offsets>
+      <x-m>  0.300 </x-m>
+      <y-m> -0.188 </y-m>
+      <z-m>  0.062 </z-m>
+    </offsets>
+  </model>
+
+  <!-- NAV LIGHTS -->
+  <model>
+    <path>Instruments/divers/nav3.xml</path>
+    <offsets>
+      <x-m>  0.300 </x-m>
+      <y-m> -0.207 </y-m>
+      <z-m>  0.062 </z-m>
+    </offsets>
+  </model>
+
+  <!-- INSTRUMENTS LIGHT -->
+  <model>
+    <path>Instruments/divers/on-off.xml</path>
+    <offsets>
+      <x-m>  0.300 </x-m>
+      <y-m> -0.226 </y-m>
+      <z-m>  0.062 </z-m>
+    </offsets>
+  </model>
+
+  <!-- LIGHT PANEL -->
+  <model>
+    <path>Instruments/divers/panellight.xml</path>
+    <offsets>
+      <x-m>  0.300 </x-m>
+      <y-m> -0.245 </y-m>
+      <z-m>  0.062 </z-m>
+    </offsets>
+  </model>
+
+  <!-- Pitch -->
+  <model>
+    <path>Instruments/divers/pitch.xml</path>
+    <offsets>
+      <x-m>  0.300 </x-m>
+      <y-m> -0.433 </y-m>
+      <z-m>  0.098 </z-m>
+    </offsets>
+  </model>
+
+  <!-- Throttle -->
+  <model>
+    <path>Instruments/divers/throttle.xml</path>
+    <offsets>
+      <x-m>  0.300 </x-m>
+      <y-m> -0.497 </y-m>
+      <z-m>  0.091 </z-m>
+    </offsets>
+  </model>
+
+  <!-- Toutes les visses -->
+  <model>
+    <path>Instruments/divers/full-vis.xml</path>
+    <offsets>
+      <x-m> 0.000 </x-m>
+      <y-m> 0.000 </y-m>
+      <z-m> 0.102 </z-m>
+    </offsets>
+  </model>
+
+  <!-- EGT -->
+  <model>
+    <path>Instruments/EGT-OAT/EGT-OAT.xml</path>
+    <offsets>
+      <x-m>  0.300 </x-m>
+      <y-m> -0.281 </y-m>
+      <z-m>  0.315 </z-m>
+    </offsets>
+  </model>
+
+  <!-- FUEL GAUGE -->
+  <model>
+    <path>Instruments/FuelGauge/FuelGauge.xml</path>
+    <offsets>
+      <x-m>  0.300 </x-m>
+      <y-m> -0.211 </y-m>
+      <z-m>  0.315 </z-m>
+    </offsets>
+  </model>
+
+  <!-- GEAR -->
+  <model>
+    <path>Instruments/gear/gear.xml</path>
+    <offsets>
+      <x-m>  0.304 </x-m>
+      <y-m> -0.416 </y-m>
+      <z-m>  0.292 </z-m>
+    </offsets>
+  </model>
+
+  <!-- HI -->
+  <model>
+    <path>Instruments/hi/hi.xml</path>
+    <offsets>
+      <x-m>  0.297 </x-m>
+      <y-m> -0.283 </y-m>
+      <z-m>  0.135 </z-m>
+    </offsets>
+  </model>
+
+  <!-- KAP 140 -->
+  <model>
+    <path>Instruments/kap140/kap140.xml</path>
+    <offsets>
+      <x-m> 0.290 </x-m>
+      <y-m> 0.060 </y-m>
+      <z-m> 0.342 </z-m>
+    </offsets>
+  </model>
+
+  <!-- KI206 -->
+  <model>
+    <path>Instruments/ki206/ki206.xml</path>
+    <offsets>
+      <x-m>  0.301 </x-m>
+      <y-m> -0.077 </y-m>
+      <z-m>  0.133 </z-m>
+    </offsets>
+  </model>
+
+  <!-- KLN 90b -->
+  <model>
+    <path>Instruments/kln90b/kln90b.xml</path>
+    <offsets>
+      <x-m> 0.300 </x-m>
+      <y-m> 0.060 </y-m>
+      <z-m> 0.277 </z-m>
+    </offsets>
+  </model>
+
+  <!-- KT 70 -->
+  <model>
+    <path>Instruments/kt70/kt70.xml</path>
+    <offsets>
+      <x-m> 0.300 </x-m>
+      <y-m> 0.060 </y-m>
+      <z-m> 0.171 </z-m>
+    </offsets>
+  </model>
+
+  <!-- KX 165 -->
+  <model>
+    <path>Instruments/kx165/kx165.xml</path>
+    <offsets>
+      <x-m> 0.291 </x-m>
+      <y-m> 0.060 </y-m>
+      <z-m> 0.222 </z-m>
+    </offsets>
+  </model>
+
+  <!-- MAGNETIC COMPASS -->
+  <model>
+    <path>Instruments/MagneticCompass/MagneticCompass.xml</path>
+    <offsets>
+      <x-m> 0.320 </x-m>
+      <y-m> 0.000 </y-m>
+      <z-m> 0.374 </z-m>
+    </offsets>
+  </model>
+
+  <!-- MAGNETO -->
+  <model>
+    <path>Instruments/magneto/mags.xml</path>
+    <offsets>
+      <x-m>  0.300 </x-m>
+      <y-m> -0.070 </y-m>
+      <z-m>  0.062 </z-m>
+    </offsets>
+  </model>
+
+  <!-- MP FUEL -->
+  <model>
+    <path>Instruments/MPFuel/MPFuel.xml</path>
+    <offsets>
+      <x-m>  0.300 </x-m>
+      <y-m> -0.131 </y-m>
+      <z-m>  0.315 </z-m>
+    </offsets>
+  </model>
+
+  <!-- OIL GAUGE -->
+  <model>
+    <path>Instruments/OilGauge/OilGauge.xml</path>
+    <offsets>
+      <x-m>  0.300 </x-m>
+      <y-m> -0.351 </y-m>
+      <z-m>  0.306 </z-m>
+    </offsets>
+  </model>
+
+  <!-- RPM -->
+  <model>
+    <path>Instruments/rpm/rpm.xml</path>
+    <offsets>
+      <x-m>  0.300 </x-m>
+      <y-m> -0.483 </y-m>
+      <z-m>  0.176 </z-m>
+    </offsets>
+  </model>
+
+  <!-- Turn -->
+  <model>
+    <path>Instruments/turn/turn.xml</path>
+    <offsets>
+      <x-m>  0.300 </x-m>
+      <y-m> -0.383 </y-m>
+      <z-m>  0.135 </z-m>
+    </offsets>
+  </model>
+
+  <!-- VSI -->
+  <model>
+    <path>Instruments/vsi/vsi.xml</path>
+    <offsets>
+      <x-m>  0.300 </x-m>
+      <y-m> -0.181 </y-m>
+      <z-m>  0.135 </z-m>
+    </offsets>
+  </model>
+
+</PropertyList>

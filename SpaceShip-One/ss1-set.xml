@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<PropertyList include="ss1-flight.xml">
+
+  <sim>
+    <description>SpaceShipOne</description>
+    <author>Emmanuel BARANGER (3D), Nguyen Tri Toan Phuc (original YASim), California Aviation (JSBSim and panel)</author>
+    <model><livery><file type="string">default</file></livery></model>
+    <startup><splash-texture>Aircraft/SpaceShip-One/spaceshipone-splash.png</splash-texture></startup>
+    <menubar include="Dialogs/spaceshipone-menu.xml"/>
+
+    <tags>
+      <tag>spaceship</tag>
+      <tag>2000s</tag>
+      <tag>experimental</tag>
+      <tag>retractable-gear</tag>
+      <tag>supersonic</tag>
+      <tag>rocket</tag>
+    </tags>
+
+  </sim>
+  <input><keyboard include="Nasal/spaceshipone-keyboard.xml"/></input>
+  <nasal>
+    <doors><file>Aircraft/SpaceShip-One/Nasal/doors.nas</file></doors>
+    <spaceshipone><file>Aircraft/SpaceShip-One/Nasal/liveries.nas</file></spaceshipone>
+  </nasal>
+</PropertyList>
+

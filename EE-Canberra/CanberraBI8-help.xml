@@ -1,0 +1,109 @@
+<?xml version="1.0"?>
+
+<PropertyList>
+	<help>
+		<title>Canberra B(I)8</title>
+		<key>
+			<name>s</name>
+			<desc>Start both Avons (12 seconds)</desc>
+		</key>
+		<key>
+			<name>k / j</name>
+			<desc>Extend / retract airbrakes (IN, MID, OUT)</desc>
+		</key>
+		<key>
+			<name>C</name>
+			<desc>Canopy animation for inspection (fixed in service)</desc>
+		</key>
+		<key>
+			<name>D</name>
+			<desc>Open/close bomb bay doors</desc>
+		</key>
+		<key>
+			<name>E</name>
+			<desc>Open/close entrance hatch</desc>
+		</key>
+		<key>
+			<name>J</name>
+			<desc>Release Redbeard bomb</desc>
+		</key>
+		<key>
+			<name>K</name>
+			<desc>Toggle trajectory markers</desc>
+		</key>
+		<line>You can select an alternate paint scheme by setting /sim/model/CanberraBI8/texture="alt-skin.rgb", or substituting your own.</line>
+		<line></line>
+		<line>AP.4326H-PN reference speeds (KIAS). See checklists for simulator settings.</line>
+		<line></line>
+		<line>Stall speeds:</line>
+		<line>Lbs.   Dirty  Clean</line>
+		<line>30000  71     81</line>
+		<line>40000  88     98</line>
+		<line>50000  102    113</line>
+		<line></line>
+		<line>Takeoff speed:</line>
+		<line>Lbs.    Unstick</line>
+		<line>35000   110</line>
+		<line>40000   115</line>
+		<line>45000   125</line>
+		<line>50000   135</line>
+		<line>55000   140</line>
+		<line></line>
+		<line>Climbout:</line>
+		<line>330 kts. up to .72M, then maintain .72M</line>
+		<line></line>
+		<line>Descent:</line>
+		<line>Airbrakes full out</line>
+		<line>Idle, .75M to 250 kt, then maintain 250 kt.</line>
+		<line></line>
+		<line>Approach:</line>
+		<line>Gear below 190 kt. Flaps below 160 kt on final.</line>
+		<line>Weight   RPM   Pattern   Glide path   Threshold</line>
+		<line>30000    6300  150       128          98</line>
+		<line>40000    6600  150-160   140          110</line>
+	</help>
+	<checklists>
+		<checklist>
+			<title>Avon start and takeoff</title>
+			<auto-tutorial type="bool">false</auto-tutorial>
+			<item><name>Throttles idle</name><value>s once; allow 12 s</value></item>
+			<item><name>Both at idle</name><value>2750 rpm / 380 C</value></item>
+			<item><name>Flaps / brakes</name><value>UP / airbrakes IN</value></item>
+			<item><name>Run up together</name><value>63% / 7400 rpm</value></item>
+			<item><name>B release; 100%</name><value>7950 rpm / 670 C</value></item>
+			<item><name>Rotate 50,000 lb</name><value>125 kt; aim 10 deg</value></item>
+			<item><name>Positive climb</name><value>g; locked up by 190 kt</value></item>
+		</checklist>
+		<checklist>
+			<title>Climb and cruise</title>
+			<auto-tutorial type="bool">false</auto-tutorial>
+			<item><name>Takeoff limit</name><value>10 min / 680 C</value></item>
+			<item><name>Climb 85%</name><value>7750 rpm / 620 C max</value></item>
+			<item><name>30 min max</name><value>330 kt then M 0.72</value></item>
+			<item><name>Continuous 68%</name><value>7500 rpm / 575 C max</value></item>
+			<item><name>Tips fitted</name><value>365 kt / M 0.79 max</value></item>
+			<item><name>Above 25,000 ft</name><value>M 0.80 max</value></item>
+		</checklist>
+		<checklist>
+			<title>Descent and circuit</title>
+			<auto-tutorial type="bool">false</auto-tutorial>
+			<item><name>Idle / k twice</name><value>2750 rpm / brakes OUT</value></item>
+			<item><name>M 0.75</name><value>Then 250 kt</value></item>
+			<item><name>j twice</name><value>Brakes IN</value></item>
+			<item><name>Landing weight</name><value>40,000 lb max normal</value></item>
+			<item><name>Gear G</name><value>Below 190 kt</value></item>
+			<item><name>Pattern 30-40k lb</name><value>150-160 kt / flap up</value></item>
+			<item><name>Final turn</name><value>] below 160 kt; 14 s</value></item>
+		</checklist>
+		<checklist>
+			<title>Final and landing</title>
+			<auto-tutorial type="bool">false</auto-tutorial>
+			<item><name>30,000 lb</name><value>128 kt / 20% / 6300 rpm</value></item>
+			<item><name>3 deg descent</name><value>Pitch -1 deg / 720 fpm</value></item>
+			<item><name>40,000 lb</name><value>140 kt / 28% / 6600 rpm</value></item>
+			<item><name>Until committed</name><value>Above 4500 rpm</value></item>
+			<item><name>Threshold 30 / 40k</name><value>98 / 110 kt reference</value></item>
+			<item><name>Before touchdown</name><value>Close both smoothly</value></item>
+		</checklist>
+	</checklists>
+</PropertyList>

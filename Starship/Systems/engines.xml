@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+
+<PropertyList>
+
+  <engine                 n="0">
+    <engine-num           type="int">0</engine-num>
+    <rpm                  type="float">0</rpm>
+    <running              type="bool">false</running>
+    <fuel-flow-pph        type="float">0.0</fuel-flow-pph>
+    <n1-actual            type="float">0.0</n1-actual>
+    <n2-actual            type="float">0.0</n2-actual>
+    <state                type="int">0</state>
+    <mp-osi               type="float">0</mp-osi>
+    <cht-degC             type="float">0</cht-degC>
+    <egt-degC             type="float">0</egt-degC>
+    <egt-degf             type="float">40</egt-degf>
+    <oil-temperature-degC type="float">0</oil-temperature-degC>
+    <torque-pourcent      type="float">0</torque-pourcent>
+    <Torque>
+      <unit100            type="double">0</unit100>
+      <unit10             type="double">0</unit10>
+      <unit1              type="double">0</unit1>
+    </Torque>
+  </engine>
+
+  <engine                 n="1">
+    <engine-num           type="int">1</engine-num>
+    <rpm                  type="float">0</rpm>
+    <running              type="bool">false</running>
+    <fuel-flow-pph        type="float">0.0</fuel-flow-pph>
+    <n1-actual            type="float">0.0</n1-actual>
+    <n2-actual            type="float">0.0</n2-actual>
+    <state                type="int">0</state>
+    <mp-osi               type="float">0</mp-osi>
+    <cht-degC             type="float">0</cht-degC>
+    <egt-degC             type="float">0</egt-degC>
+    <egt-degf             type="float">40</egt-degf>
+    <oil-temperature-degC type="float">0</oil-temperature-degC>
+    <torque-pourcent      type="float">0</torque-pourcent>
+    <Torque>
+      <unit100            type="double">0</unit100>
+      <unit10             type="double">0</unit10>
+      <unit1              type="double">0</unit1>
+    </Torque>
+  </engine>
+
+</PropertyList>

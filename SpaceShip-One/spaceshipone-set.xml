@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- <PropertyList include="spaceshipone-jsbsim-cnf.xml"> -->
+<PropertyList include="spaceshipone-yasim-cnf.xml">
+
+  <sim>
+    <description>SpaceShipOne/White Knight</description>
+    <minimum-fg-version>2020.3</minimum-fg-version>
+    <systems><path>Aircraft/SpaceShip-One/systems.xml</path></systems>
+    <help><key n="2"><name>s</name><desc>Power instruments (J85s already idling)</desc></key></help>
+    <checklists>
+      <checklist>
+        <title>Carrier departure</title>
+        <auto-tutorial type="bool">false</auto-tutorial>
+        <item><name>J85 hot start</name><value>Idle / 55% N1</value></item>
+        <item><name>s once</name><value>Power gyros</value></item>
+        <item><name>B / both 100%</name><value>99% N1 / 1350 F EGT</value></item>
+        <item><name>Raise nose at 110</name><value>3 deg / climb by 210 kt</value></item>
+        <item><name>Positive climb</name><value>g / 7 s / 6 deg</value></item>
+        <item><name>Captive flight</name><value>Use ss1 for free flight</value></item>
+      </checklist>
+      <checklist>
+        <title>Carrier approach</title>
+        <auto-tutorial type="bool">false</auto-tutorial>
+        <item><name>Downwind</name><value>145 kt / G</value></item>
+        <item><name>Full flap</name><value>125 kt / 25% initial</value></item>
+        <item><name>Final target</name><value>110 kt / 20% / +6 deg</value></item>
+        <item><name>Round out</name><value>Idle / mains first</value></item>
+      </checklist>
+    </checklists>
+    <author>Emmanuel BARANGER (3D/FDM)</author>
+
+    <tags>
+      <tag>spaceship</tag>
+      <tag>2000s</tag>
+      <tag>experimental</tag>
+      <tag>retractable-gear</tag>
+      <tag>supersonic</tag>
+      <tag>rocket</tag>
+    </tags>
+
+  </sim>
+
+  <controls><gear><brake-parking type="double">1</brake-parking></gear></controls>
+  <input><keyboard>
+    <key n="115"><name>s</name><desc>Power flight instruments</desc>
+      <binding><command>nasal</command><script>
+        setprop("controls/electric/battery-switch",1);
+        setprop("systems/vacuum/suction-inhg",5);
+      </script></binding>
+    </key>
+  </keyboard></input>
+
+</PropertyList>
+

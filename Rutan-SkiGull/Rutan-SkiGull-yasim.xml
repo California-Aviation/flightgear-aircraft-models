@@ -1,0 +1,111 @@
+<airplane mass="1020" mtow-lbs="1800" version="2018.1" solver-mode="0">
+   <approach speed="45" aoa="7" fuel=".75">
+      <control-setting axis="/controls/engines/engine[0]/throttle" value="0.19"/>
+      <control-setting axis="/controls/engines/engine[0]/magnetos" value="3"/>
+      <control-setting axis="/controls/engines/engine[0]/mixture" value="1"/>
+      <control-setting axis="/controls/flight/flaps" value="1"/>
+      <control-setting axis="/controls/gear/gear-down" value="1"/>
+      <solve-weight idx="0" weight="180"/>
+   </approach>
+   <cruise speed="139" alt="8000" fuel=".75">
+      <control-setting axis="/controls/engines/engine[0]/throttle" value="0.98"/>
+      <control-setting axis="/controls/engines/engine[0]/magnetos" value="3"/>
+      <control-setting axis="/controls/engines/engine[0]/mixture" value="1"/>
+      <solve-weight idx="0" weight="180"/>
+   </cruise>
+   <cockpit x="-2.05000" y="0.00000" z="0.55000"/>
+   <fuselage ax="-.1" ay="0" az="0" bx="-7.21" by="0" bz="0" width="0.8" taper=".13" midpoint=".4"/>
+   <ballast x="-1.14000" y="0.00000" z="-0.13000" mass="230"/>
+   <weight x="-2.11000" y="0.00000" z="-0.12000" mass-prop="/sim/weight[0]/weight-lb"/>
+   <weight x="-2.98000" y="0.00000" z="-0.12000" mass-prop="/sim/weight[1]/weight-lb"/>
+   <tank x="-2.96000" y="0.92000" z="0.65000" capacity="127.5"/>
+   <tank x="-2.96000" y="-0.92000" z="0.65000" capacity="127.5"/>
+   <wing x="-3.06000" y="0.00000" z="1.18000" chord="1.4" taper="0.3786" length="7.1603" sweep="0.520">
+      <stall aoa="18" width="3" peak="1.45"/>
+      <flap0 start="0" end=".44" lift="1.7" drag="1.4"/>
+      <control-input axis="/controls/flight/flaps" control="FLAP0"/>
+      <control-speed control="FLAP0" transition-time="3"/>
+      <control-output control="FLAP0" prop="/surface-positions/flap-pos-norm"/>
+      <flap1 start=".46" end=".98" lift="1.56" drag="1.16"/>
+      <control-input axis="/controls/flight/aileron" control="FLAP1" split="1"/>
+      <control-input axis="/controls/flight/aileron-trim" control="FLAP1" split="1"/>
+      <control-output control="FLAP1" prop="/surface-positions/left-aileron-pos-norm" side="left"/>
+      <control-output control="FLAP1" prop="/surface-positions/right-aileron-pos-norm" side="right"/>
+   </wing>
+   <hstab x="-6.90500" y="0.00000" z="1.55000" chord="0.93" taper="0.6344" length="1.7383" sweep="5.612">
+      <stall aoa="18" width="3" peak="1.45"/>
+      <flap0 start=".10" end=".98" lift="2.45" drag="1.18"/>
+      <control-input axis="/controls/flight/elevator" control="FLAP0"/>
+      <control-input axis="/controls/flight/elevator-trim" control="FLAP0"/>
+      <control-speed control="FLAP0" transition-time=".55"/>
+      <control-output control="FLAP0" prop="/surface-positions/elevator-pos-norm"/>
+   </hstab>
+   <vstab x="-6.49500" y="0.00000" z="-0.04000" chord="1.63" taper="0.4417" length="1.6882" sweep="16.342">
+      <stall aoa="18" width="3" peak="1.45"/>
+      <flap0 start=".10" end=".98" lift="1.9" drag="1.18"/>
+      <control-input axis="/controls/flight/rudder" control="FLAP0" invert="1"/>
+      <control-input axis="/controls/flight/rudder-trim" control="FLAP0" invert="1"/>
+      <control-output control="FLAP0" prop="/surface-positions/rudder-pos-norm"/>
+   </vstab>
+   <propeller x="-2.63000" y="0.00000" z="1.66000" mass="155" radius="0.84" moment="2.4" cruise-speed="139" cruise-power="75.0" cruise-rpm="2200" cruise-alt="8000" takeoff-power="100" takeoff-rpm="2350" gear-ratio=".4115">
+      <actionpt x="-2.21000" y="0.00000" z="1.66000"/>
+      <piston-engine eng-power="100" eng-rpm="5800" displacement="83" compression="10.8"/>
+      <control-input axis="/controls/engines/engine[0]/throttle" control="THROTTLE"/>
+      <control-input axis="/controls/engines/engine[0]/magnetos" control="MAGNETOS"/>
+      <control-input axis="/controls/engines/engine[0]/mixture" control="MIXTURE"/>
+      <control-input axis="/controls/engines/engine[0]/starter" control="STARTER"/>
+   </propeller>
+   <gear x="-1.16000" y="0.00000" z="-1.08000" compression=".092" spring="1.22" damp=".86" sfric=".8" dfric=".63">
+      <control-input axis="/controls/flight/rudder" control="STEER" src0="-1" src1="1" dst0="-.24" dst1=".24"/>
+      <control-input axis="/controls/gear/gear-down" control="EXTEND"/>
+      <control-speed control="EXTEND" transition-time="3"/>
+      <control-output control="EXTEND" prop="/gear/gear[0]/position-norm"/>
+   </gear>
+   <gear x="-3.43000" y="1.04000" z="-1.08000" compression=".092" spring="1.22" damp=".86" sfric=".8" dfric=".63">
+      <control-input axis="/controls/gear/brake-left" control="BRAKE"/>
+      <control-input axis="/controls/gear/brake-parking" control="BRAKE"/>
+      <control-input axis="/controls/gear/gear-down" control="EXTEND"/>
+      <control-speed control="EXTEND" transition-time="3"/>
+      <control-output control="EXTEND" prop="/gear/gear[1]/position-norm"/>
+   </gear>
+   <gear x="-3.43000" y="-1.04000" z="-1.08000" compression=".092" spring="1.22" damp=".86" sfric=".8" dfric=".63">
+      <control-input axis="/controls/gear/brake-right" control="BRAKE"/>
+      <control-input axis="/controls/gear/brake-parking" control="BRAKE"/>
+      <control-input axis="/controls/gear/gear-down" control="EXTEND"/>
+      <control-speed control="EXTEND" transition-time="3"/>
+      <control-output control="EXTEND" prop="/gear/gear[2]/position-norm"/>
+   </gear>
+   <gear x="-2.18000" y="1.04000" z="-0.68000" on-solid="0" on-water="1" ignored-by-solver="1" compression=".18" spring="1.7" damp=".75" sfric="0" dfric=".045" speed-planing="24" spring-factor-not-planing=".84" reduce-friction-by-extension=".82"/>
+   <gear x="-3.68000" y="1.04000" z="-0.71000" on-solid="0" on-water="1" ignored-by-solver="1" compression=".18" spring="1.7" damp=".75" sfric="0" dfric=".045" speed-planing="24" spring-factor-not-planing=".84" reduce-friction-by-extension=".82"/>
+   <gear x="-2.46000" y="1.04000" z="-0.98000" on-solid="0" on-water="1" ignored-by-solver="1" compression=".16" spring="1.55" damp=".72" sfric="0" dfric=".024" speed-planing="22" spring-factor-not-planing=".64" reduce-friction-by-extension=".85">
+      <control-input axis="/controls/flight/skis" control="EXTEND"/>
+      <control-speed control="EXTEND" transition-time="2"/>
+      <control-output control="EXTEND" prop="/surface-positions/skis"/>
+   </gear>
+   <gear x="-3.63000" y="1.04000" z="-0.88000" on-solid="0" on-water="1" ignored-by-solver="1" compression=".16" spring="1.55" damp=".72" sfric="0" dfric=".024" speed-planing="22" spring-factor-not-planing=".64" reduce-friction-by-extension=".85">
+      <control-input axis="/controls/flight/skis" control="EXTEND"/>
+      <control-speed control="EXTEND" transition-time="2"/>
+      <control-output control="EXTEND" prop="/surface-positions/skis"/>
+   </gear>
+   <thruster x="-2.45000" y="1.04000" z="1.12000" vx="1" vy="0" vz="0" thrust="68">
+      <control-input axis="/controls/flight/assist" control="THROTTLE"/>
+   </thruster>
+   <gear x="-2.18000" y="-1.04000" z="-0.68000" on-solid="0" on-water="1" ignored-by-solver="1" compression=".18" spring="1.7" damp=".75" sfric="0" dfric=".045" speed-planing="24" spring-factor-not-planing=".84" reduce-friction-by-extension=".82"/>
+   <gear x="-3.68000" y="-1.04000" z="-0.71000" on-solid="0" on-water="1" ignored-by-solver="1" compression=".18" spring="1.7" damp=".75" sfric="0" dfric=".045" speed-planing="24" spring-factor-not-planing=".84" reduce-friction-by-extension=".82"/>
+   <gear x="-2.46000" y="-1.04000" z="-0.98000" on-solid="0" on-water="1" ignored-by-solver="1" compression=".16" spring="1.55" damp=".72" sfric="0" dfric=".024" speed-planing="22" spring-factor-not-planing=".64" reduce-friction-by-extension=".85">
+      <control-input axis="/controls/flight/skis" control="EXTEND"/>
+      <control-speed control="EXTEND" transition-time="2"/>
+      <control-output control="EXTEND" prop="/surface-positions/skis"/>
+   </gear>
+   <gear x="-3.63000" y="-1.04000" z="-0.88000" on-solid="0" on-water="1" ignored-by-solver="1" compression=".16" spring="1.55" damp=".72" sfric="0" dfric=".024" speed-planing="22" spring-factor-not-planing=".64" reduce-friction-by-extension=".85">
+      <control-input axis="/controls/flight/skis" control="EXTEND"/>
+      <control-speed control="EXTEND" transition-time="2"/>
+      <control-output control="EXTEND" prop="/surface-positions/skis"/>
+   </gear>
+   <thruster x="-2.45000" y="-1.04000" z="1.12000" vx="1" vy="0" vz="0" thrust="68">
+      <control-input axis="/controls/flight/assist" control="THROTTLE"/>
+   </thruster>
+   <gear x="-1.10000" y="0.00000" z="-0.50000" on-solid="0" on-water="1" ignored-by-solver="1" compression=".23" spring=".75" damp=".75" sfric="0" dfric=".08"/>
+   <gear x="-4.60000" y="0.00000" z="-0.36000" on-solid="0" on-water="1" ignored-by-solver="1" compression=".23" spring=".75" damp=".75" sfric="0" dfric=".08"/>
+   <gear x="-6.60000" y="0.00000" z="-0.05000" on-solid="0" on-water="1" ignored-by-solver="1" compression=".23" spring=".75" damp=".75" sfric="0" dfric=".08"/>
+</airplane>

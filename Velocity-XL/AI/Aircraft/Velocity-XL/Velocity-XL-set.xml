@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+
+<PropertyList include="Models/velocity.xml">
+
+  <model>
+    <path>AI/Aircraft/Velocity-XL/Models/velocity.xml</path>
+  </model>
+
+</PropertyList>

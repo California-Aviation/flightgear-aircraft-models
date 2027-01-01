@@ -1,0 +1,5 @@
+<PropertyList>
+  <electrical><path>Aircraft/EE-Canberra/Systems/CanberraBI8-electrical.xml</path></electrical>
+  <pitot/>
+  <static><tau>1</tau></static>
+</PropertyList>

@@ -1,0 +1,5 @@
+<PropertyList>
+  <!-- Electrical and gyro supplies come from Electrical.nas and convert.nas. -->
+  <pitot/>
+  <static><tau>1</tau></static>
+</PropertyList>

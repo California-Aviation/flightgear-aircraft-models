@@ -1,0 +1,98 @@
+<PropertyList>
+   <sim>
+      <description>Velocity SE-FG (IO-360)</description>
+      <author>California Aviation</author>
+      <long-description>Velocity SE-FG (IO-360).</long-description>
+      <status>early development</status><aircraft-version>0.1.0</aircraft-version>
+      <minimum-fg-version>2020.3</minimum-fg-version>
+      <flight-model>yasim</flight-model><aero>Velocity-SE-yasim</aero>
+      <fuel-fraction type="double">1</fuel-fraction>
+      <model>
+         <path>Aircraft/Velocity-SE/Models/airframe.xml</path>
+         <material><instruments><factor type="double">.7</factor></instruments></material>
+      </model>
+      <sound><path>Aircraft/Velocity-SE/sound.xml</path></sound>
+      <systems><path>Aircraft/Velocity-SE/systems.xml</path></systems>
+      <weight n="0"><name>Pilot</name><weight-lb type="double">180</weight-lb><max-lb>240</max-lb></weight>
+      <weight n="1"><name>Passengers</name><weight-lb type="double">0</weight-lb><max-lb>820</max-lb></weight>
+      <view n="0">
+         <internal type="bool">true</internal>
+         <config>
+            <from-model type="bool">true</from-model>
+            <from-model-idx type="int">0</from-model-idx>
+            <x-offset-m type="double">-0.265</x-offset-m>
+            <y-offset-m type="double">0.44</y-offset-m>
+            <z-offset-m type="double">2.26</z-offset-m>
+            <ground-level-nearplane-m type="double">0.05</ground-level-nearplane-m>
+            <default-field-of-view-deg type="double">82</default-field-of-view-deg>
+            <pitch-offset-deg type="double">-15</pitch-offset-deg>
+         </config>
+      </view>
+      <view n="100">
+         <name>Instrument Panel View</name><type>lookfrom</type><enabled type="bool">true</enabled>
+         <internal type="bool">true</internal>
+         <config>
+            <from-model type="bool">true</from-model>
+            <from-model-idx type="int">0</from-model-idx>
+            <x-offset-m type="double">-0.265</x-offset-m>
+            <y-offset-m type="double">0.44</y-offset-m>
+            <z-offset-m type="double">2.26</z-offset-m>
+            <ground-level-nearplane-m type="double">0.05</ground-level-nearplane-m>
+            <default-field-of-view-deg type="double">55</default-field-of-view-deg>
+            <pitch-offset-deg type="double">-25</pitch-offset-deg>
+         </config>
+      </view>
+      <view n="1"><config><target-z-offset-m type="double">3.22</target-z-offset-m></config></view>
+      <view n="2"><config><target-z-offset-m type="double">3.22</target-z-offset-m></config></view>
+      <view n="5"><config><target-z-offset-m type="double">3.22</target-z-offset-m></config></view>
+      <chase-distance-m type="double">-9</chase-distance-m>
+      <help>
+         <title>Velocity SE-FG (IO-360)</title>
+         <key><name>s</name><desc>Start engine</desc></key>
+         <key><name>S</name><desc>Cut ignition</desc></key>
+         <text>See the aircraft checklists for takeoff, climb and landing.</text>
+      </help>
+      <checklists>
+         <checklist>
+            <title>Start and takeoff</title>
+            <auto-tutorial type="bool">false</auto-tutorial>
+            <item><name>s once</name><value>14% / full rich</value></item>
+            <item><name>Runway</name><value>No flaps</value></item>
+            <item><name>B / full power</name><value>30 inHg / 2700 rpm</value></item>
+            <item><name>Propeller</name><value>Fine</value></item>
+            <item><name>Rotate</name><value>70 kt / ease to 8 deg</value></item>
+            <item><name>Gear</name><value>Fixed</value></item>
+         </checklist>
+         <checklist>
+            <title>Climb and cruise</title>
+            <auto-tutorial type="bool">false</auto-tutorial>
+            <item><name>Climb</name><value>95 kt / full / 8 deg</value></item>
+            <item><name>RPM limit</name><value>2700</value></item>
+            <item><name>Cruise 8000 ft</name><value>176 KTAS target</value></item>
+            <item><name>Initial power</name><value>98% / 23 inHg</value></item>
+            <item><name>Level pitch</name><value>1 deg / trim</value></item>
+            <item><name>VNE</name><value>200 KIAS</value></item>
+         </checklist>
+         <checklist>
+            <title>Approach and landing</title>
+            <auto-tutorial type="bool">false</auto-tutorial>
+            <item><name>Downwind</name><value>Fixed gear</value></item>
+            <item><name>Flaps</name><value>None / plan early</value></item>
+            <item><name>Final</name><value>82 kt / +2 deg</value></item>
+            <item><name>Initial power</name><value>4% / fine / 1900 rpm</value></item>
+            <item><name>Round out</name><value>70 kt / idle</value></item>
+            <item><name>Shutdown</name><value>B then S</value></item>
+         </checklist>
+      </checklists>
+   </sim>
+   <controls>
+      <gear><gear-down type="bool">true</gear-down><brake-parking type="double">1</brake-parking></gear>
+      <engines><engine><master-bat type="bool">true</master-bat><throttle type="double">0</throttle></engine></engines>
+      <circuit-breakers><turn-coordinator type="bool">true</turn-coordinator></circuit-breakers>
+   </controls>
+   <input><keyboard>
+      <key n="115"><name>s</name><desc>Start engine</desc><binding><command>nasal</command><script>light.start();</script></binding></key>
+      <key n="83"><name>S</name><desc>Cut ignition</desc><binding><command>nasal</command><script>light.stop();</script></binding></key>
+   </keyboard></input>
+   <nasal><light><file>Aircraft/Velocity-SE/controls.nas</file></light></nasal>
+</PropertyList>

@@ -1,0 +1,98 @@
+<PropertyList>
+   <sim>
+      <description>Rutan VariViggen Model 27</description>
+      <author>California Aviation</author>
+      <long-description>Rutan VariViggen Model 27.</long-description>
+      <status>early development</status><aircraft-version>0.1.0</aircraft-version>
+      <minimum-fg-version>2020.3</minimum-fg-version>
+      <flight-model>yasim</flight-model><aero>Rutan-VariViggen-yasim</aero>
+      <fuel-fraction type="double">1</fuel-fraction>
+      <model>
+         <path>Aircraft/Rutan-VariViggen/Models/airframe.xml</path>
+         <material><instruments><factor type="double">.7</factor></instruments></material>
+      </model>
+      <sound><path>Aircraft/Rutan-VariViggen/sound.xml</path></sound>
+      <systems><path>Aircraft/Rutan-VariViggen/systems.xml</path></systems>
+      <weight n="0"><name>Pilot</name><weight-lb type="double">180</weight-lb><max-lb>240</max-lb></weight>
+      <weight n="1"><name>Passengers</name><weight-lb type="double">0</weight-lb><max-lb>570</max-lb></weight>
+      <view n="0">
+         <internal type="bool">true</internal>
+         <config>
+            <from-model type="bool">true</from-model>
+            <from-model-idx type="int">0</from-model-idx>
+            <x-offset-m type="double">0</x-offset-m>
+            <y-offset-m type="double">0.43</y-offset-m>
+            <z-offset-m type="double">1.92</z-offset-m>
+            <ground-level-nearplane-m type="double">0.05</ground-level-nearplane-m>
+            <default-field-of-view-deg type="double">82</default-field-of-view-deg>
+            <pitch-offset-deg type="double">-15</pitch-offset-deg>
+         </config>
+      </view>
+      <view n="100">
+         <name>Instrument Panel View</name><type>lookfrom</type><enabled type="bool">true</enabled>
+         <internal type="bool">true</internal>
+         <config>
+            <from-model type="bool">true</from-model>
+            <from-model-idx type="int">0</from-model-idx>
+            <x-offset-m type="double">0</x-offset-m>
+            <y-offset-m type="double">0.43</y-offset-m>
+            <z-offset-m type="double">1.92</z-offset-m>
+            <ground-level-nearplane-m type="double">0.05</ground-level-nearplane-m>
+            <default-field-of-view-deg type="double">55</default-field-of-view-deg>
+            <pitch-offset-deg type="double">-25</pitch-offset-deg>
+         </config>
+      </view>
+      <view n="1"><config><target-z-offset-m type="double">3.17</target-z-offset-m></config></view>
+      <view n="2"><config><target-z-offset-m type="double">3.17</target-z-offset-m></config></view>
+      <view n="5"><config><target-z-offset-m type="double">3.17</target-z-offset-m></config></view>
+      <chase-distance-m type="double">-9</chase-distance-m>
+      <help>
+         <title>Rutan VariViggen Model 27</title>
+         <key><name>s</name><desc>Start engine</desc></key>
+         <key><name>S</name><desc>Cut ignition</desc></key>
+         <text>See the aircraft checklists for takeoff, climb and landing.</text>
+      </help>
+      <checklists>
+         <checklist>
+            <title>Start and takeoff</title>
+            <auto-tutorial type="bool">false</auto-tutorial>
+            <item><name>s once</name><value>14% / full rich</value></item>
+            <item><name>Runway</name><value>No flaps</value></item>
+            <item><name>B / full power</name><value>2500 rpm</value></item>
+            <item><name>Propeller</name><value>Fixed pitch</value></item>
+            <item><name>Rotate</name><value>64 kt / ease to 8 deg</value></item>
+            <item><name>Gear</name><value>g after liftoff</value></item>
+         </checklist>
+         <checklist>
+            <title>Climb and cruise</title>
+            <auto-tutorial type="bool">false</auto-tutorial>
+            <item><name>Climb</name><value>83 kt / full / 8 deg</value></item>
+            <item><name>RPM limit</name><value>2700</value></item>
+            <item><name>Cruise 8000 ft</name><value>137 KTAS target</value></item>
+            <item><name>Initial power</name><value>98% / full rich</value></item>
+            <item><name>Level pitch</name><value>2 deg / trim</value></item>
+            <item><name>VNE</name><value>160 KIAS</value></item>
+         </checklist>
+         <checklist>
+            <title>Approach and landing</title>
+            <auto-tutorial type="bool">false</auto-tutorial>
+            <item><name>Downwind</name><value>G / wheels down</value></item>
+            <item><name>Flaps</name><value>None / plan early</value></item>
+            <item><name>Final</name><value>74 kt / +2 deg</value></item>
+            <item><name>Initial power</name><value>10% / 1230 rpm</value></item>
+            <item><name>Round out</name><value>61 kt / idle</value></item>
+            <item><name>Shutdown</name><value>B then S</value></item>
+         </checklist>
+      </checklists>
+   </sim>
+   <controls>
+      <gear><gear-down type="bool">true</gear-down><brake-parking type="double">1</brake-parking></gear>
+      <engines><engine><master-bat type="bool">true</master-bat><throttle type="double">0</throttle></engine></engines>
+      <circuit-breakers><turn-coordinator type="bool">true</turn-coordinator></circuit-breakers>
+   </controls>
+   <input><keyboard>
+      <key n="115"><name>s</name><desc>Start engine</desc><binding><command>nasal</command><script>light.start();</script></binding></key>
+      <key n="83"><name>S</name><desc>Cut ignition</desc><binding><command>nasal</command><script>light.stop();</script></binding></key>
+   </keyboard></input>
+   <nasal><light><file>Aircraft/Rutan-VariViggen/controls.nas</file></light></nasal>
+</PropertyList>

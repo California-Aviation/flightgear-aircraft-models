@@ -1,0 +1,8 @@
+<PropertyList>
+   <fx>
+      <drive><name>Motor</name><mode>looped</mode><path>Sounds/jet.wav</path>
+      <property>fdm/jsbsim/test/output</property><volume><property>fdm/jsbsim/test/output</property><factor>.65</factor></volume></drive>
+      <wind><name>Slipstream</name><mode>looped</mode><path>Sounds/wind.wav</path>
+      <volume><property>velocities/airspeed-kt</property><factor>.001</factor><max>.4</max></volume></wind>
+   </fx>
+</PropertyList>
