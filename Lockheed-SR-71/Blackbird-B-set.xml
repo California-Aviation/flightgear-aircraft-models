@@ -6,7 +6,7 @@
 
 
  <sim include="Help/BlackBird-help.xml" >
-        <description>SR-71B BlackBird</description>
+        <description>Lockheed SR-71B Blackbird</description>
         <author>was Gerard ROBIN, updated by grtux hangar team https://sites.google.com/site/grtuxhangar/</author>
         <status>alpha, "GPL Copyright"</status>
         <version>0.5 2011-06-013</version>

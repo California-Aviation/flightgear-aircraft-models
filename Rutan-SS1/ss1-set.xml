@@ -3,7 +3,7 @@
 <PropertyList include="ss1-flight.xml">
 
   <sim>
-    <description>SpaceShipOne</description>
+    <description>Rutan SpaceShipOne</description>
     <author>Emmanuel BARANGER (3D), Nguyen Tri Toan Phuc (original YASim), California Aviation (JSBSim and panel)</author>
     <model><livery><file type="string">default</file></livery></model>
     <startup><splash-texture>Aircraft/Rutan-SS1/spaceshipone-splash.png</splash-texture></startup>

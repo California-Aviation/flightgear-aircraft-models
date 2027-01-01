@@ -4,7 +4,7 @@
 <PropertyList include="spaceshipone-yasim-cnf.xml">
 
   <sim>
-    <description>SpaceShipOne/White Knight</description>
+    <description>Rutan SpaceShipOne/White Knight</description>
     <minimum-fg-version>2020.3</minimum-fg-version>
     <systems><path>Aircraft/Rutan-SS1/systems.xml</path></systems>
     <help><key n="2"><name>s</name><desc>Power instruments (J85s already idling)</desc></key></help>

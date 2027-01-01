@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <PropertyList>
    <sim>
-      <description>Aviation Artur Trendak Tercel</description>
+      <description>Trendak Tercel</description>
       <long-description>The original two-seat composite Tercel with twin metal tail booms, an 8.6 m two-blade rotor and the turbocharged CA 912 ULT.</long-description>
       <aircraft-version>0.1.0</aircraft-version>
       <minimum-fg-version>2020.3</minimum-fg-version>

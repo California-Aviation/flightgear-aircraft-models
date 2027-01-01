@@ -1,6 +1,6 @@
 <PropertyList>
    <sim>
-      <description>SpaceShipTwo - VSS Unity</description><author>California Aviation</author>
+      <description>Rutan SpaceShipTwo - VSS Unity</description><author>California Aviation</author>
       <minimum-fg-version>2020.3</minimum-fg-version>
       <status>development</status>
       <long-description>Air-launched rocket glider with a folding tail. Starts at release altitude.</long-description>
