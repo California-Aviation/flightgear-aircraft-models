@@ -1,0 +1,5 @@
+<PropertyList>
+  <electrical><path>Aircraft/HP-Victor/Systems/victor-electrical.xml</path></electrical>
+  <pitot/>
+  <static><tau>1</tau></static>
+</PropertyList>

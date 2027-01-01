@@ -1,0 +1,37 @@
+<?xml version="1.0"?>
+<PropertyList>
+   <name>X-24B indicated airspeed</name>
+   <w-base>128</w-base><h-base>128</h-base>
+   <layers>
+      <layer>
+         <name>0-450 KIAS face</name><w>128</w><h>128</h>
+         <texture>
+            <path>Aircraft/NASA-X-24B/Panels/instrument-faces.png</path>
+            <x1>0</x1><x2>0.5</x2><y1>0</y1><y2>1</y2>
+         </texture>
+      </layer>
+      <layer>
+         <name>Indicated airspeed needle</name><w>6</w><h>48</h>
+         <texture>
+            <path>Aircraft/Instruments/Textures/misc-1.rgb</path>
+            <x1>0.8</x1><x2>0.8375</x2><y1>0.78125</y1><y2>1</y2>
+         </texture>
+         <transformations>
+            <transformation>
+               <type>rotation</type>
+               <property>/instrumentation/airspeed-indicator/indicated-speed-kt</property>
+               <!-- Face and bugs (A 295, G 240, T 190) use 0.64 degrees per knot clockwise from -144 degrees. -->
+               <min>0</min><max>450</max><scale>0.64</scale><offset>-144</offset>
+            </transformation>
+            <transformation><type>y-shift</type><offset>18</offset></transformation>
+         </transformations>
+      </layer>
+      <layer>
+         <name>Needle hub</name><w>12</w><h>12</h>
+         <texture>
+            <path>Aircraft/Instruments/Textures/misc-1.rgb</path>
+            <x1>0.6171875</x1><x2>0.7890625</x2><y1>0.2421875</y1><y2>0.4140625</y2>
+         </texture>
+      </layer>
+   </layers>
+</PropertyList>

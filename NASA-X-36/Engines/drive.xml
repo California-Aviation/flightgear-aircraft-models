@@ -1,0 +1,4 @@
+<rocket_engine name="Equivalent direct thrust">
+   <isp>4964.5390071</isp><maxthrottle>1</maxthrottle><minthrottle>.0001</minthrottle>
+   <slfuelflowmax unit="LBS/SEC">0.141</slfuelflowmax><sloxiflowmax unit="LBS/SEC">0</sloxiflowmax>
+</rocket_engine>

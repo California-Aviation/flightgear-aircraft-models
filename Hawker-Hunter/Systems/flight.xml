@@ -1,0 +1,20 @@
+<PropertyList>
+    <checklist>
+        <title>Avon start and departure</title>
+        <item><name>Start</name><value>0% / s / 10 s</value></item>
+        <item><name>Idle</name><value>4400 rpm / flap 10 deg</value></item>
+        <item><name>Roll</name><value>B / 100% / 7950 rpm</value></item>
+        <item><name>EGT</name><value>About 770 C at max</value></item>
+        <item><name>Rotate</name><value>150 kt / guard tail</value></item>
+        <item><name>Climb</name><value>g / flap up / 250 kt</value></item>
+    </checklist>
+    <checklist>
+        <title>High level and recovery</title>
+        <item><name>FL360</name><value>100% / watch Mach</value></item>
+        <item><name>Clean / tanks</name><value>540 / 520 KTAS target</value></item>
+        <item><name>Downwind</name><value>180 kt / G</value></item>
+        <item><name>Final</name><value>140 kt / full flap</value></item>
+        <item><name>Light / 3 deg</name><value>31-32% / 5500 rpm</value></item>
+        <item><name>Touchdown</name><value>130 kt / idle</value></item>
+    </checklist>
+</PropertyList>

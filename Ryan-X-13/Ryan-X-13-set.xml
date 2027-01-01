@@ -1,7 +1,7 @@
 <PropertyList>
    <sim>
       <description>Ryan X-13 Vertijet (54-1619)</description>
-      <long-description>Ryan X-13 Vertijet (54-1619). Experimental JSBSim model. See Aircraft Checklists for test settings.</long-description>
+      <long-description>Ryan X-13 Vertijet (54-1619). Experimental JSBSim model.</long-description>
       <status>early development</status>
       <aircraft-version>0.1.0</aircraft-version>
       <minimum-fg-version>2020.3</minimum-fg-version>

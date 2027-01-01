@@ -2,7 +2,7 @@
    <sim>
       <description>Wallis WA-116 Agile</description>
       <author>California Aviation</author>
-      <long-description>Wallis WA-116 Agile. See Help for checklists and simulator speeds.</long-description>
+      <long-description>Wallis WA-116 Agile.</long-description>
       <status>early development</status><aircraft-version>0.1.0</aircraft-version>
       <minimum-fg-version>2020.3</minimum-fg-version>
       <flight-model>yasim</flight-model><aero>Wallis-WA-116-yasim</aero>

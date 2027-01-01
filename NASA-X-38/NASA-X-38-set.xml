@@ -1,7 +1,7 @@
 <PropertyList>
    <sim>
       <description>NASA X-38 (V-131R)</description>
-      <long-description>NASA X-38 (V-131R). Experimental JSBSim model. See Aircraft Checklists for test settings.</long-description>
+      <long-description>NASA X-38 (V-131R). Experimental JSBSim model.</long-description>
       <status>early development</status>
       <aircraft-version>0.1.0</aircraft-version>
       <minimum-fg-version>2020.3</minimum-fg-version>

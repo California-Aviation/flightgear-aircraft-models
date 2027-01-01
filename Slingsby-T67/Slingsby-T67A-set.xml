@@ -2,7 +2,7 @@
    <sim>
       <description>Slingsby T67A</description>
       <author>California Aviation</author>
-      <long-description>Slingsby T67A. See Help for checklists and simulator speeds.</long-description>
+      <long-description>Slingsby T67A.</long-description>
       <status>early development</status><aircraft-version>0.1.0</aircraft-version>
       <minimum-fg-version>2020.3</minimum-fg-version>
       <flight-model>yasim</flight-model><aero>Slingsby-T67A-yasim</aero>

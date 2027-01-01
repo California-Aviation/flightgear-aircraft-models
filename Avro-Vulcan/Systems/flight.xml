@@ -1,0 +1,20 @@
+<PropertyList>
+  <checklist>
+    <title>Olympus start and takeoff</title>
+    <item><name>External start</name><value>0% / s / allow 40 s</value></item>
+    <item><name>Four engines</name><value>N1 30% / JPT ~380 C</value></item>
+    <item><name>Delta</name><value>No flap / brakes in</value></item>
+    <item><name>Roll</name><value>100% / N1 100%</value></item>
+    <item><name>Rotate</name><value>148 kt / lift gently</value></item>
+    <item><name>Climb</name><value>g / 250 kt / 85%</value></item>
+  </checklist>
+  <checklist>
+    <title>Cruise and recovery</title>
+    <item><name>FL350</name><value>270 KCAS / M 0.79</value></item>
+    <item><name>Cruise</name><value>69% / N1 78%</value></item>
+    <item><name>Downwind</name><value>180 kt / G</value></item>
+    <item><name>3 deg final</name><value>166 kt / 18% / N1 43%</value></item>
+    <item><name>Threshold</name><value>151 kt / ease to idle</value></item>
+    <item><name>Rollout</name><value>145 kt / C chute</value></item>
+  </checklist>
+</PropertyList>

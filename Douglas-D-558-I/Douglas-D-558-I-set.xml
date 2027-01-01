@@ -1,7 +1,7 @@
 <PropertyList>
    <sim>
       <description>Douglas D-558-I Skystreak (NACA 142)</description>
-      <long-description>Douglas D-558-I Skystreak (NACA 142). Experimental JSBSim model. See Aircraft Checklists for test settings.</long-description>
+      <long-description>Douglas D-558-I Skystreak (NACA 142). Experimental JSBSim model.</long-description>
       <status>early development</status>
       <aircraft-version>0.1.0</aircraft-version>
       <minimum-fg-version>2020.3</minimum-fg-version>

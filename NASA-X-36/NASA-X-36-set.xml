@@ -1,0 +1,114 @@
+<PropertyList>
+   <sim>
+      <description>NASA / Boeing X-36 (remote pilot)</description>
+      <long-description>NASA / Boeing X-36 (remote pilot). Experimental JSBSim model.</long-description>
+      <status>early development</status>
+      <aircraft-version>0.1.0</aircraft-version>
+      <minimum-fg-version>2020.3</minimum-fg-version>
+      <flight-model>jsb</flight-model>
+      <aero>NASA-X-36</aero>
+      <fuel-fraction type="double">1</fuel-fraction>
+      <model>
+         <path>Aircraft/NASA-X-36/Models/airframe.xml</path>
+         <material><instruments><factor type="double">.65</factor></instruments></material>
+      </model>
+      <sound><path>Aircraft/NASA-X-36/sound.xml</path></sound>
+      <systems><path>Aircraft/NASA-X-36/systems.xml</path></systems>
+      <view n="0">
+         <internal type="bool">true</internal>
+         <config>
+            <from-model type="bool">true</from-model>
+            <from-model-idx type="int">0</from-model-idx>
+            <x-offset-m type="double">0</x-offset-m>
+            <y-offset-m type="double">0.905</y-offset-m>
+            <z-offset-m type="double">1.694</z-offset-m>
+            <ground-level-nearplane-m type="double">0.05</ground-level-nearplane-m>
+            <default-field-of-view-deg type="double">82</default-field-of-view-deg>
+            <pitch-offset-deg type="double">-17</pitch-offset-deg>
+         </config>
+      </view>
+      <view n="100">
+         <name>Test Panel View</name><type>lookfrom</type><enabled type="bool">true</enabled>
+         <internal type="bool">true</internal>
+         <config>
+            <from-model type="bool">true</from-model>
+            <from-model-idx type="int">0</from-model-idx>
+            <x-offset-m type="double">0</x-offset-m>
+            <y-offset-m type="double">0.905</y-offset-m>
+            <z-offset-m type="double">1.694</z-offset-m>
+            <ground-level-nearplane-m type="double">0.05</ground-level-nearplane-m>
+            <default-field-of-view-deg type="double">57</default-field-of-view-deg>
+            <pitch-offset-deg type="double">-26</pitch-offset-deg>
+         </config>
+      </view>
+      <view n="1"><config><target-z-offset-m type="double">2.77</target-z-offset-m></config></view>
+      <view n="2"><config><target-z-offset-m type="double">2.77</target-z-offset-m></config></view>
+      <view n="5"><config><target-z-offset-m type="double">2.77</target-z-offset-m></config></view>
+      <chase-distance-m type="double">-10.268</chase-distance-m>
+      <help>
+         <title>NASA / Boeing X-36 (remote pilot)</title>
+         <key><name>s</name><desc>Start or arm</desc></key>
+         <key><name>S</name><desc>Stop or disarm</desc></key>
+         <text>See Aircraft Checklists for flight phases and test speeds.</text>
+      </help>
+      <checklists>
+         <checklist>
+            <title>Runway departure</title>
+            <auto-tutorial type="bool">false</auto-tutorial>
+            <item><name>Start</name><value>0% / s / check thrust</value></item>
+            <item><name>Set</name><value>Camera / no flaps</value></item>
+            <item><name>Static</name><value>100% / 700 lbf</value></item>
+            <item><name>Release</name><value>B / hold centreline</value></item>
+            <item><name>Rotate</name><value>96 KCAS / ease back</value></item>
+            <item><name>Climb</name><value>Clean / 132 KCAS</value></item>
+         </checklist>
+         <checklist>
+            <title>Cruise and recovery</title>
+            <auto-tutorial type="bool">false</auto-tutorial>
+            <item><name>Cruise 1k</name><value>26% / 150 KCAS</value></item>
+            <item><name>VS1 / VS0</name><value>83 / 83 KCAS</value></item>
+            <item><name>Approach</name><value>G / confirm gear down</value></item>
+            <item><name>Final</name><value>110 KCAS / 24%</value></item>
+            <item><name>Glide</name><value>Adjust power for slope</value></item>
+            <item><name>Shutdown</name><value>0% / S</value></item>
+         </checklist>
+         <checklist>
+            <title>Remote handling</title>
+            <auto-tutorial type="bool">false</auto-tutorial>
+            <item><name>Roll</name><value>Above 130 KCAS</value></item>
+            <item><name>Yaw</name><value>Pedals / split drag rudders</value></item>
+            <item><name>High alpha</name><value>Reduce bank / ease off</value></item>
+            <item><name>Recovery</name><value>Level / accelerate to 130</value></item>
+         </checklist>
+      </checklists>
+   </sim>
+   <controls>
+      <gear><gear-down type="bool">true</gear-down><brake-parking type="double">1</brake-parking></gear>
+      <engines><engine><master-bat type="bool">true</master-bat><throttle type="double">0</throttle></engine></engines>
+      <circuit-breakers><turn-coordinator type="bool">true</turn-coordinator></circuit-breakers>
+   </controls>
+   <input>
+      <keyboard>
+         <key n="115"><name>s</name><desc>Start or arm</desc><binding><command>nasal</command><script>setprop('fdm/jsbsim/test/run',1)</script></binding></key>
+         <key n="83"><name>S</name><desc>Stop or disarm</desc><binding><command>nasal</command><script>setprop('fdm/jsbsim/test/run',0)</script></binding></key>
+      </keyboard>
+   </input>
+   <nasal>
+      <research>
+         <script><![CDATA[
+         var timer = maketimer(.02,func {
+            setprop("systems/vacuum/suction-inhg",getprop("controls/engines/engine/master-bat") ? 5 : 0);
+         });
+         setlistener("sim/signals/fdm-initialized",func {
+            if (getprop("sim/signals/fdm-initialized")) {
+               if (!getprop("sim/presets/onground")) {
+                  foreach (var a; ["aileron-trim","elevator-trim","rudder-trim"]) setprop("controls/flight/"~a,0);
+                  setprop("controls/engines/engine/throttle",0);
+               }
+               timer.start();
+            }
+         },1);
+         ]]></script>
+      </research>
+   </nasal>
+</PropertyList>

@@ -1,0 +1,20 @@
+<PropertyList>
+  <checklist>
+    <title>Conway start and takeoff</title>
+    <item><name>Start</name><value>Idle preset / s if cold</value></item>
+    <item><name>Four engines</name><value>N1 30% / JPT ~380 C</value></item>
+    <item><name>Flaps</name><value>Half / brakes in</value></item>
+    <item><name>Roll</name><value>100% / N1 100%</value></item>
+    <item><name>Rotate</name><value>148 kt / ease back</value></item>
+    <item><name>Climb</name><value>Clean / 250 kt / 85%</value></item>
+  </checklist>
+  <checklist>
+    <title>Cruise and recovery</title>
+    <item><name>FL350</name><value>270 KCAS / M 0.79</value></item>
+    <item><name>Cruise</name><value>57% / N1 70%</value></item>
+    <item><name>Downwind</name><value>181 kt / G / half flap</value></item>
+    <item><name>3 deg final</name><value>166 kt / full flap</value></item>
+    <item><name>Power</name><value>15% / N1 40%</value></item>
+    <item><name>Threshold</name><value>151 kt / C below 145</value></item>
+  </checklist>
+</PropertyList>

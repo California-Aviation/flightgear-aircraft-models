@@ -1,0 +1,270 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+
+<PropertyList>
+
+  <sim               include="views.xml">
+
+    <fuel-fraction>1</fuel-fraction>
+
+    <sound>
+      <path          archive="y">Aircraft/Mooney-M20F/Sounds/m20-sound.xml</path>
+    </sound>
+
+    <model>
+      <path          archive="y">Aircraft/Mooney-M20F/Models/m20.xml</path>
+      <livery>
+        <file        type="string"/>
+        <texture     type="string">texture.png</texture>
+        <specular>
+          <red       type="float"> 0.03 </red>
+          <green     type="float"> 0.03 </green>
+          <blue      type="float"> 0.03 </blue>
+        </specular>
+      </livery>
+      <show-copilot  type="bool"/>
+      <show-yoke     type="bool"/>
+      <show-mapnd    type="int">0</show-mapnd>
+    </model>
+
+    <systems         include="rules.xml"/>
+
+    <instrumentation include="initialisation.xml"/>
+
+    <multiplay>
+      <chat_display>1</chat_display>
+      <generic>
+        <!-- Immat -->
+        <int    n="0">0</int>
+        <int    n="1">0</int>
+        <int    n="2">0</int>
+        <int    n="3">0</int>
+        <int    n="4">0</int>
+        <int    n="5">0</int>
+        <!--  -->
+        <bool   n="0"  alias="/sim/model/show-copilot"/>
+        <bool   n="1"  alias="/sim/model/show-yoke"/>
+        <bool   n="2"  alias="/sim/rendering/hdr/hdr-enabled"/>
+        <bool   n="3"  alias="/gear/gear[0]/wow"/>
+        <bool   n="4"  alias="/gear/gear[1]/wow"/>
+        <bool   n="5"  alias="/gear/gear[2]/wow"/>
+        <!-- Engines -->
+        <bool   n="6"  alias="/engines/engine[0]/running"/>
+        <bool   n="7"  alias="/engines/engine[0]/cranking"/>
+        <!-- Lights -->
+        <bool   n="11" alias="/controls/lighting/beacon"/>
+        <bool   n="12" alias="/sim/model/lights/beacon/state"/>
+        <bool   n="13" alias="/controls/lighting/strobe"/>
+        <bool   n="14" alias="/sim/model/lights/sbc1/state"/>
+        <bool   n="15" alias="/controls/lighting/nav-lights"/>
+        <bool   n="16" alias="/controls/lighting/landing-lights"/>
+        <!-- Doors -->
+        <float  n="0"  alias="/sim/model/door-positions/crew/position-norm"/>
+        <float  n="1"  alias="/sim/model/door-positions/passenger/position-norm"/>
+        <!-- -->
+        <float  n="2"  alias="/position/gear-agl-m"/>
+        <float  n="3"  alias="/position/altitude-ft"/>
+        <!-- Engines -->
+        <float  n="4"  alias="/gear/gear[0]/caster-angle-deg"/>
+        <!-- Ground -->
+        <float  n="5"  alias="/gear/gear[0]/rollspeed-ms"/>
+        <float  n="6"  alias="/gear/gear[1]/rollspeed-ms"/>
+        <float  n="7"  alias="/gear/gear[2]/rollspeed-ms"/>
+        <float  n="8"  alias="/instrumentation/airspeed-indicator/indicated-speed-kt"/>
+        <!--  -->
+        <float  n="9"  alias="/gear/gear[0]/compression-norm"/>
+        <float  n="10" alias="/gear/gear[1]/compression-norm"/>
+        <float  n="11" alias="/gear/gear[2]/compression-norm"/>
+        <!-- Engines -->
+        <float  n="12" alias="/engines/engine/mp-osi"/>
+        <!-- -->
+        <string n="1"  alias="/sim/model/livery/texture"/>
+        <!-- For Bombable -->
+        <int    n="10" alias="/controls/armament/trigger"/>
+        <string n="9"/>
+      </generic>
+    </multiplay>
+
+    <weight          n="0">
+      <name          type="string">Pilot</name>
+      <weight-lb     type="double">180</weight-lb>
+      <max-lb        type="double">240</max-lb>
+      <min-lb        type="double">140</min-lb>
+    </weight>
+
+    <weight          n="1">
+      <name          type="string">Front passenger</name>
+      <weight-lb     type="double">0</weight-lb>
+      <max-lb        type="double">240</max-lb>
+      <min-lb        type="double">0</min-lb>
+    </weight>
+
+    <weight          n="2">
+      <name          type="string">Left rear passenger</name>
+      <weight-lb     type="double">0</weight-lb>
+      <max-lb        type="double">240</max-lb>
+      <min-lb        type="double">0</min-lb>
+    </weight>
+
+    <weight          n="3">
+      <name          type="string">Right rear passenger</name>
+      <weight-lb     type="double">0</weight-lb>
+      <max-lb        type="double">240</max-lb>
+      <min-lb        type="double">0</min-lb>
+    </weight>
+
+    <weight          n="4">
+      <name          type="string">Baggage</name>
+      <weight-lb     type="double">0</weight-lb>
+      <max-lb        type="double">120</max-lb>
+      <min-lb        type="double">0</min-lb>
+    </weight>
+
+    <flaps           include="flaps.xml"/>
+
+    <help            include="help.xml"/>
+
+    <menubar         include="../Dialogs/m20-menu.xml"/>
+
+    <aircraft-data   include="aircraft-data.xml"/>
+
+  </sim>
+
+  <input             include="m20-keyboard.xml"/>
+
+  <controls          include="controls.xml">
+    <engines>
+      <engine n="0">
+        <cowl-flaps-norm type="double">1</cowl-flaps-norm>
+      </engine>
+    </engines>
+  </controls>
+
+  <engines           include="engines.xml"/>
+
+  <instrumentation   include="instrumentation.xml">
+    <gsdi>
+      <serviceable   type="bool">true</serviceable>
+      <enabled       type="bool">true</enabled>
+    </gsdi>
+  </instrumentation>
+
+  <nasal>
+    <doors>
+      <file>Aircraft/Mooney-M20F/Nasal/doors.nas</file>
+    </doors>
+    <m20>
+      <file>Aircraft/Mooney-M20F/Nasal/hdr.nas</file>
+      <file>Aircraft/Mooney-M20F/Nasal/liveries.nas</file>
+      <file>Aircraft/Mooney-M20F/Nasal/light.nas</file>
+      <file>Aircraft/Mooney-M20F/Nasal/convert.nas</file>
+      <file>Aircraft/Mooney-M20F/Nasal/Electrical.nas</file>
+      <file>Aircraft/Mooney-M20F/Nasal/map.nas</file>
+      <file>Aircraft/Mooney-M20F/Nasal/nd.nas</file>
+      <file>Aircraft/Mooney-M20F/Nasal/dialogs.nas</file>
+    </m20>
+    <PA>
+      <file>Aircraft/Mooney-M20F/Nasal/PA.nas</file>
+    </PA>
+    <kma24>
+      <file>Aircraft/Mooney-M20F/Models/Interior/Panel/Instruments/kma24/KMA24.nas</file>
+    </kma24>
+    <kt76a>
+      <file>Aircraft/Mooney-M20F/Models/Interior/Panel/Instruments/kt76a/KT76A.nas</file>
+    </kt76a>
+    <kn62a>
+      <file>Aircraft/Mooney-M20F/Models/Interior/Panel/Instruments/kn62a/KN62A.nas</file>
+      <script>
+        <![CDATA[
+        KN62A.new(index: 0, rmtIndex: 0);
+        ]]>
+      </script>
+    </kn62a>
+    <hobbs>
+      <file>Aircraft/Mooney-M20F/Models/Interior/Panel/Instruments/Hobbs/hobbs.nas</file>
+    </hobbs>
+
+    aircraft.data.add(
+
+      "instrumentation/transponder/id-code",
+
+      "instrumentation/nav[0]/power-btn",
+      "instrumentation/nav[0]/audio-btn",
+      "instrumentation/nav[0]/serviceable",
+      "instrumentation/nav[0]/dimming-norm",
+      "instrumentation/nav[0]/in-range",
+      "instrumentation/nav[0]/frequencies/internal-mhz",
+      "instrumentation/nav[0]/left-display",
+      "instrumentation/nav[0]/left-dot",
+      "instrumentation/nav[0]/center-display",
+      "instrumentation/nav[0]/center-dot",
+      "instrumentation/nav[0]/right-display",
+      "instrumentation/nav[0]/kts-annunciator",
+      "instrumentation/nav[0]/mhz-annunciator",
+      "instrumentation/nav[0]/min-annunciator",
+      "instrumentation/nav[0]/rmt-annunciator",
+      "instrumentation/nav[0]/frequencies/selected-mhz",
+      "instrumentation/nav[0]/frequencies/standby-mhz",
+      "instrumentation/nav[0]/to-flag",
+      "instrumentation/nav[0]/from-flag",
+      "instrumentation/nav[0]/radials/selected-deg",
+      "instrumentation/nav[0]/gs-needle-deflection",
+      "instrumentation/nav[0]/heading-needle-deflection",
+
+      "instrumentation/nav[1]/power-btn",
+      "instrumentation/nav[1]/audio-btn",
+      "instrumentation/nav[1]/serviceable",
+      "instrumentation/nav[1]/dimming-norm",
+      "instrumentation/nav[1]/in-range",
+      "instrumentation/nav[1]/frequencies/internal-mhz",
+      "instrumentation/nav[1]/left-display",
+      "instrumentation/nav[1]/left-dot",
+      "instrumentation/nav[1]/center-display",
+      "instrumentation/nav[1]/center-dot",
+      "instrumentation/nav[1]/right-display",
+      "instrumentation/nav[1]/kts-annunciator",
+      "instrumentation/nav[1]/mhz-annunciator",
+      "instrumentation/nav[1]/min-annunciator",
+      "instrumentation/nav[1]/rmt-annunciator",
+      "instrumentation/nav[1]/frequencies/selected-mhz",
+      "instrumentation/nav[1]/frequencies/standby-mhz",
+      "instrumentation/nav[1]/to-flag",
+      "instrumentation/nav[1]/from-flag",
+      "instrumentation/nav[1]/radials/selected-deg",
+      "instrumentation/nav[1]/gs-needle-deflection",
+      "instrumentation/nav[1]/heading-needle-deflection",
+
+      "instrumentation/comm[0]/volume",
+      "instrumentation/comm[0]/frequencies/selected-mhz",
+      "instrumentation/comm[0]/frequencies/standby-mhz",
+      "instrumentation/comm[0]/test-btn",
+
+      "instrumentation/comm[1]/volume",
+      "instrumentation/comm[1]/frequencies/selected-mhz",
+      "instrumentation/comm[1]/frequencies/standby-mhz",
+      "instrumentation/comm[1]/test-btn",
+
+      "instrumentation/kma24/sens",
+      "instrumentation/kma24/knob"
+      "instrumentation/kma24/tel/switch[0]",
+      "instrumentation/kma24/com[0]/switch[0]",
+      "instrumentation/kma24/com[1]/switch[0]",
+      "instrumentation/kma24/nav[0]/switch[0]",
+      "instrumentation/kma24/nav[1]/switch[0]",
+      "instrumentation/kma24/adf/switch[0]",
+      "instrumentation/kma24/dme/switch[0]",
+      "instrumentation/kma24/mkr/switch[0]",
+      "instrumentation/kma24/auto/switch[0]",
+      "instrumentation/kma24/tel/switch[1]",
+      "instrumentation/kma24/com[0]/switch[1]",
+      "instrumentation/kma24/com[1]/switch[1]",
+      "instrumentation/kma24/nav[0]/switch[1]",
+      "instrumentation/kma24/nav[1]/switch[1]",
+      "instrumentation/kma24/adf/switch[1]",
+      "instrumentation/kma24/dme/switch[1]",
+      "instrumentation/kma24/mkr/switch[1]",
+      "instrumentation/kma24/auto/switch[1]"
+    );
+
+  </nasal>
+
+</PropertyList>

@@ -2,7 +2,7 @@
    <sim>
       <description>Bede BD-5J Microjet</description>
       <author>California Aviation</author>
-      <long-description>Bede BD-5J Microjet. See Help for checklists and simulator speeds.</long-description>
+      <long-description>Bede BD-5J Microjet.</long-description>
       <status>early development</status><aircraft-version>0.1.0</aircraft-version>
       <minimum-fg-version>2020.3</minimum-fg-version>
       <flight-model>jsb</flight-model><aero>Bede-BD-5J</aero>

@@ -1,0 +1,28 @@
+<PropertyList>
+    <checklist>
+        <title>Start and takeoff</title>
+        <item><name>Start</name><value>Idle / s / allow 20 s</value></item>
+        <item><name>Idle</name><value>N1 55% / check HUD</value></item>
+        <item><name>Nozzles</name><value>0 deg / mixture 100%</value></item>
+        <item><name>Half flap</name><value>B / roll at 100%</value></item>
+        <item><name>Acceleration</name><value>N1 ~100 / EGT 1350 F</value></item>
+        <item><name>Rotate</name><value>130 kt / climb 210 kt</value></item>
+    </checklist>
+    <checklist>
+        <title>Fast run and landing</title>
+        <item><name>Fast run</name><value>Clean / nozzles 0</value></item>
+        <item><name>Low level</name><value>100% / limit 560 kt</value></item>
+        <item><name>Approach</name><value>G / full flap / 150 kt</value></item>
+        <item><name>Light final</name><value>135 kt / 16% / N1 63%</value></item>
+        <item><name>Path</name><value>8 deg AoA / trim power</value></item>
+        <item><name>Shutdown</name><value>Idle / }</value></item>
+    </checklist>
+    <checklist>
+        <title>Vertical trial</title>
+        <item><name>Manual</name><value>200 US gal / no stores</value></item>
+        <item><name>Hover stop</name><value>Alt-m / verify 82 deg</value></item>
+        <item><name>Lift</name><value>B / near 100% / level</value></item>
+        <item><name>Height</name><value>Reduce to zero VSI</value></item>
+        <item><name>Settle</name><value>Hold drift / ease down</value></item>
+    </checklist>
+</PropertyList>

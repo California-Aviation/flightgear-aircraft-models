@@ -1,0 +1,11 @@
+<PropertyList>
+    <path>ten-thousands.ac</path>
+    <animation>
+        <type>rotate</type>
+        <object-name>Altitude index</object-name>
+        <property>instrumentation/altimeter/indicated-altitude-ft</property>
+        <factor>0.0036</factor>
+        <center><x-m>-1.259</x-m><y-m>-0.397</y-m><z-m>0.260</z-m></center>
+        <axis><x>-1</x><y>0</y><z>0</z></axis>
+    </animation>
+</PropertyList>
