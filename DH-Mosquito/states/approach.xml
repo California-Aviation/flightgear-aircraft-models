@@ -1,0 +1,51 @@
+<?xml version="1.0"?>
+
+<PropertyList>
+
+    <name type="string">approach</name>
+    <readable-name type="string">Approach</readable-name>
+    <description type="string">Approach</description>
+    <overlay>
+        <controls>
+            <startup>
+                <idling type="bool">true</idling>
+            </startup>
+            <gear>
+                <brake-parking type="double">0</brake-parking>
+                <gear-down>true</gear-down>
+            </gear>
+            <engines>
+                <engine>
+                    <throttle type="double">0.5</throttle>
+                    <mixture type="double">1.0</mixture>
+                </engine>
+                <engine n="1">
+                    <throttle type="double">0.5</throttle>
+                    <mixture type="double">1.0</mixture>
+                </engine>
+            </engines>
+            <flight>
+                <elevator type="double">0.0</elevator>
+            </flight>
+        </controls>
+        <engines>
+            <engine>
+                <autostart type="bool">true</autostart>
+            </engine>
+        </engines>
+        <sim>
+            <presets>
+                 <airspeed-kt type="double">200</airspeed-kt>
+                 <altitude-ft type="double">3000</altitude-ft>
+                 <offset-distance-nm type="double">5</offset-distance-nm>
+                 <pitch-deg type="double">10</pitch-deg>
+            </presets>
+        </sim>
+        <fdm>
+            <yasim>
+                <respect-external-gear-state type="bool">true</respect-external-gear-state>
+            </yasim>
+        </fdm>
+    </overlay>
+
+</PropertyList>

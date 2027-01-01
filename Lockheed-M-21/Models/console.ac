@@ -1,0 +1,80 @@
+AC3Db
+MATERIAL "silver" rgb 0.68 0.71 0.72 amb .52 .52 .52 emis 0 0 0 spec .20 .20 .20 shi 28 trans 0
+MATERIAL "white" rgb 0.89 0.91 0.88 amb .52 .52 .52 emis 0 0 0 spec .20 .20 .20 shi 28 trans 0
+MATERIAL "olive" rgb 0.23 0.28 0.19 amb .52 .52 .52 emis 0 0 0 spec .20 .20 .20 shi 28 trans 0
+MATERIAL "gray" rgb 0.38 0.42 0.44 amb .52 .52 .52 emis 0 0 0 spec .20 .20 .20 shi 28 trans 0
+MATERIAL "navy" rgb 0.21 0.28 0.34 amb .52 .52 .52 emis 0 0 0 spec .20 .20 .20 shi 28 trans 0
+MATERIAL "red" rgb 0.76 0.046 0.04 amb .52 .52 .52 emis 0 0 0 spec .20 .20 .20 shi 28 trans 0
+MATERIAL "fabric" rgb 0.42 0.38 0.23 amb .52 .52 .52 emis 0 0 0 spec .20 .20 .20 shi 28 trans 0
+MATERIAL "linen" rgb 0.75 0.67 0.47 amb .52 .52 .52 emis 0 0 0 spec .20 .20 .20 shi 28 trans 0
+MATERIAL "black" rgb 0.042 0.05 0.054 amb .52 .52 .52 emis 0 0 0 spec .20 .20 .20 shi 28 trans 0
+MATERIAL "metal" rgb 0.29 0.31 0.31 amb .52 .52 .52 emis 0 0 0 spec .20 .20 .20 shi 28 trans 0
+MATERIAL "wood" rgb 0.43 0.21 0.092 amb .52 .52 .52 emis 0 0 0 spec .20 .20 .20 shi 28 trans 0
+MATERIAL "glass" rgb 0.26 0.48 0.55 amb .52 .52 .52 emis 0 0 0 spec .20 .20 .20 shi 28 trans 0.73
+MATERIAL "blue" rgb 0.055 0.17 0.37 amb .52 .52 .52 emis 0 0 0 spec .20 .20 .20 shi 28 trans 0
+MATERIAL "dull-red" rgb 0.62 0.1 0.09 amb .52 .52 .52 emis 0 0 0 spec .20 .20 .20 shi 28 trans 0
+MATERIAL "tire" rgb 0.062 0.061 0.059 amb .52 .52 .52 emis 0 0 0 spec .20 .20 .20 shi 28 trans 0
+MATERIAL "pale-blue" rgb 0.36 0.57 0.71 amb .52 .52 .52 emis 0 0 0 spec .20 .20 .20 shi 28 trans 0
+MATERIAL "pale-red" rgb 0.75 0.41 0.4 amb .52 .52 .52 emis 0 0 0 spec .20 .20 .20 shi 28 trans 0
+MATERIAL "dial-mark" rgb 0.9 0.88 0.78 amb .52 .52 .52 emis .17 .17 .15 spec .20 .20 .20 shi 28 trans 0
+MATERIAL "skin" rgb 0.124 0.15 0.18 amb .52 .52 .52 emis 0 0 0 spec .20 .20 .20 shi 28 trans 0
+MATERIAL "port" rgb 0.025 0.055 0.075 amb .52 .52 .52 emis 0 0 0 spec .20 .20 .20 shi 28 trans 0
+MATERIAL "rail" rgb 0.19 0.21 0.23 amb .52 .52 .52 emis 0 0 0 spec .20 .20 .20 shi 28 trans 0
+OBJECT world
+kids 1
+OBJECT poly
+name "Console"
+crease 50
+numvert 8
+-0.04000 -0.19000 0.32000
+-0.04000 -0.19000 -0.32000
+-0.04000 0.19000 -0.32000
+-0.04000 0.19000 0.32000
+0.03000 -0.19000 0.32000
+0.03000 -0.19000 -0.32000
+0.03000 0.19000 -0.32000
+0.03000 0.19000 0.32000
+numsurf 6
+SURF 0x20
+mat 8
+refs 4
+0 0 0
+1 0 0
+2 0 0
+3 0 0
+SURF 0x20
+mat 8
+refs 4
+4 0 0
+5 0 0
+6 0 0
+7 0 0
+SURF 0x20
+mat 8
+refs 4
+0 0 0
+4 0 0
+5 0 0
+1 0 0
+SURF 0x20
+mat 8
+refs 4
+1 0 0
+5 0 0
+6 0 0
+2 0 0
+SURF 0x20
+mat 8
+refs 4
+2 0 0
+6 0 0
+7 0 0
+3 0 0
+SURF 0x20
+mat 8
+refs 4
+3 0 0
+7 0 0
+4 0 0
+0 0 0
+kids 0

@@ -1,0 +1,48 @@
+<?xml version="1.0"?>
+<PropertyList>
+   <title>Lockheed A-12 Oxcart</title>
+   <key>
+      <name>}</name>
+      <desc>toggle Electric Master Switch On/Off</desc>
+   </key>
+   <key>
+      <name> "s"  </name>
+      <desc>Start both J58s with electric power</desc>
+   </key>
+   <key>
+      <name>{</name>
+      <desc>toggle Cutoff ON/OFF</desc>
+   </key>
+   <key>
+      <name>d</name>
+      <desc>Toggle canopy</desc>
+   </key>
+   <key>
+      <name>F</name>
+      <desc>Toggle refuel  on/off</desc>
+   </key>
+   <!--<key>
+                <name>Ctrl-H</name>
+                <desc>Toggle Unlock/Lock Autopilot </desc>
+        </key>-->
+   <key>
+      <name>Ctrl-A</name>
+      <desc>Toggle Unlock/Lock Autopilot on the current Altitude</desc>
+   </key>
+   <key>
+      <name>Ctrl-b</name>
+      <desc>Prepare braking chute deployement, open the doors</desc>
+   </key>
+   <key>
+      <name>j</name>
+      <desc>Reload Braking Chute, and close the doors</desc>
+   </key>
+   <text>
+Single pilot; camera bay behind the cockpit.
+At idle press s once; allow 35 s for both starters. Use { to stop.
+Military power is 80% lever. Reheat modulates from 80 to 100%.
+Use the KEAS readout below the engine gauges during the climb.
+The cruise state starts at 84,000 ft. Ctrl+A toggles altitude hold.
+<!--  with key => "Ctrl H"  (toggle ON/OF) for the choosen bug heading on your HSI instrument    -->
+   </text>
+</PropertyList>

@@ -1,0 +1,240 @@
+<?xml version="1.0"?>
+<PropertyList>
+   <sim>
+      <minimum-fg-version>2020.3.0</minimum-fg-version>
+      <state include="cruise.xml" />
+      <checklists include="checklists.xml" />
+      <systems>
+         <path>Aircraft/Lockheed-M-21/Systems/systems.xml</path>
+         <autopilot>
+            <path>Aircraft/Lockheed-M-21/Systems/SR71autopilot.xml</path>
+         </autopilot>
+         <electrical>
+            <path>Aircraft/Lockheed-M-21/Systems/dummy-electrical.xml</path>
+         </electrical>
+         <autoflight>
+            <serviceable type="bool">true</serviceable>
+         </autoflight>
+      </systems>
+      <rendering>
+         <redout>
+            <red>0</red>
+            <alpha>0</alpha>
+            <enabled type="bool">false</enabled>
+         </redout>
+      </rendering>
+      <multiplay>
+         <generic>
+            <float n="0" alias="/surface-positions/gear-pos-norm" />
+            <float n="1" alias="/surface-positions/chute-pos-norm" />
+            <float n="2" alias="/surface-positions/canopy-pos-norm" />
+            <float n="3" alias="/gear/gear[0]/steering-norm" />
+            <float n="4" alias="/fdm/jsbsim/fcs/landing-light" />
+            <float n="5" alias="/fdm/jsbsim/propulsion/engine[0]/set-thrust" />
+            <float n="6" alias="/fdm/jsbsim/propulsion/engine[1]/set-thrust" />
+            <float n="7" alias="/engines/engine[0]/nozzle-pos-norm" />
+            <float n="8" alias="/engines/engine[1]/nozzle-pos-norm" />
+            <string n="0" />
+         </generic>
+      </multiplay>
+      <help include="help.xml" />
+      <description>Lockheed M-21 Tagboard</description>
+      <author>Gerard Robin, grtux hangar team; California Aviation</author>
+      <flight-model>jsb</flight-model>
+      <aero>Lockheed-M-21</aero>
+      <status>development</status>
+      <chase-distance-m>-35</chase-distance-m>
+      <model>
+         <path>Aircraft/Lockheed-M-21/Models/airframe.xml</path>
+         <controls>
+            <chute>0</chute>
+         </controls>
+      </model>
+      <sound>
+         <audible>true</audible>
+         <path>Aircraft/Lockheed-M-21/Sounds/SR71-BlackBird-sound.xml</path>
+      </sound>
+      <virtual-cockpit type="bool">true</virtual-cockpit>
+      <view>
+         <internal archive="y">true</internal>
+         <config>
+            <!-- x/y/z == right/up/back -->
+            <x-offset-m archive="y">0</x-offset-m>
+            <y-offset-m archive="y">1.44</y-offset-m>
+            <z-offset-m archive="y">-13.4</z-offset-m>
+            <pitch-offset-deg archive="y">-19.5</pitch-offset-deg>
+            <default-field-of-view-deg type="double">74.0</default-field-of-view-deg>
+         </config>
+      </view>
+      <view n="1">
+         <config>
+            <z-offset-m type="double" archive="y">-40.0</z-offset-m>
+         </config>
+      </view>
+      <view n="100">
+         <name>Launch control</name>
+         <type>lookfrom</type>
+         <internal archive="y">true</internal>
+         <config>
+            <from-model type="bool">true</from-model>
+            <from-model-idx type="int">0</from-model-idx>
+            <ground-level-nearplane-m type="double">0.05f</ground-level-nearplane-m>
+            <default-field-of-view-deg type="double">68.0</default-field-of-view-deg>
+            <default-pitch-deg type="double">0</default-pitch-deg>
+            <default-heading-deg type="double">0</default-heading-deg>
+            <front-direction-deg type="double">0</front-direction-deg>
+            <front-left-direction-deg type="double">45</front-left-direction-deg>
+            <left-direction-deg type="double">90</left-direction-deg>
+            <back-left-direction-deg type="double">135</back-left-direction-deg>
+            <back-direction-deg type="double">180</back-direction-deg>
+            <back-right-direction-deg type="double">225</back-right-direction-deg>
+            <right-direction-deg type="double">270</right-direction-deg>
+            <front-right-direction-deg type="double">315</front-right-direction-deg>
+            <x-offset-m archive="y">0.0</x-offset-m>
+            <y-offset-m archive="y">1.43</y-offset-m>
+            <z-offset-m archive="y">-11.85</z-offset-m>
+            <pitch-offset-deg>-22</pitch-offset-deg>
+            <default-field-of-view-deg>68</default-field-of-view-deg>
+         </config>
+      </view>
+   </sim>
+   <input include="Inputs/Blackbird-input.xml">
+      <keyboard>
+         <key n="68">
+            <name>D</name>
+            <desc>Fit or remove captive D-21 at rest</desc>
+            <binding>
+               <command>nasal</command>
+               <script>tagboard.load();</script>
+            </binding>
+         </key>
+      </keyboard>
+   </input>
+   <environment>
+      <params>
+         <control-fdm-atmosphere type="bool">false</control-fdm-atmosphere>
+      </params>
+   </environment>
+   <controls>
+      <!-- Start with the Parking Brake on -->
+      <gear>
+         <brake-parking type="double">1.0</brake-parking>
+      </gear>
+      <switches>
+         <landing-light type="bool">true</landing-light>
+         <master-avionics type="bool">false</master-avionics>
+      </switches>
+      <lighting>
+         <instruments-norm type="double">0</instruments-norm>
+      </lighting>
+      <engines>
+         <engine n="0">
+            <fuel-pump type="bool">false</fuel-pump>
+            <master-bat type="bool">false</master-bat>
+         </engine>
+         <engine n="1">
+            <fuel-pump type="bool">false</fuel-pump>
+            <master-bat type="bool">false</master-bat>
+         </engine>
+      </engines>
+      <electric>
+         <master-switch type="bool">false</master-switch>
+         <battery-switch type="bool">false</battery-switch>
+         <external-power type="bool">false</external-power>
+      </electric>
+      <flight>
+         <canopy type="bool">true</canopy>
+         <op-refuel ype="double">0</op-refuel>
+      </flight>
+      <jettison>
+         <canopy type="float">0</canopy>
+      </jettison>
+   </controls>
+   <engines>
+      <engine n="0">
+         <running type="bool">false</running>
+      </engine>
+      <engine n="1">
+         <running type="bool">false</running>
+      </engine>
+   </engines>
+   <consumables>
+      <fuel>
+         <tank n="0">
+            <level-gal_us archive="y">3600</level-gal_us>
+         </tank>
+         <tank n="1">
+            <level-gal_us archive="y">3600</level-gal_us>
+         </tank>
+         <tank n="2">
+            <level-gal_us archive="y">0</level-gal_us>
+         </tank>
+      </fuel>
+   </consumables>
+   <autopilot>
+      <settings>
+         <target-altitude-ft type="float">33000</target-altitude-ft>
+         <target-pushover-altitude-ft type="float">30000</target-pushover-altitude-ft>
+         <target-aoa-deg type="float">0.3</target-aoa-deg>
+         <target-pitch-deg type="float">10</target-pitch-deg>
+         <true-heading-deg>180</true-heading-deg>
+      </settings>
+   </autopilot>
+   <instrumentation>
+      <wxradar>
+         <switch type="string" archive="y">ON</switch>
+         <mode-control type="int" archive="y">1</mode-control>
+         <display-controls>
+            <WX type="bool" archive="y">true</WX>
+            <centre type="bool" archive="y">true</centre>
+            <data type="bool" archive="y">false</data>
+            <pos type="bool" archive="y">false</pos>
+            <rotate type="bool" archive="y">true</rotate>
+            <symbol type="bool" archive="y">true</symbol>
+         </display-controls>
+         <serviceable type="bool">true</serviceable>
+         <range type="int" archive="y">40</range>
+         <mode type="string" archive="y">WX</mode>
+         <lightning type="bool" archive="y">false</lightning>
+         <display-mode type="string" archive="y">plan</display-mode>
+         <minimized type="bool" archive="y">false</minimized>
+      </wxradar>
+   </instrumentation>
+   <fdm>
+      <!-- Start with Canopy open -->
+      <jsbsim>
+         <fcs>
+            <canopy-cmd-norm>1</canopy-cmd-norm>
+         </fcs>
+         <systems>
+            <lighting-instruments-norm>0.3</lighting-instruments-norm>
+         </systems>
+      </jsbsim>
+   </fdm>
+   <nasal>
+      <blackbird>
+         <file>Aircraft/Lockheed-M-21/Systems/blackbird.nas</file>
+      </blackbird>
+      <consumable>
+         <file>Aircraft/Lockheed-M-21/Systems/tanker.nas</file>
+      </consumable>
+      <radar>
+         <file>Aircraft/Lockheed-M-21/Systems/radar.nas</file>
+      </radar>
+      <!-- <nav>
+                <file>Aircraft/Lockheed-M-21/Systems/nav.nas</file>
+            </nav>-->
+      <terrain>
+         <file>Aircraft/Lockheed-M-21/Systems/terrain.nas</file>
+      </terrain>
+      <tagboard>
+         <script>
+var load = func {
+   if (!getprop("gear/gear[1]/wow") or !getprop("controls/gear/brake-parking") or
+       math.abs(getprop("velocities/groundspeed-kt")) &gt; 1) return;
+   var mass = "fdm/jsbsim/inertia/pointmass-weight-lbs";
+   setprop(mass,getprop(mass) &gt; 0 ? 0 : 11000);
+};</script>
+      </tagboard>
+   </nasal>
+</PropertyList>

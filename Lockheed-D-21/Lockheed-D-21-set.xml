@@ -1,0 +1,103 @@
+<PropertyList>
+   <sim>
+      <description>Lockheed D-21 (free flight)</description>
+      <author>California Aviation</author>
+      <minimum-fg-version>2020.3.0</minimum-fg-version>
+      <status>development</status>
+      <flight-model>jsb</flight-model><aero>Lockheed-D-21</aero>
+      <presets>
+         <altitude-ft type="double">80000</altitude-ft><airspeed-kt type="double">264</airspeed-kt>
+         <speed-set>knots</speed-set><onground type="bool">false</onground><trim type="bool">true</trim>
+      </presets>
+      <fuel-fraction type="double">1</fuel-fraction>
+      <model><path>Aircraft/Lockheed-D-21/Models/flight.xml</path></model>
+      <systems><path>Aircraft/Lockheed-D-21/systems.xml</path></systems>
+      <sound><path>Aircraft/Lockheed-D-21/sound.xml</path></sound>
+<view n="0">
+<name>FPV Camera View</name><type>lookfrom</type><enabled type="bool">true</enabled>
+<internal type="bool">true</internal>
+<config>
+<from-model type="bool">true</from-model>
+<from-model-idx type="int">0</from-model-idx>
+<x-offset-m type="double">0</x-offset-m>
+<y-offset-m type="double">0.15</y-offset-m>
+<z-offset-m type="double">-0.04</z-offset-m>
+<ground-level-nearplane-m type="double">0.05</ground-level-nearplane-m>
+<default-field-of-view-deg type="double">88</default-field-of-view-deg>
+<pitch-offset-deg type="double">-5</pitch-offset-deg>
+</config>
+</view>
+<view n="101">
+<name>Telemetry View</name><type>lookfrom</type><enabled type="bool">true</enabled>
+<internal type="bool">true</internal>
+<config>
+<from-model type="bool">true</from-model>
+<from-model-idx type="int">0</from-model-idx>
+<x-offset-m type="double">0</x-offset-m>
+<y-offset-m type="double">1.45</y-offset-m>
+<z-offset-m type="double">-0.7</z-offset-m>
+<ground-level-nearplane-m type="double">0.05</ground-level-nearplane-m>
+<default-field-of-view-deg type="double">72</default-field-of-view-deg>
+<pitch-offset-deg type="double">-19</pitch-offset-deg>
+</config>
+</view>
+<view n="1"><config><target-z-offset-m type="double">6.53</target-z-offset-m></config></view>
+<view n="2"><config><target-z-offset-m type="double">6.53</target-z-offset-m></config></view>
+<view n="5"><config><target-z-offset-m type="double">6.53</target-z-offset-m></config></view>
+      <chase-distance-m type="double">-22</chase-distance-m>
+      <hud><path n="1">Aircraft/Lockheed-D-21/Models/fpv.xml</path><visibility n="1" type="bool">true</visibility><font><size type="float">11</size></font></hud>
+      <help>
+         <key><name>s / S</name><desc>Run ramjet at full lever / cut fuel</desc></key>
+         <key><name>h</name><desc>Toggle FPV telemetry</desc></key>
+         <key><name>v / V</name><desc>Cycle camera views; Ctrl+V returns to FPV</desc></key>
+      </help>
+      <checklists>
+<checklist>
+<title>Free flight / ramjet</title>
+<auto-tutorial type="bool">false</auto-tutorial>
+<item><name>After boost</name><value>80,000 ft / M 3.2</value></item>
+<item><name>s once</name><value>Run / lever 100%</value></item>
+<item><name>Ramjet</name><value>No static thrust</value></item>
+<item><name>Pitch</name><value>Centre; about +3 deg</value></item>
+<item><name>Speed governor</name><value>Target Mach 3.3</value></item>
+</checklist>
+<checklist>
+<title>Cruise climb</title>
+<auto-tutorial type="bool">false</auto-tutorial>
+<item><name>Fuel at release</name><value>5900 lb JP-7</value></item>
+<item><name>Lever 100%</name><value>Automatic metering</value></item>
+<item><name>Altitude</name><value>80 to 95 kft as fuel falls</value></item>
+<item><name>Bank</name><value>Stick; centre to level</value></item>
+<item><name>Shift+S</name><value>Cut fuel; glide only</value></item>
+<item><name>End of run</name><value>Expendable; no gear</value></item>
+</checklist>
+      </checklists>
+   </sim>
+   <controls>
+      <gear><gear-down type="bool">false</gear-down></gear>
+      <circuit-breakers><turn-coordinator type="bool">true</turn-coordinator></circuit-breakers>
+   </controls>
+   <input><keyboard>
+      <key n="104"><name>h</name><binding><command>property-toggle</command><property>/sim/hud/visibility[1]</property></binding></key>
+      <key n="115"><name>s</name><binding><command>nasal</command><script>tagboard.start();</script></binding></key>
+      <key n="83"><name>S</name><binding><command>nasal</command><script>tagboard.stop();</script></binding></key>
+   </keyboard></input>
+   <nasal><tagboard><script><![CDATA[
+var run = "fdm/jsbsim/drone/run";
+var start = func {
+   if (getprop("velocities/mach") <= 1.5 or getprop("fdm/jsbsim/propulsion/tank/contents-lbs") <= .1) return;
+   setprop("controls/engines/engine/throttle",1);
+   setprop(run,1);
+};
+var stop = func {setprop(run,0);}
+var bus = maketimer(.1,func {
+   setprop("systems/vacuum/suction-inhg",5);
+   if (getprop("fdm/jsbsim/propulsion/tank/contents-lbs") <= .1) stop();
+});
+setlistener("sim/signals/fdm-initialized",func {
+   if (!getprop("sim/signals/fdm-initialized")) return;
+   setprop("controls/flight/elevator-trim",0);
+   stop(); bus.start();
+},1);
+   ]]></script></tagboard></nasal>
+</PropertyList>

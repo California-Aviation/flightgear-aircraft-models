@@ -1,0 +1,17 @@
+<PropertyList>
+   <name>D-21 FPV</name>
+   <enable3d>false</enable3d>
+   <label><x>0</x><y>0</y><format>+</format></label>
+   <label><x>0</x><y>-206</y><format>LOCKHEED D-21  |  FPV</format></label>
+   <label><x>-215</x><y>140</y><format>MACH %.3f</format><input><property>/velocities/mach</property><factor>1</factor></input></label>
+   <label><x>-215</x><y>116</y><format>EAS %3.0f KT</format><input><property>/fdm/jsbsim/velocities/ve-kts</property><factor>1</factor></input></label>
+   <label><x>-215</x><y>92</y><format>TAS %4.0f KT</format><input><property>/fdm/jsbsim/velocities/vtrue-kts</property><factor>1</factor></input></label>
+   <label><x>215</x><y>140</y><format>ALT %5.0f FT</format><input><property>/position/altitude-ft</property><factor>1</factor></input></label>
+   <label><x>215</x><y>116</y><format>CMD %5.0f FT</format><input><property>/fdm/jsbsim/drone/height-ft</property><factor>1</factor></input></label>
+   <label><x>215</x><y>92</y><format>V/S %+5.0f FPM</format><input><property>/velocities/vertical-speed-fps</property><factor>60</factor></input></label>
+   <label><x>0</x><y>198</y><format>HDG %03.0f DEG</format><input><property>/orientation/heading-deg</property><factor>1</factor></input></label>
+   <label><x>-205</x><y>-174</y><format>PITCH %+.1f DEG</format><input><property>/orientation/pitch-deg</property><factor>1</factor></input></label>
+   <label><x>205</x><y>-174</y><format>BANK %+.1f DEG</format><input><property>/orientation/roll-deg</property><factor>1</factor></input></label>
+   <label><x>-205</x><y>-145</y><format>RJ %4.0f LBF</format><input><property>/fdm/jsbsim/forces/fbx-prop-lbs</property><factor>1</factor></input></label>
+   <label><x>205</x><y>-145</y><format>JP7 %4.0f LB</format><input><property>/fdm/jsbsim/propulsion/tank/contents-lbs</property><factor>1</factor></input></label>
+</PropertyList>

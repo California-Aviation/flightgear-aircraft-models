@@ -1,0 +1,171 @@
+<?xml version="1.0"?>
+
+
+
+<system name="engine">
+
+        <property value="0">fcs/cutoff-switch0</property>
+        <property value="0">fcs/cutoff-switch1</property>
+        <channel name="Engine">
+
+            <switch name="Cutoff0">
+                <default value="fcs/cutoff-switch0"/>
+                <test  logic="AND" value="1">
+                    propulsion/engine[0]/n2 gt 15
+                    /controls/engines/engine[0]/starter == 1
+                    propulsion/engine[0]/set-running == 0
+                </test>
+                <output>fcs/cutoff-switch0</output>
+            </switch>
+
+            <switch name="Cutoff1">
+                <default value="fcs/cutoff-switch1"/>
+                <test  logic="AND" value="1">
+                    propulsion/engine[1]/n2 gt 15
+                    /controls/engines/engine[1]/starter == 1
+                    propulsion/engine[1]/set-running == 0
+                </test>
+                <output>fcs/cutoff-switch1</output>
+            </switch>
+
+            <kinematic name="Cutoff Switch0 Delay">
+                <input>fcs/cutoff-switch0</input>
+                <traverse>
+                    <setting>
+                        <position>0.0000</position>
+                        <time>0.0000</time>
+                    </setting>
+                    <setting>
+                        <position>1.0000</position>
+                        <time>1.0000</time>
+                    </setting>
+                </traverse>
+            </kinematic>
+
+            <kinematic name="Cutoff Switch1 Delay">
+                <input>fcs/cutoff-switch1</input>
+                <traverse>
+                    <setting>
+                        <position>0.0000</position>
+                        <time>0.0000</time>
+                    </setting>
+                    <setting>
+                        <position>1.0000</position>
+                        <time>1.0000</time>
+                    </setting>
+                </traverse>
+            </kinematic>
+
+            <!-- Interpolate the two installed-thrust maps across the
+                 transonic region. This is not physical spike position. -->
+            <fcs_function name="Inlet Schedule">
+                <function>
+                    <table>
+                        <independentVar>velocities/mach</independentVar>
+                        <tableData>
+                            1.00 1
+                            1.35 0
+                        </tableData>
+                    </table>
+                </function>
+                <output>fcs/intake-subsonic-pos</output>
+            </fcs_function>
+
+            <!-- JSBSim augmethod 2: dry 0..1, modulated reheat 1..2.
+                 Each lever has its own 80% military power detent. -->
+            <fcs_function name="Throttle0">
+                <function>
+                    <product>
+                        <property>fcs/cutoff-switch0-delay</property>
+                        <table>
+                            <independentVar lookup="row">fcs/throttle-cmd-norm[0]</independentVar>
+                            <independentVar lookup="column">propulsion/engine[0]/n1</independentVar>
+                            <tableData>
+                                    90 100
+                                0   0  0
+                                0.8 1  1
+                                1   1  2
+                            </tableData>
+                        </table>
+                    </product>
+                </function>
+                <output>fcs/throttle-pos-norm[0]</output>
+            </fcs_function>
+
+            <fcs_function name="Throttle1">
+                <function>
+                    <product>
+                        <property>fcs/cutoff-switch1-delay</property>
+                        <table>
+                            <independentVar lookup="row">fcs/throttle-cmd-norm[1]</independentVar>
+                            <independentVar lookup="column">propulsion/engine[1]/n1</independentVar>
+                            <tableData>
+                                    90 100
+                                0   0  0
+                                0.8 1  1
+                                1   1  2
+                            </tableData>
+                        </table>
+                    </product>
+                </function>
+                <output>fcs/throttle-pos-norm[1]</output>
+            </fcs_function>
+
+            <switch name="Fuel Pump0 Cmd">
+                <default value="0"/>
+                <test  logic="AND" value="1">
+                    fcs/cutoff-switch0 == 1
+                </test>
+            </switch>
+            <pure_gain name="Fuel Pump0">
+                <input>fcs/fuel-pump0-cmd</input>
+                <gain>1</gain>
+                <output>/controls/engines/engine[0]/fuel-pump</output>
+            </pure_gain>
+
+            <switch name="Fuel Pump1 Cmd">
+                <default value="0"/>
+                <test  logic="AND" value="1">
+                    fcs/cutoff-switch1 == 1
+                </test>
+            </switch>
+            <pure_gain name="Fuel Pump1">
+                <input>fcs/fuel-pump1-cmd</input>
+                <gain>1</gain>
+                <output>/controls/engines/engine[1]/fuel-pump</output>
+            </pure_gain>
+
+            <switch name="Cutoff Cmd">
+                <default value="1"/>
+                <test  logic="AND" value="0">
+                    fcs/cutoff-switch0-delay == 1
+                    fcs/cutoff-switch1-delay == 1
+                    fcs/fuel-pump0-cmd == 1
+                    fcs/fuel-pump1-cmd == 1
+                    /systems/electrical/outputs/fuel-pump gt 27
+                </test>
+                <output>propulsion/cutoff_cmd</output>
+            </switch>
+
+
+           <!-- animation for  an afterbuner effect -->
+            <switch name="propulsion/engine[0]/set-thrust">
+                <default value="0"/>
+                <test  logic="AND" value="1">
+                    propulsion/engine[0]/thrust-lbs gt 2000
+                </test>
+            </switch>
+
+            <switch name="propulsion/engine[1]/set-thrust">
+                <default value="0"/>
+                <test  logic="AND" value="1">
+                    propulsion/engine[1]/thrust-lbs gt 2000
+                </test>
+            </switch>
+
+
+    </channel>
+
+
+
+</system>

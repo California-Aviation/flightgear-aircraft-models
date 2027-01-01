@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+
+<PropertyList>
+
+  <fuel>
+    <!-- 730 litres and two 125 litre tips at 0.80 kg/litre. -->
+    <tank        n="0">
+      <tank-num  type="int">0</tank-num>
+      <level-lbs archive="y">1287.5</level-lbs>
+      <selected  type="bool">true</selected>
+    </tank>
+    <tank        n="1">
+      <tank-num  type="int">1</tank-num>
+      <level-lbs archive="y">220.5</level-lbs>
+      <selected  type="bool">true</selected>
+    </tank>
+    <tank        n="2">
+      <tank-num  type="int">2</tank-num>
+      <level-lbs archive="y">220.5</level-lbs>
+      <selected  type="bool">true</selected>
+    </tank>
+  </fuel>
+
+</PropertyList>

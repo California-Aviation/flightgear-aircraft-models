@@ -1,0 +1,4 @@
+<rocket_engine name="RJ43 equivalent fuel and thrust">
+   <isp>1455</isp><maxthrottle>1</maxthrottle><minthrottle>.0001</minthrottle>
+   <slfuelflowmax unit="LBS/SEC">2.19931271</slfuelflowmax><sloxiflowmax unit="LBS/SEC">0</sloxiflowmax>
+</rocket_engine>

@@ -1,0 +1,47 @@
+<?xml version="1.0"?>
+<PropertyList>
+   <checklist>
+      <title>J58 start and takeoff</title>
+      <auto-tutorial type="bool">false</auto-tutorial>
+      <item><name>s once at idle</name><value>Both; allow 35 s</value></item>
+      <item><name>Starter out</name><value>N1 30% / EGT 380 C</value></item>
+      <item><name>Military 80%</name><value>N1 102% / 790 C</value></item>
+      <item><name>100% / full AB</name><value>Both lit; B release</value></item>
+      <item><name>160 kt / 125 klb</name><value>Pull to +10 deg</value></item>
+      <item><name>Off near 200 kt</name><value>g on positive climb</value></item>
+      <item><name>Clean, 250 kt</name><value>Ease to 80%</value></item>
+   </checklist>
+   <checklist>
+      <title>Transonic climb</title>
+      <auto-tutorial type="bool">false</auto-tutorial>
+      <item><name>Accelerate</name><value>Climb at M 0.90</value></item>
+      <item><name>22,000 ft</name><value>100% AB / N1 102%</value></item>
+      <item><name>33,000 ft</name><value>Push to -3000 fpm</value></item>
+      <item><name>30,000 ft</name><value>Level to M 1.25</value></item>
+      <item><name>450 KEAS</name><value>+3 deg, ease to +1</value></item>
+      <item><name>Use KEAS strip</name><value>500 KEAS limit</value></item>
+      <item><name>Above M 2.6</name><value>Bleed to 390 KEAS</value></item>
+   </checklist>
+   <checklist>
+      <title>Mach 3 cruise / A</title>
+      <auto-tutorial type="bool">false</auto-tutorial>
+      <item><name>M 3 at 70 kft</name><value>100% / shallow climb</value></item>
+      <item><name>80 kft / M 3.19</name><value>351 KEAS / +0.8 deg</value></item>
+      <item><name>98.2% lever</name><value>N1 102% / 790 C</value></item>
+      <item><name>~36500 lb/h</name><value>Ctrl+A altitude hold</value></item>
+      <item><name>CIT near 400 C</name><value>427 C maximum</value></item>
+      <item><name>Reduce power</name><value>Before M 3.2</value></item>
+      <item><name>B trainer</name><value>More drag; expect less</value></item>
+   </checklist>
+   <checklist>
+      <title>Descent and landing</title>
+      <auto-tutorial type="bool">false</auto-tutorial>
+      <item><name>80% / AB out</name><value>Decel; 365 KEAS</value></item>
+      <item><name>Subsonic</name><value>Reduce to 250 kt</value></item>
+      <item><name>Below 210 kt</name><value>G; Ctrl+B arm chute</value></item>
+      <item><name>185 kt / 86 klb</name><value>49% / +4 deg</value></item>
+      <item><name>N1 74%</name><value>~960 ft/min down</value></item>
+      <item><name>165 kt aim</name><value>Idle; mains first</value></item>
+      <item><name>Chute releases</name><value>Below 60 kt</value></item>
+   </checklist>
+</PropertyList>

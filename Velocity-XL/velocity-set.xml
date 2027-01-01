@@ -27,10 +27,11 @@
         <title>Approach and landing</title>
         <auto-tutorial type="bool">false</auto-tutorial>
         <item><name>Downwind</name><value>110 kt / G / fine</value></item>
-        <item><name>High on glide</name><value>Ctrl+B airbrake</value></item>
-        <item><name>Final initial</name><value>85 kt / 4% / +4 deg</value></item>
-        <item><name>Shallow glide</name><value>4 inHg / 1700 rpm</value></item>
-        <item><name>Threshold</name><value>78 kt / idle</value></item>
+        <item><name>Base / 95 kt</name><value>Ctrl+B / brake out</value></item>
+        <item><name>Final / 85 kt</name><value>8% / +2 deg</value></item>
+        <item><name>About 3 deg</name><value>4 inHg / 1700 rpm</value></item>
+        <item><name>40 ft AGL</name><value>Idle / ease to 78 kt</value></item>
+        <item><name>Round out low</name><value>Ease toward +5 deg</value></item>
         <item><name>Go around</name><value>Brake in / full / 100 kt</value></item>
       </checklist>
     </checklists>

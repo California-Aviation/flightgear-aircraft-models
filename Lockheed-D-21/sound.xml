@@ -1,0 +1,6 @@
+<PropertyList>
+   <fx>
+      <ramjet><name>Ramjet</name><mode>looped</mode><path>Sounds/jet.wav</path>
+      <property>fdm/jsbsim/forces/fbx-prop-lbs</property><volume><property>fdm/jsbsim/forces/fbx-prop-lbs</property><factor>.0002</factor></volume></ramjet>
+   </fx>
+</PropertyList>

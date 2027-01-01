@@ -1,0 +1,65 @@
+<?xml version="1.0"?>
+<PropertyList>
+   <name>cruise</name>
+   <readable-name>Mach 3 cruise</readable-name>
+   <description>84,000 ft, altitude hold, both J58s running</description>
+   <overlay>
+      <sim>
+         <presets>
+            <onground type="bool">false</onground>
+            <altitude-ft type="double">84000</altitude-ft>
+            <airspeed-kt type="double">402</airspeed-kt>
+            <speed-set>knots</speed-set>
+            <trim type="bool">true</trim>
+         </presets>
+      </sim>
+      <controls>
+         <electric>
+            <master-switch type="bool">true</master-switch>
+            <battery-switch type="bool">true</battery-switch>
+         </electric>
+         <flight>
+            <canopy type="bool">false</canopy>
+         </flight>
+         <gear>
+            <gear-down type="bool">false</gear-down>
+            <brake-parking type="double">0</brake-parking>
+         </gear>
+         <engines>
+            <engine>
+               <throttle type="double">0.965</throttle>
+               <cutoff type="bool">false</cutoff>
+            </engine>
+            <engine n="1">
+               <throttle type="double">0.965</throttle>
+               <cutoff type="bool">false</cutoff>
+            </engine>
+         </engines>
+      </controls>
+      <autopilot>
+         <switch-altitude type="bool">true</switch-altitude>
+         <settings>
+            <target-altitude-ft type="float">84000</target-altitude-ft>
+         </settings>
+         <locks>
+            <altitude type="string">altitude-hold</altitude>
+         </locks>
+      </autopilot>
+      <engines>
+         <engine>
+            <running type="bool">true</running>
+         </engine>
+         <engine n="1">
+            <running type="bool">true</running>
+         </engine>
+      </engines>
+      <fdm>
+         <jsbsim>
+            <fcs>
+               <cutoff-switch0 type="double">1</cutoff-switch0>
+               <cutoff-switch1 type="double">1</cutoff-switch1>
+            </fcs>
+         </jsbsim>
+      </fdm>
+   </overlay>
+</PropertyList>

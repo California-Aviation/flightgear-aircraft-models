@@ -1,0 +1,36 @@
+<?xml version="1.0"?>
+<PropertyList>
+  <path>gear.ac</path>
+  <animation>
+    <type>select</type>
+    <object-name>nose</object-name>
+    <condition><and>
+      <property>controls/electric/battery-switch</property>
+      <greater-than><property>gear/gear[0]/position-norm</property><value>0.99</value></greater-than>
+    </and></condition>
+  </animation>
+  <animation>
+    <type>select</type>
+    <object-name>left</object-name>
+    <condition><and>
+      <property>controls/electric/battery-switch</property>
+      <greater-than><property>gear/gear[1]/position-norm</property><value>0.99</value></greater-than>
+    </and></condition>
+  </animation>
+  <animation>
+    <type>select</type>
+    <object-name>right</object-name>
+    <condition><and>
+      <property>controls/electric/battery-switch</property>
+      <greater-than><property>gear/gear[2]/position-norm</property><value>0.99</value></greater-than>
+    </and></condition>
+  </animation>
+  <animation>
+    <type>select</type>
+    <object-name>airbrakes</object-name>
+    <condition><and>
+      <property>controls/electric/battery-switch</property>
+      <greater-than><property>surface-positions/speedbrake-pos-norm</property><value>0.01</value></greater-than>
+    </and></condition>
+  </animation>
+</PropertyList>

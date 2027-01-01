@@ -77,6 +77,11 @@
          sweep    = "38"
          camber   = "0.03">
          <stall aoa="18" width="1" peak="1.5"/>
+         <!-- Wheel and strut drag follows actual extension. YASim scales
+              its own gear drag by the clean airframe drag coefficient.
+              Use the inboard wing for the extra drag, with lift unchanged. -->
+         <spoiler start="0" end="1" lift="1" drag="4.2"/>
+         <control-input control="SPOILER" axis="/gear/gear[0]/position-norm"/>
   </mstab>
 
   <!-- Aileron trailing edges are up to 1/4" below wing trailing edge at neutral.
@@ -205,6 +210,7 @@
              <control-input control="ADVANCE" axis="/controls/engines/engine[0]/propeller-pitch"/>
              <piston-engine eng-rpm      = "2700"
                             eng-power    = "310"
+                            min-throttle = "0.060"
                             displacement = "552"
                             compression  = "8.5">
                             <control-input control="THROTTLE" axis="/controls/engines/engine[0]/throttle"/>

@@ -1,0 +1,7 @@
+<PropertyList>
+   <path>drone.ac</path>
+   <animation><type>rotate</type><object-name>Elevon -1</object-name><property>fdm/jsbsim/drone/elevon-l</property><factor>-18</factor><offset-deg>0</offset-deg><center><x-m>12.14000</x-m><y-m>-0.78000</y-m><z-m>0.00000</z-m></center><axis><x>0.45</x><y>2.02</y><z>0</z></axis></animation>
+   <animation><type>rotate</type><object-name>Elevon 1</object-name><property>fdm/jsbsim/drone/elevon-r</property><factor>-18</factor><offset-deg>0</offset-deg><center><x-m>12.14000</x-m><y-m>0.78000</y-m><z-m>0.00000</z-m></center><axis><x>-0.45</x><y>2.02</y><z>0</z></axis></animation>
+   <animation><type>rotate</type><object-name>Rudder</object-name><property>fdm/jsbsim/fcs/rudder-pos-norm</property><factor>20</factor><offset-deg>0</offset-deg><center><x-m>12.12000</x-m><y-m>0.00000</y-m><z-m>0.60000</z-m></center><axis><x>0</x><y>0</y><z>1</z></axis></animation>
+   <model><path>panel.xml</path><condition><equals><property>sim/current-view/name</property><value>Telemetry View</value></equals></condition></model>
+</PropertyList>

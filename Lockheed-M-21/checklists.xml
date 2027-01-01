@@ -1,0 +1,119 @@
+<?xml version="1.0"?>
+<PropertyList>
+   <checklist>
+      <title>J58 start and takeoff</title>
+      <auto-tutorial type="bool">false</auto-tutorial>
+      <item>
+         <name>Shift+D parked</name>
+         <value>D-21 on / off</value>
+      </item>
+      <item>
+         <name>s at idle / 35 s</name>
+         <value>N1 30% / EGT 380 C</value>
+      </item>
+      <item>
+         <name>80% military</name>
+         <value>102% / 790 C</value>
+      </item>
+      <item>
+         <name>100% reheat</name>
+         <value>B release brake</value>
+      </item>
+      <item>
+         <name>Rotate / +10 deg</name>
+         <value>155 kt</value>
+      </item>
+      <item>
+         <name>Off / g gear up</name>
+         <value>185-190 kt</value>
+      </item>
+      <item>
+         <name>Clean, 250 kt</name>
+         <value>Ease to 80%</value>
+      </item>
+   </checklist>
+   <checklist>
+      <title>Acceleration and climb</title>
+      <auto-tutorial type="bool">false</auto-tutorial>
+      <item>
+         <name>Mach 0.90</name>
+         <value>Climb to 33 kft</value>
+      </item>
+      <item>
+         <name>100% / 102% N1</name>
+         <value>Descend 3000 fpm</value>
+      </item>
+      <item>
+         <name>30 kft</name>
+         <value>Level to Mach 1.25</value>
+      </item>
+      <item>
+         <name>450 KEAS</name>
+         <value>+4 deg, ease to +1</value>
+      </item>
+      <item>
+         <name>Above Mach 2.6</name>
+         <value>Bleed to 360 KEAS</value>
+      </item>
+      <item>
+         <name>Watch CIT</name>
+         <value>427 C limit</value>
+      </item>
+   </checklist>
+   <checklist>
+      <title>Captive cruise</title>
+      <auto-tutorial type="bool">false</auto-tutorial>
+      <item>
+         <name>Altitude hold</name>
+         <value>Ctrl+A toggle</value>
+      </item>
+      <item>
+         <name>80 kft / M 3.1</name>
+         <value>98-99% / +0.6 deg</value>
+      </item>
+      <item>
+         <name>N1 102%</name>
+         <value>EGT 790 C</value>
+      </item>
+      <item>
+         <name>CIT 375 C</name>
+         <value>Limit Mach 3.2</value>
+      </item>
+      <item>
+         <name>D-21 captive</name>
+         <value>No airborne release</value>
+      </item>
+   </checklist>
+   <checklist>
+      <title>Descent and landing</title>
+      <auto-tutorial type="bool">false</auto-tutorial>
+      <item>
+         <name>80% / AB out</name>
+         <value>Decel; 365 KEAS</value>
+      </item>
+      <item>
+         <name>Subsonic</name>
+         <value>Slow to 250 kt</value>
+      </item>
+      <item>
+         <name>Below 210 kt</name>
+         <value>G; Ctrl+B arm chute</value>
+      </item>
+      <item>
+         <name>187 kt / 89 klb</name>
+         <value>49.5% / +4.3 deg</value>
+      </item>
+      <item>
+         <name>N1 75%</name>
+         <value>920 ft/min down</value>
+      </item>
+      <item>
+         <name>165 kt aim</name>
+         <value>Idle; mains first</value>
+      </item>
+      <item>
+         <name>Chute releases</name>
+         <value>Below 60 kt</value>
+      </item>
+   </checklist>
+</PropertyList>

@@ -1,0 +1,46 @@
+<?xml version="1.0"?>
+<PropertyList>
+  <checklist>
+    <title>Marbore II start and takeoff</title>
+    <auto-tutorial type="bool">false</auto-tutorial>
+    <item><name>Start both</name><value>s once; allow 20 s</value></item>
+    <item><name>Idle 30% rpm</name><value>6750 / JPT 360 C</value></item>
+    <item><name>Gear / brakes</name><value>3 green / amber out</value></item>
+    <item><name>Flaps ] once</name><value>15 deg</value></item>
+    <item><name>100% throttle</name><value>22600 / JPT 650 C</value></item>
+    <item><name>B release; rotate</name><value>90 kt to +7 deg</value></item>
+    <item><name>Liftoff</name><value>95-105 kt</value></item>
+  </checklist>
+  <checklist>
+    <title>Climb and cruise</title>
+    <auto-tutorial type="bool">false</auto-tutorial>
+    <item><name>Positive climb</name><value>g before 140 kt</value></item>
+    <item><name>Flaps [ up</name><value>120 kt, lower nose</value></item>
+    <item><name>Climb 180 kt</name><value>81% / +5 to +7 deg</value></item>
+    <item><name>Continuous 93%</name><value>21000 / JPT 620 C</value></item>
+    <item><name>Low cruise</name><value>240 kt; try 68%</value></item>
+    <item><name>88% rpm</name><value>19800 / JPT 600 C</value></item>
+    <item><name>125 L tips</name><value>400 kt / Mach 0.82 max</value></item>
+  </checklist>
+  <checklist>
+    <title>Descent and landing</title>
+    <auto-tutorial type="bool">false</auto-tutorial>
+    <item><name>Idle; Ctrl+B</name><value>Airbrakes as needed</value></item>
+    <item><name>140 kt or less</name><value>G; 3 green</value></item>
+    <item><name>Below 130 kt</name><value>] twice; 40 deg</value></item>
+    <item><name>Turn final</name><value>120 kt; brakes IN</value></item>
+    <item><name>110 kt / +2 deg</name><value>24% / 580 ft/min</value></item>
+    <item><name>64% rpm</name><value>14500 / JPT 500 C</value></item>
+    <item><name>Round out</name><value>Ease to idle; hold off</value></item>
+  </checklist>
+  <checklist>
+    <title>Go-around and shutdown</title>
+    <auto-tutorial type="bool">false</auto-tutorial>
+    <item><name>Airbrakes IN</name><value>100%; allow spool-up</value></item>
+    <item><name>Both 100% rpm</name><value>22600 / JPT 650 C</value></item>
+    <item><name>Climbing</name><value>g; [ to 15 deg</value></item>
+    <item><name>120 kt</name><value>[ up; build to 180 kt</value></item>
+    <item><name>Parked</name><value>B; idle 30% rpm</value></item>
+    <item><name>Stop both</name><value>} once</value></item>
+  </checklist>
+</PropertyList>

@@ -1,0 +1,47 @@
+<?xml version="1.0"?>
+<PropertyList>
+  <checklist>
+    <title>Merlin start and taxi</title>
+    <auto-tutorial type="bool">false</auto-tutorial>
+    <item><name>Start both</name><value>s once; mains ON</value></item>
+    <item><name>Port then stbd</name><value>Allow 20-25 s</value></item>
+    <item><name>Taxi 8%</name><value>900-1100 rpm</value></item>
+    <item><name>l unlock tail</name><value>B; steer with , and .</value></item>
+    <item><name>Line up straight</name><value>l lock; f rads open</value></item>
+    <item><name>Propellers</name><value>n finer / N coarser</value></item>
+    <item><name>K toggles ASI</name><value>mph / kt; dial x10</value></item>
+  </checklist>
+  <checklist>
+    <title>Takeoff and climb (mph / kt)</title>
+    <auto-tutorial type="bool">false</auto-tutorial>
+    <item><name>] once / full fine</name><value>15 deg / 3000 rpm</value></item>
+    <item><name>Open together</name><value>82% / +12 boost</value></item>
+    <item><name>B release</name><value>Rudder as tail rises</value></item>
+    <item><name>110 / 96</name><value>Ease to +8 deg</value></item>
+    <item><name>Off 125 / 109</name><value>g on positive climb</value></item>
+    <item><name>145 / 126</name><value>[ up; re-trim</value></item>
+    <item><name>173 mph / 150 kt</name><value>73% / +9 / 2850 rpm</value></item>
+  </checklist>
+  <checklist>
+    <title>Cruise and descent (mph / kt)</title>
+    <auto-tutorial type="bool">false</auto-tutorial>
+    <item><name>F close radiators</name><value>57% / +4 / 2650 rpm</value></item>
+    <item><name>Low cruise</name><value>290 / 252</value></item>
+    <item><name>Continuous max</name><value>66% / +7 / 2650 rpm</value></item>
+    <item><name>Blower auto</name><value>VI 7000 / XVI 14000 ft</value></item>
+    <item><name>Descent 45%</name><value>0 boost / 2650 rpm</value></item>
+    <item><name>Below 200 / 174</name><value>] to 15 deg; f open</value></item>
+    <item><name>160 / 139</name><value>G; two greens</value></item>
+  </checklist>
+  <checklist>
+    <title>Final and go-around (mph / kt)</title>
+    <auto-tutorial type="bool">false</auto-tutorial>
+    <item><name>140 / 122</name><value>45 deg / 2850 rpm</value></item>
+    <item><name>120-125 mph</name><value>105-109 kt / +5 deg</value></item>
+    <item><name>14% throttle</name><value>9.3 inHg / 530 fpm</value></item>
+    <item><name>Boost off scale</name><value>Hover for MP</value></item>
+    <item><name>Close on landing</name><value>Brake gently; tail down</value></item>
+    <item><name>Go around</name><value>73% / +9 / 2850 rpm</value></item>
+    <item><name>Climb 140 / 122</name><value>g; [ to 15 then UP</value></item>
+  </checklist>
+</PropertyList>

@@ -1,0 +1,66 @@
+<?xml version="1.0"?>
+
+<!-- air speed indicator -->
+
+<PropertyList>
+
+ <path>asi.ac</path>
+
+ <animation>
+  <type>textranslate</type>
+  <object-name>face</object-name>
+  <property>sim/asi-knots</property>
+  <factor>0.5</factor>
+  <axis><x>1</x><y>0</y><z>0</z></axis>
+ </animation>
+ <animation>
+  <type>rotate</type>
+  <object-name>asi-Needle1</object-name>
+  <property>instrumentation/airspeed-indicator/mosquito-deg</property>
+  <center>
+   <x-m>0</x-m>
+   <y-m>0</y-m>
+   <z-m>0</z-m>
+  </center>
+  <axis>
+   <x>-1</x>
+   <y>0</y>
+   <z>0</z>
+  </axis>
+ </animation>
+ 
+ <animation> 
+  <type>material</type>
+  <emission> 
+   <factor-prop>controls/lighting/panel-norm</factor-prop>
+   <red>0.75</red>
+   <green>0.25</green>
+   <blue>0.25</blue>
+  </emission>
+ </animation>
+
+ <animation>
+  <type>noshadow</type>
+ </animation>
+ 
+  <animation>
+    <type>pick</type>
+    <object-name>face</object-name>
+    <hovered>
+      <binding>
+        <command>set-tooltip</command>
+        <tooltip-id>AirspeedTooltip</tooltip-id>
+        <label>Airspeed = %i kts</label>
+        <property>instrumentation/airspeed-indicator/indicated-speed-kt</property>
+      </binding>
+    </hovered>
+  </animation>   
+
+ <!-- *** LoD *** -->
+ <animation>
+  <type>range</type>
+  <min-m>0</min-m>
+  <max-m>5</max-m>
+ </animation>
+ 
+</PropertyList>
