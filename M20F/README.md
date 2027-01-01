@@ -10,7 +10,7 @@ as its reference. Flap limits vary by serial number.
 
 ## Load it
 
-In the launcher, add the directory containing `M20F` under **Add-ons →
+In the launcher, add `/home/dcs/flying/sim/planes` under **Add-ons →
 Additional aircraft folders** and select **Mooney M20F Executive (201
 windshield)**. From that same directory:
 

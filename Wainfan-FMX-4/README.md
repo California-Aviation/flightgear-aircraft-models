@@ -9,10 +9,10 @@ has working airspeed, altitude and vertical-speed indicators.
 
 ## Run
 
-Run this from the directory containing `Wainfan-FMX-4`:
+From the directory containing `Facetmobile/`:
 
 ```sh
-fgfs --aircraft-dir="$PWD/Wainfan-FMX-4" --aircraft=Facetmobile
+fgfs --aircraft-dir="$PWD/Facetmobile" --aircraft=Facetmobile
 ```
 
 Select an airport with installed scenery. Set the throttle about a quarter
@@ -51,4 +51,4 @@ error at high angles of attack.
 standard library. The generated mesh ships with the aircraft, so Python is
 not needed to fly it.
 
-The former Facetmobile 912P is now the FMP-1, a separate aircraft.
+The former Facetmobile 912P is now the [FMP-1](../FMP-1/README.md), a separate aircraft.

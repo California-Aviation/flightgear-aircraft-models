@@ -1,0 +1,16 @@
+<PropertyList>
+   <fx>
+      <jet>
+         <name>jet</name><mode>looped</mode><path>Sounds/jet.wav</path>
+         <property>engines/engine/n2</property>
+         <volume><property>engines/engine/n2</property><factor>0.0046</factor><max>.54</max></volume>
+         <pitch><property>engines/engine/n2</property><factor>0.009000000000000001</factor><offset>.32</offset></pitch>
+      </jet>
+      <wind>
+         <name>wind</name><mode>looped</mode><path>Sounds/wind.wav</path>
+         <property>fdm/jsbsim/velocities/vc-kts</property>
+         <volume><property>fdm/jsbsim/velocities/vc-kts</property><factor>0.00092</factor><max>.54</max></volume>
+         <pitch><property>fdm/jsbsim/velocities/vc-kts</property><factor>0.0018000000000000002</factor><offset>.32</offset></pitch>
+      </wind>
+   </fx>
+</PropertyList>

@@ -21,7 +21,9 @@ Press `?` for scrollable aircraft help or open **Help → Checklists**.
 
 1. Tap **`e`** at rest or add `--prop:bool:/sim/hot-start=true` to the
    launch command. This sets the parking brake, starts the engine and
-   turns on the avionics master. The Tercel has analogue instruments.
+   turns on the avionics master. Set local pressure in inches of mercury
+   with the knob on FlightGear's three-pointer altimeter. The long hand
+   turns once per 1,000 ft.
 2. Press `h` for the HUD. Rotor and engine RPM appear below the airspeed scale
    on the left. Let the engine settle near 3,200 RPM. With the stick near neutral,
    hold lowercase **`r`** or the red console lever to **180–200 rotor RPM**.

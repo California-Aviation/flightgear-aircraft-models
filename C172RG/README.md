@@ -5,7 +5,7 @@ and JSBSim flight model. **Keep `Aircraft/c172p` installed.** The Cutlass
 loads the Skyhawk's base configuration, instruments, effects and livery data.
 It has a separate aircraft ID and does not change the Skyhawk.
 
-Run this from the directory containing `C172RG`:
+From the directory containing `c172rg`:
 
 ```sh
 fgfs --fg-aircraft="$PWD" --aircraft=c172rg --airport=PHNL --runway=08R

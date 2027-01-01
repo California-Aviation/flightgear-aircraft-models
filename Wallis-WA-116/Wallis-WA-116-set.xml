@@ -1,0 +1,93 @@
+<PropertyList>
+   <sim>
+      <description>Wallis WA-116 Agile</description>
+      <author>California Aviation</author>
+      <long-description>Wallis WA-116 Agile. See Help for checklists and simulator speeds.</long-description>
+      <status>early development</status><aircraft-version>0.1.0</aircraft-version>
+      <minimum-fg-version>2020.3</minimum-fg-version>
+      <flight-model>yasim</flight-model><aero>Wallis-WA-116-yasim</aero>
+      <fuel-fraction type="double">1</fuel-fraction>
+      <model>
+         <path>Aircraft/Wallis-WA-116/Models/airframe.xml</path>
+         <material><instruments><factor type="double">.7</factor></instruments></material>
+      </model>
+      <sound><path>Aircraft/Wallis-WA-116/sound.xml</path></sound>
+      <systems><path>Aircraft/Wallis-WA-116/systems.xml</path></systems>
+      <weight n="0"><name>Pilot</name><weight-lb type="double">176.37</weight-lb><max-lb>235</max-lb></weight>
+      <view n="0">
+         <internal type="bool">true</internal>
+         <config>
+            <from-model type="bool">true</from-model>
+            <from-model-idx type="int">0</from-model-idx>
+            <x-offset-m type="double">0</x-offset-m>
+            <y-offset-m type="double">1.287</y-offset-m>
+            <z-offset-m type="double">-0.359</z-offset-m>
+            <ground-level-nearplane-m type="double">0.05</ground-level-nearplane-m>
+            <default-field-of-view-deg type="double">79</default-field-of-view-deg>
+            <pitch-offset-deg type="double">-12</pitch-offset-deg>
+         </config>
+      </view>
+      <view n="100">
+         <name>Instrument Panel View</name><type>lookfrom</type><enabled type="bool">true</enabled>
+         <internal type="bool">true</internal>
+         <config>
+            <from-model type="bool">true</from-model>
+            <from-model-idx type="int">0</from-model-idx>
+            <x-offset-m type="double">0</x-offset-m>
+            <y-offset-m type="double">1.287</y-offset-m>
+            <z-offset-m type="double">-0.359</z-offset-m>
+            <ground-level-nearplane-m type="double">0.05</ground-level-nearplane-m>
+            <default-field-of-view-deg type="double">55</default-field-of-view-deg>
+            <pitch-offset-deg type="double">-23</pitch-offset-deg>
+         </config>
+      </view>
+      <view n="1"><config><target-z-offset-m type="double">0.00</target-z-offset-m></config></view>
+      <view n="2"><config><target-z-offset-m type="double">0.00</target-z-offset-m></config></view>
+      <view n="5"><config><target-z-offset-m type="double">0.00</target-z-offset-m></config></view>
+      <chase-distance-m type="double">-8</chase-distance-m>
+      <help>
+         <title>Wallis WA-116 Agile</title>
+         <key><name>s</name><desc>Start engine</desc></key>
+         <key><name>S</name><desc>Stop engine</desc></key>
+         <key><name>r</name><desc>Toggle prerotator with brake set</desc></key>
+         <key><name>B</name><desc>Toggle parking brake and disengage drive</desc></key>
+         <text>See the aircraft checklists for takeoff, climb and landing.</text>
+      </help>
+      <checklists>
+         <checklist>
+            <title>Engine and rotor</title>
+            <auto-tutorial type="bool">false</auto-tutorial>
+            <item><name>Brake</name><value>Set / stick neutral</value></item>
+            <item><name>Start</name><value>s once / 14% throttle</value></item>
+            <item><name>Prerotate</name><value>r / clutch 1</value></item>
+            <item><name>Ready</name><value>420 rotor RPM / B</value></item>
+         </checklist>
+         <checklist>
+            <title>Takeoff and climb</title>
+            <auto-tutorial type="bool">false</auto-tutorial>
+            <item><name>Roll</name><value>Full power / 1/3 aft stick</value></item>
+            <item><name>Rotor</name><value>Clutch 0 / expect RPM dip</value></item>
+            <item><name>Lift</name><value>45 KIAS / balance with pedals</value></item>
+            <item><name>Climb</name><value>65 KIAS / full / 3900 RPM</value></item>
+         </checklist>
+         <checklist>
+            <title>Approach and landing</title>
+            <auto-tutorial type="bool">false</auto-tutorial>
+            <item><name>Final</name><value>45 KIAS / 32% / 2550 RPM</value></item>
+            <item><name>Flare</name><value>Round out low / idle</value></item>
+            <item><name>Rollout</name><value>Lower nose / b</value></item>
+            <item><name>Shutdown</name><value>B / S</value></item>
+         </checklist>
+      </checklists>
+   </sim>
+   <controls>
+      <gear><gear-down type="bool">true</gear-down><brake-parking type="double">1</brake-parking></gear>
+      <engines><engine><master-bat type="bool">true</master-bat><throttle type="double">0</throttle></engine></engines>
+   </controls>
+   <input><keyboard>
+      <key n="115"><name>s</name><desc>Start engine</desc><binding><command>nasal</command><script>light.start();</script></binding></key>
+      <key n="83"><name>S</name><desc>Stop engine</desc><binding><command>nasal</command><script>light.stop();</script></binding></key>
+      <key n="114"><name>r</name><desc>Toggle prerotator with brake set</desc><binding><command>nasal</command><script>light.prerotate();</script></binding></key>
+   </keyboard></input>
+   <nasal><light><file>Aircraft/Wallis-WA-116/controls.nas</file></light></nasal>
+</PropertyList>

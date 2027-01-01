@@ -1,0 +1,61 @@
+<airplane mass-kg="116" mtow-kg="249" version="2018.1">
+   <approach speed="42" aoa="0"/>
+   <cruise speed="65" alt="1000"/>
+   <cockpit x="0.35900" y="0.00000" z="1.28700"/>
+   <rotor name="main" x="0" y="0" z="2.035" nx="0" ny="0" nz="1" fx="1" fy="0" fz="0" ccw="1"
+      tiltcenterx="0" tiltcentery="0" tiltcenterz="1.93" diameter="6.20" numblades="2" chord=".178"
+      rpm="510" weightperblade="17.5" relbladecenter=".51" twist="0" mincollective="2.3" maxcollective="2.3"
+      mintiltpitch="-1" maxtiltpitch="21" mintiltroll="-8" maxtiltroll="8"
+      dynamic="1" sharedflaphinge="1" rellenflaphinge="0" delta3="0" delta=".8"
+      flap0="-2" flap0factor="0" flapmin="-9" flapmax="9" number-of-parts="8" number-of-segments="8"
+      rel-len-blade-start=".076" rel-len-where-incidence-is-measured=".7"
+      airfoil-lift-coefficient="6.1" airfoil-incidence-no-lift="-.75"
+      airfoil-drag-coefficient0=".01" airfoil-drag-coefficient1=".22" dragfactor=".31"
+      incidence-stall-zero-speed="15" incidence-stall-half-sonic-speed="12" stall-change-over="10"
+      lift-factor-stall=".18" drag-factor-stall="2" translift-ve="15" translift-maxfactor="1"
+      ground-effect-constant=".15" rotor-correction-factor=".96" downwashfactor="0">
+      <control-input axis="/controls/rotor/fore" control="TILTPITCH" src0="-1" src1="1" dst0="-1" dst1="1"/>
+      <control-input axis="/controls/rotor/side" control="TILTROLL" src0="-1" src1="1" dst0="-1" dst1="1"/>
+   </rotor>
+   <rotorgear max-power-engine="7" engine-prop-factor=".02" engine-accel-limit="14"
+      max-power-rotor-brake="12" rotorgear-friction=".13" yasimdragfactor="282" yasimliftfactor="140">
+      <control-input axis="/controls/rotor/clutch" control="ROTORGEARENGINEON"/>
+      <control-input axis="/controls/rotor/target" control="ROTORRELTARGET"/>
+      <control-input axis="/controls/rotor/brake" control="ROTORBRAKE"/>
+   </rotorgear>
+   <propeller x="-.33" y="0" z=".99" mass="74" moment="-.22" radius=".626"
+      cruise-speed="69" cruise-rpm="2960" cruise-alt="1000" cruise-power="51"
+      takeoff-power="72" takeoff-rpm="3370" gear-ratio=".82">
+      <actionpt x="-.653" y="0" z=".998"/>
+      <piston-engine eng-power="72" eng-rpm="4100" displacement="72" compression="7.2"/>
+      <control-input axis="/controls/engines/engine/throttle" control="THROTTLE"/>
+      <control-input axis="/controls/engines/engine/mixture" control="MIXTURE"/>
+      <control-input axis="/controls/engines/engine/starter" control="STARTER"/>
+      <control-input axis="/controls/engines/engine/magnetos" control="MAGNETOS"/>
+   </propeller>
+   <fuselage ax="1.456" ay="0" az=".561" bx="-.22" by="0" bz=".763" width=".692" taper=".2" midpoint=".62"/>
+   <fuselage ax=".22" ay="0" az=".323" bx="-1.90" by="0" bz=".32" width=".067" idrag="0"/>
+   <vstab x="-1.637" y="0" z=".272" length="1.02" chord=".586" taper=".61" sweep="-2">
+      <stall aoa="17" width="5" peak="1.5"/>
+      <flap0 start=".02" end=".99" lift="2" drag="1.3"/>
+      <control-input axis="/controls/flight/rudder" control="FLAP0" invert="true"/>
+      <control-input axis="/controls/flight/rudder-trim" control="FLAP0" invert="true"/>
+   </vstab>
+   <gear x="1.12000" y="0.00000" z="0.00000" compression="0.0651" spring="1.35" damp="1" stiction="1" sfric=".84" dfric=".68">
+      <control-input axis="/controls/flight/rudder" control="STEER" src0="-1" src1="1" dst0="-.24" dst1=".24"/>
+   </gear>
+   <gear x="-0.24000" y="0.77800" z="0.00000" compression="0.0945" spring="1.35" damp="1" stiction="1" sfric=".84" dfric=".68">
+      <control-input axis="/controls/gear/brake-parking" control="BRAKE"/>
+      <control-input axis="/controls/gear/brake-left" control="BRAKE"/>
+   </gear>
+   <gear x="-0.24000" y="-0.77800" z="0.00000" compression="0.0945" spring="1.35" damp="1" stiction="1" sfric=".84" dfric=".68">
+      <control-input axis="/controls/gear/brake-parking" control="BRAKE"/>
+      <control-input axis="/controls/gear/brake-right" control="BRAKE"/>
+   </gear>
+   <ballast x="0" y="0" z="2.035" mass-kg="16"/>
+   <ballast x="-.13" y=".55" z=".5" mass-kg="12"/>
+   <ballast x="-.13" y="-.55" z=".5" mass-kg="12"/>
+   <ballast x="-1.65" y="0" z=".53" mass-kg="7"/>
+   <weight x=".62" y="0" z=".834" mass-prop="/sim/weight[0]/weight-lb"/>
+   <tank x=".022" y="0" z=".58" capacity-kg="26.3"/>
+</airplane>

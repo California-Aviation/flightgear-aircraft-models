@@ -9,8 +9,8 @@
       <tags><tag>ga</tag><tag>piston</tag><tag>single-engine</tag></tags>
       <flight-model>jsb</flight-model>
       <aero>Facetmobile</aero>
-      <model><path>Aircraft/Wainfan-FMX-4/Models/fmx4.xml</path></model>
-      <sound><path>Aircraft/Wainfan-FMX-4/Models/sound.xml</path></sound>
+      <model><path>Aircraft/Facetmobile/Models/fmx4.xml</path></model>
+      <sound><path>Aircraft/Facetmobile/Models/sound.xml</path></sound>
       <previews><preview><path>preview.jpg</path></preview></previews>
       <chase-distance-m type="double">-10</chase-distance-m>
       <view n="0">

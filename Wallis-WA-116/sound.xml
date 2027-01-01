@@ -1,0 +1,16 @@
+<PropertyList>
+   <fx>
+      <pusher>
+         <name>pusher</name><mode>looped</mode><path>Sounds/engine-prop.wav</path>
+         <property>engines/engine/rpm</property>
+         <volume><property>engines/engine/rpm</property><factor>0.00011219512195121951</factor><max>.54</max></volume>
+         <pitch><property>engines/engine/rpm</property><factor>0.00021951219512195122</factor><offset>.32</offset></pitch>
+      </pusher>
+      <rotor>
+         <name>rotor</name><mode>looped</mode><path>Sounds/rotor-2blade.wav</path>
+         <property>rotors/main/rpm</property>
+         <volume><property>rotors/main/rpm</property><factor>0.0009019607843137256</factor><max>.54</max></volume>
+         <pitch><property>rotors/main/rpm</property><factor>0.0017647058823529412</factor><offset>.32</offset></pitch>
+      </rotor>
+   </fx>
+</PropertyList>

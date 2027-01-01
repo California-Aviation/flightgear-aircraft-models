@@ -9,7 +9,10 @@
       <tags><tag>gyrocopter</tag><tag>ga</tag><tag>piston</tag><tag>2014</tag></tags>
       <flight-model>yasim</flight-model>
       <aero>Trendak-Tercel-yasim</aero>
-      <model><path>Aircraft/Trendak-Tercel/Models/tercel.xml</path></model>
+      <model>
+         <path>Aircraft/Trendak-Tercel/Models/tercel.xml</path>
+         <material><instruments><factor type="double">.45</factor></instruments></material>
+      </model>
       <sound><path>Aircraft/Trendak-Tercel/Sounds/tercel.xml</path></sound>
       <hud>
          <path n="1">Aircraft/Trendak-Tercel/hud.xml</path>

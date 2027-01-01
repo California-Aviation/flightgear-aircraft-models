@@ -13,9 +13,10 @@ for origins and terms by aircraft.
 | --- | --- |
 | Early British jets | [Vampire FB.5](DH-Vampire/STATUS.md), [Venom FB.4](DH-Venom/STATUS.md), [Sea Vixen FAW.2](DH-Sea-Vixen/STATUS.md), [Gnat T.1](Folland-Gnat/STATUS.md), [Javelin FAW.9](Gloster-Javelin/STATUS.md), [Swift FR.5](Swift-FR5/STATUS.md), [Lightning F.6](EE-Lightning/STATUS.md), [Valiant B.1](Vickers-Valiant/STATUS.md) |
 | First World War | [S.E.5a](SE-5a/STATUS.md), [Bristol F.2B Fighter](Bristol-F2B/STATUS.md) |
+| Second World War British aircraft | [Westland Lysander Mk III](Westland-Lysander/README.md) |
 | Second World War French aircraft | [Amiot 354 B4](Amiot-354/README.md), [Bloch MB.155 C.1](Bloch-MB155/README.md), [Bloch MB.175 B3](Bloch-MB175/README.md), [Breguet Br.693 AB2](Breguet-Br693/README.md), [Lioré et Olivier LeO 451 B4](LeO-451/README.md) |
-| Light aircraft | [Cessna 172RG](C172RG/README.md), [Mooney M20F](M20F/README.md), [Lake LA-4](Lake-LA4/README.md), [Dyke JD-2](Dyke-JD-2/README.md) |
-| Gyroplanes | [Cavalon 915iS](Cavalon-915IS/readme.md), [Trendak Tercel](Trendak-Tercel/README.md) |
+| Light aircraft | [Cessna 172RG](C172RG/README.md), [Mooney M20F](M20F/README.md), [Lake LA-4](Lake-LA4/README.md), [Dyke JD-2](Dyke-JD-2/README.md), [Bede BD-5J Microjet](Bede-BD-5J/README.md), [Slingsby T67M260 Firefly and T67A](Slingsby-T67/README.md) |
+| Gyroplanes | [Cavalon 915iS](Cavalon-915IS/readme.md), [Trendak Tercel](Trendak-Tercel/README.md), [Wallis WA-116 Agile](Wallis-WA-116/README.md) |
 | Helicopters and gyrodyne aircraft | [American Helicopter XH-26 Jet Jeep](American-XH-26/README.md), [Hiller HJ-1 Hornet](Hiller-HJ-1/README.md), [Sud-Ouest SO.1221S Djinn](SO-1221-Djinn/README.md), [Fairey Jet Gyrodyne](Fairey-Jet-Gyrodyne/README.md), [Fairey Rotodyne Y](Fairey-Rotodyne/README.md) |
 | Experimental and tailless aircraft | [A.W.52](AW-52/README.md), [D.H.108](DH-108/README.md), [Horten Ho 229](Horten-229/README.md), [Horten Ho IX](Horten-Ho-IX/), [YB-49](Northrop-YB-49/README.md), [Aereon 26](Aereon-26/README.md), [Facetmobile](Wainfan-FMX-4/README.md), [BatRay](Wainfan-FMX-7/README.md), [Talon Topper](Talon-Topper/README.md) |
 | U.S. high-speed and VTOL research aircraft | [Douglas D-558-I Skystreak](Douglas-D-558-I/README.md), [Douglas D-558-II Skyrocket](Douglas-D-558-II/README.md), [Bell X-2](Bell-X-2/README.md), [Ryan X-13 Vertijet](Ryan-X-13/README.md), [Hiller X-18](Hiller-X-18/README.md) |

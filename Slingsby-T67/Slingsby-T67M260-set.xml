@@ -1,0 +1,119 @@
+<PropertyList>
+   <sim>
+      <description>Slingsby T67M260 Firefly</description>
+      <author>California Aviation</author>
+      <long-description>Slingsby T67M260 Firefly. See Help for checklists and simulator speeds.</long-description>
+      <status>early development</status><aircraft-version>0.1.0</aircraft-version>
+      <minimum-fg-version>2020.3</minimum-fg-version>
+      <flight-model>yasim</flight-model><aero>Slingsby-T67M260-yasim</aero>
+      <fuel-fraction type="double">1</fuel-fraction>
+      <model>
+         <path>Aircraft/Slingsby-T67/Models/airframe.xml</path>
+         <material><instruments><factor type="double">.7</factor></instruments></material>
+      </model>
+      <sound><path>Aircraft/Slingsby-T67/sound.xml</path></sound>
+      <systems><path>Aircraft/Slingsby-T67/systems.xml</path></systems>
+      <thumbnail>thumbnail.jpg</thumbnail>
+      <previews><preview><type>exterior</type><splash type="bool">true</splash><path>thumbnail.jpg</path></preview></previews>
+      <t67><m260 type="bool">1</m260><open type="double">0</open></t67>
+      <flaps><setting type="double">0</setting><setting type="double">.5</setting><setting type="double">1</setting></flaps>
+      <view n="102">
+         <name>Second Seat View</name><type>lookfrom</type><enabled type="bool">true</enabled>
+         <internal type="bool">true</internal>
+         <config>
+            <from-model type="bool">true</from-model>
+            <from-model-idx type="int">0</from-model-idx>
+            <x-offset-m type="double">-0.251</x-offset-m>
+            <y-offset-m type="double">0.529</y-offset-m>
+            <z-offset-m type="double">2.8560000000000003</z-offset-m>
+            <ground-level-nearplane-m type="double">0.05</ground-level-nearplane-m>
+            <default-field-of-view-deg type="double">79</default-field-of-view-deg>
+            <pitch-offset-deg type="double">-12</pitch-offset-deg>
+         </config>
+      </view>
+      <weight n="0"><name>Pilot</name><weight-lb type="double">176.37</weight-lb><max-lb>250</max-lb></weight>
+      <weight n="1"><name>Second seat</name><weight-lb type="double">0</weight-lb><max-lb>250</max-lb></weight>
+      <view n="0">
+         <internal type="bool">true</internal>
+         <config>
+            <from-model type="bool">true</from-model>
+            <from-model-idx type="int">0</from-model-idx>
+            <x-offset-m type="double">0.251</x-offset-m>
+            <y-offset-m type="double">0.529</y-offset-m>
+            <z-offset-m type="double">2.8560000000000003</z-offset-m>
+            <ground-level-nearplane-m type="double">0.05</ground-level-nearplane-m>
+            <default-field-of-view-deg type="double">86</default-field-of-view-deg>
+            <pitch-offset-deg type="double">-20</pitch-offset-deg>
+         </config>
+      </view>
+      <view n="100">
+         <name>Instrument Panel View</name><type>lookfrom</type><enabled type="bool">true</enabled>
+         <internal type="bool">true</internal>
+         <config>
+            <from-model type="bool">true</from-model>
+            <from-model-idx type="int">0</from-model-idx>
+            <x-offset-m type="double">0.251</x-offset-m>
+            <y-offset-m type="double">0.529</y-offset-m>
+            <z-offset-m type="double">2.8560000000000003</z-offset-m>
+            <ground-level-nearplane-m type="double">0.05</ground-level-nearplane-m>
+            <default-field-of-view-deg type="double">55</default-field-of-view-deg>
+            <pitch-offset-deg type="double">-36</pitch-offset-deg>
+         </config>
+      </view>
+      <view n="1"><config><target-z-offset-m type="double">3.29</target-z-offset-m></config></view>
+      <view n="2"><config><target-z-offset-m type="double">3.29</target-z-offset-m></config></view>
+      <view n="5"><config><target-z-offset-m type="double">3.29</target-z-offset-m></config></view>
+      <chase-distance-m type="double">-12</chase-distance-m>
+      <help>
+         <title>Slingsby T67M260 Firefly</title>
+         <key><name>s</name><desc>Start Lycoming</desc></key>
+         <key><name>S</name><desc>Cut ignition</desc></key>
+         <key><name>B</name><desc>Toggle parking brake</desc></key>
+         <key><name>j</name><desc>Toggle canopy when parked</desc></key>
+         <key><name>[ / ]</name><desc>Flaps up / down</desc></key>
+         <key><name>n / N</name><desc>Increase / decrease governed RPM</desc></key>
+         <text>See the aircraft checklists for takeoff, climb and landing.</text>
+      </help>
+      <checklists>
+         <checklist>
+            <title>Start and takeoff</title>
+            <auto-tutorial type="bool">false</auto-tutorial>
+            <item><name>Canopy</name><value>j / closed</value></item>
+            <item><name>Start</name><value>s / 14% / rich</value></item>
+            <item><name>Flaps</name><value>] once / 50%</value></item>
+            <item><name>Power</name><value>Full / 2700 RPM / B</value></item>
+            <item><name>Rotate</name><value>55 KIAS</value></item>
+         </checklist>
+         <checklist>
+            <title>Climb and cruise</title>
+            <auto-tutorial type="bool">false</auto-tutorial>
+            <item><name>Flaps</name><value>[ at 70 KIAS</value></item>
+            <item><name>Climb</name><value>90 KIAS / full / 2700 RPM</value></item>
+            <item><name>Cruise</name><value>140 KIAS / 65% / 2700 RPM</value></item>
+            <item><name>Cruise MP</name><value>20 inHg / fine</value></item>
+            <item><name>VNE</name><value>195 KIAS</value></item>
+         </checklist>
+         <checklist>
+            <title>Approach and landing</title>
+            <auto-tutorial type="bool">false</auto-tutorial>
+            <item><name>VFE half / full</name><value>120 / 98 KIAS</value></item>
+            <item><name>Flaps</name><value>] twice / 100%</value></item>
+            <item><name>Final</name><value>70 KIAS / 9% / 2700 RPM</value></item>
+            <item><name>Final MP</name><value>5 inHg / fine</value></item>
+            <item><name>Flare</name><value>Idle / hold off</value></item>
+            <item><name>Shutdown</name><value>B / S</value></item>
+         </checklist>
+      </checklists>
+   </sim>
+   <controls>
+      <gear><gear-down type="bool">true</gear-down><brake-parking type="double">1</brake-parking></gear>
+      <engines><engine><master-bat type="bool">true</master-bat><throttle type="double">0</throttle></engine></engines>
+      <circuit-breakers><turn-coordinator type="bool">true</turn-coordinator></circuit-breakers>
+   </controls>
+   <input><keyboard>
+      <key n="115"><name>s</name><desc>Start Lycoming</desc><binding><command>nasal</command><script>light.start();</script></binding></key>
+      <key n="83"><name>S</name><desc>Cut ignition</desc><binding><command>nasal</command><script>light.stop();</script></binding></key>
+      <key n="106"><name>j</name><desc>Toggle canopy when parked</desc><binding><command>nasal</command><script>light.canopy();</script></binding></key>
+   </keyboard></input>
+   <nasal><light><file>Aircraft/Slingsby-T67/controls.nas</file></light></nasal>
+</PropertyList>

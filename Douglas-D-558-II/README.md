@@ -3,6 +3,11 @@
 FlightGear aircraft ID: `Douglas-D-558-II`. See **Help → Aircraft Checklists** for
 simulator settings.
 
+The long altimeter hand turns once per 1,000 ft. Above 95,000 ft MSL,
+**BARO LIMIT** replaces the indicated altitude below the dial. Disregard
+the hands and use **MSL ft** beside **AGL ft** until the warning clears.
+This geometric altitude is independent of the pressure setting.
+
 ## Provenance
 
 NASA's [Toward Mach 2: The Douglas D-558

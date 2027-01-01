@@ -9,8 +9,8 @@
       <tags><tag>biplane</tag></tags>
       <flight-model>yasim</flight-model>
       <aero>RAF-SE5a-yasim</aero>
-      <model><path>Aircraft/SE-5a/Models/airframe.xml</path></model>
-      <sound><path>Aircraft/SE-5a/Sounds/engine.xml</path></sound>
+      <model><path>Aircraft/RAF-SE5a/Models/airframe.xml</path></model>
+      <sound><path>Aircraft/RAF-SE5a/Sounds/engine.xml</path></sound>
        
        <view n="0">
          <internal type="bool">true</internal>

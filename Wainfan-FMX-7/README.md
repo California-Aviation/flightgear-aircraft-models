@@ -1,8 +1,6 @@
 # Wainfan FMX-7 BatRay
 
-FlightGear 2020.3 or later. Add the directory containing `Wainfan-FMX-7`
-to the launcher's aircraft search path, or run these commands from that
-directory:
+FlightGear 2020.3 or later. Add the directory containing `Wainfan-Batray` to the launcher's aircraft search path, or run these commands from that directory:
 
 ```sh
 fgfs --fg-aircraft="$PWD" --aircraft=Wainfan-Batray --airport=PHNL --runway=08R
