@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+
+<PropertyList>
+
+  <model>
+    <name>SmokeNOALS</name>
+    <path>Classic/smoke.xml</path>
+  </model>
+
+  <animation>
+    <type>select</type>
+    <object-name>SmokeNOALS</object-name>
+    <condition>
+      <not><property>/sim/rendering/shaders/skydome</property></not>
+    </condition>
+  </animation>
+
+  <model>
+    <name>SmokeALS</name>
+    <path>ALS/smoke.xml</path>
+  </model>
+
+  <animation>
+    <type>select</type>
+    <object-name>SmokeALS</object-name>
+    <condition>
+      <property>/sim/rendering/shaders/skydome</property>
+    </condition>
+  </animation>
+
+  <model>
+    <name>SmokeHDR</name>
+    <path>HDR/smoke.xml</path>
+  </model>
+
+  <animation>
+    <type>select</type>
+    <object-name>SmokeHDR</object-name>
+    <condition>
+      <property>/sim/rendering/hdr/hdr-enabled</property>
+    </condition>
+  </animation>
+
+</PropertyList>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+
+<PropertyList>
+
+  <model>
+    <name>TrailNOALS</name>
+    <path>Classic/trail.xml</path>
+  </model>
+
+  <animation>
+    <type>select</type>
+    <object-name>TrailNOALS</object-name>
+    <condition>
+      <not><property>/sim/rendering/shaders/skydome</property></not>
+    </condition>
+  </animation>
+
+  <model>
+    <name>TrailALS</name>
+    <path>ALS/trail.xml</path>
+  </model>
+
+  <animation>
+    <type>select</type>
+    <object-name>TrailALS</object-name>
+    <condition>
+      <property>/sim/rendering/shaders/skydome</property>
+    </condition>
+  </animation>
+
+  <model>
+    <name>TrailHDR</name>
+    <path>HDR/trail.xml</path>
+  </model>
+
+  <animation>
+    <type>select</type>
+    <object-name>TrailHDR</object-name>
+    <condition>
+      <property>/sim/rendering/hdr/hdr-enabled</property>
+    </condition>
+  </animation>
+
+</PropertyList>

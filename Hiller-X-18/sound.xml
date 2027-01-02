@@ -8,7 +8,16 @@
       </drive>
       <wind>
          <name>Slipstream</name><mode>looped</mode><path>Sounds/wind.wav</path>
+         <property>velocities/airspeed-kt</property>
          <volume><property>velocities/airspeed-kt</property><factor>.00068</factor><max>.32</max></volume>
       </wind>
+      <!-- Begin dev/jet_sound.py -->
+      <engine>
+         <name>Jet exhaust 1</name><mode>looped</mode><path>Sounds/exhaust_loop.wav</path>
+         <condition><and><property>fdm/jsbsim/test/firing</property><greater-than><property>fdm/jsbsim/test/travel</property><value>0.5</value></greater-than><greater-than><property>fdm/jsbsim/test/output</property><value>0.12</value></greater-than></and></condition>
+         <volume><property>fdm/jsbsim/test/output</property><factor>0.125</factor><offset>-0.015</offset></volume>
+         <pitch><property>fdm/jsbsim/test/output</property><factor>0.384626</factor><offset>0.566255</offset></pitch>
+      </engine>
+      <!-- End dev/jet_sound.py -->
    </fx>
 </PropertyList>

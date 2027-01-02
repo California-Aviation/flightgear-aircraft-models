@@ -2,5 +2,13 @@
    <fx>
       <ramjet><name>Ramjet</name><mode>looped</mode><path>Sounds/jet.wav</path>
       <property>fdm/jsbsim/forces/fbx-prop-lbs</property><volume><property>fdm/jsbsim/forces/fbx-prop-lbs</property><factor>.0002</factor></volume></ramjet>
+      <!-- Begin dev/jet_sound.py -->
+      <engine>
+         <name>Jet exhaust 1</name><mode>looped</mode><path>Sounds/exhaust_loop.wav</path>
+         <condition><and><greater-than><property>fdm/jsbsim/forces/fbx-prop-lbs</property><value>1</value></greater-than><greater-than><property>fdm/jsbsim/fcs/throttle-pos-norm</property><value>0.12</value></greater-than></and></condition>
+         <volume><property>fdm/jsbsim/fcs/throttle-pos-norm</property><factor>0.125</factor><offset>-0.015</offset></volume>
+         <pitch><property>fdm/jsbsim/fcs/throttle-pos-norm</property><factor>0.326175</factor><offset>0.480203</offset></pitch>
+      </engine>
+      <!-- End dev/jet_sound.py -->
    </fx>
 </PropertyList>

@@ -13,5 +13,55 @@
          <volume><property>engines/engine[1]/n1</property><factor>0.004</factor><min>.10</min><max>.40</max></volume>
          <pitch><property>engines/engine[1]/n1</property><factor>0.009</factor><min>.40</min><max>1.25</max></pitch>
       </engine>
+      <!-- Begin dev/jet_sound.py -->
+      <engine>
+         <name>Starter 1</name><mode>looped</mode><path>Sounds/starter_loop.wav</path>
+         <condition><and><greater-than><property>sim/javelin/engine[0]/rpm</property><value>0.35000000000000003</value></greater-than><not><property>sim/javelin/engine[0]/running</property></not></and></condition>
+         <volume><property>sim/javelin/engine[0]/rpm</property><factor>0.00484873</factor><offset>0.1</offset></volume>
+         <pitch><property>sim/javelin/engine[0]/rpm</property><factor>0.0214286</factor><offset>0.43</offset></pitch>
+      </engine>
+      <engine>
+         <name>Compressor 1</name><mode>looped</mode><path>Sounds/turbojet_fan.wav</path>
+         <condition><and><greater-than><property>sim/javelin/engine[0]/rpm</property><value>1.0</value></greater-than></and></condition>
+         <volume><property>sim/javelin/engine[0]/rpm</property><factor>0.00127279</factor><offset>0.025</offset></volume>
+         <pitch><property>sim/javelin/engine[0]/rpm</property><factor>0.00801668</factor><offset>0.298295</offset></pitch>
+      </engine>
+      <engine>
+         <name>Jet exhaust 1</name><mode>looped</mode><path>Sounds/exhaust_loop.wav</path>
+         <condition><and><property>engines/engine[0]/running</property><not><property>engines/engine[0]/out-of-fuel</property></not><greater-than><property>controls/engines/engine[0]/javelin-throttle</property><value>0.12</value></greater-than></and></condition>
+         <volume><property>controls/engines/engine[0]/javelin-throttle</property><factor>0.0883883</factor><offset>-0.0106066</offset></volume>
+         <pitch><property>controls/engines/engine[0]/javelin-throttle</property><factor>0.335582</factor><offset>0.494051</offset></pitch>
+      </engine>
+      <engine>
+         <name>Reheat 1</name><mode>looped</mode><path>Sounds/rumble.wav</path>
+         <condition><and><property>engines/engine[0]/running</property><not><property>engines/engine[0]/out-of-fuel</property></not><greater-than><property>controls/engines/engine[0]/javelin-reheat</property><value>0.02</value></greater-than></and></condition>
+         <volume><property>controls/engines/engine[0]/javelin-reheat</property><factor>0.230892</factor><offset>-0.00461784</offset></volume>
+         <pitch><factor>0.6991</factor></pitch>
+      </engine>
+      <engine>
+         <name>Starter 2</name><mode>looped</mode><path>Sounds/starter_loop.wav</path>
+         <condition><and><greater-than><property>sim/javelin/engine[1]/rpm</property><value>0.35000000000000003</value></greater-than><not><property>sim/javelin/engine[1]/running</property></not></and></condition>
+         <volume><property>sim/javelin/engine[1]/rpm</property><factor>0.00484873</factor><offset>0.1</offset></volume>
+         <pitch><property>sim/javelin/engine[1]/rpm</property><factor>0.0214286</factor><offset>0.43</offset></pitch>
+      </engine>
+      <engine>
+         <name>Compressor 2</name><mode>looped</mode><path>Sounds/turbojet_fan.wav</path>
+         <condition><and><greater-than><property>sim/javelin/engine[1]/rpm</property><value>1.0</value></greater-than></and></condition>
+         <volume><property>sim/javelin/engine[1]/rpm</property><factor>0.00127279</factor><offset>0.025</offset></volume>
+         <pitch><property>sim/javelin/engine[1]/rpm</property><factor>0.00808883</factor><offset>0.30098</offset></pitch>
+      </engine>
+      <engine>
+         <name>Jet exhaust 2</name><mode>looped</mode><path>Sounds/exhaust_loop.wav</path>
+         <condition><and><property>engines/engine[1]/running</property><not><property>engines/engine[1]/out-of-fuel</property></not><greater-than><property>controls/engines/engine[1]/javelin-throttle</property><value>0.12</value></greater-than></and></condition>
+         <volume><property>controls/engines/engine[1]/javelin-throttle</property><factor>0.0883883</factor><offset>-0.0106066</offset></volume>
+         <pitch><property>controls/engines/engine[1]/javelin-throttle</property><factor>0.338602</factor><offset>0.498498</offset></pitch>
+      </engine>
+      <engine>
+         <name>Reheat 2</name><mode>looped</mode><path>Sounds/rumble.wav</path>
+         <condition><and><property>engines/engine[1]/running</property><not><property>engines/engine[1]/out-of-fuel</property></not><greater-than><property>controls/engines/engine[1]/javelin-reheat</property><value>0.02</value></greater-than></and></condition>
+         <volume><property>controls/engines/engine[1]/javelin-reheat</property><factor>0.230892</factor><offset>-0.00461784</offset></volume>
+         <pitch><factor>0.7054</factor></pitch>
+      </engine>
+      <!-- End dev/jet_sound.py -->
    </fx>
 </PropertyList>

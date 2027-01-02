@@ -16,4 +16,5 @@
    <animation><type>rotate</type><object-name>Undercarriage 2</object-name><property>fdm/jsbsim/gear/gear-pos-norm</property><factor>86</factor><offset-deg>-86</offset-deg><center><x-m>19.29000</x-m><y-m>1.18406</y-m><z-m>-0.19000</z-m></center><axis><x>0</x><y>1</y><z>0</z></axis></animation>
    <animation><type>select</type><object-name>Undercarriage 2</object-name><condition><greater-than><property>fdm/jsbsim/gear/gear-pos-norm</property><value>0.06</value></greater-than></condition></animation>
    <model><path>console.xml</path><condition><property>sim/current-view/internal</property></condition></model>
+   <model><path>jet-exhaust.xml</path></model>
 </PropertyList>

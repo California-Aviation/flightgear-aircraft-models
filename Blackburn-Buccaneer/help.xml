@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<PropertyList>
+	<help>
+		<title>Blackburn Buccaneer S.2</title>
+		<key>
+			<name>s / S</name>
+			<desc>Start / shut down both Speys</desc>
+		</key>
+		<key>
+			<name>[ / {</name>
+			<desc>Extend / retract flaps one step</desc>
+		</key>
+		<key>
+			<name>] / }</name>
+			<desc>Increase / decrease droop and tail flap</desc>
+		</key>
+		<key>
+			<name>Ctrl-B</name>
+			<desc>Toggle split airbrake</desc>
+		</key>
+		<key>
+			<name>Ctrl-F</name>
+			<desc>emergency flap lowering</desc>
+		</key>
+		<key>
+			<name>=</name>
+			<desc>Fold / spread when parked (wingman: formation)</desc>
+		</key>
+		<key>
+			<name>f/F</name>
+			<desc>canopy open/close</desc>
+		</key>
+		<key>
+			<name>j/k</name>
+			<desc>Airbrake in / out one step</desc>
+		</key>
+		<key>
+			<name>l</name>
+			<desc>Select squadron markings</desc>
+		</key>
+		<key>
+			<name>t</name>
+			<desc>Set Autotrim</desc>
+		</key>
+		<key>
+			<name>T</name>
+			<desc>Set all trim values to 0</desc>
+		</key>
+		<key>
+			<name>u/U</name>
+			<desc>Seat up / down</desc>
+		</key>
+		<key>
+			<name>Ctrl-U</name>
+			<desc>seat default</desc>
+		</key>
+		<key>
+			<name>o/O</name>
+			<desc>hook up/down</desc>
+		</key>
+		<line>Aircraft Checklists: runway settings and engine readings.</line>
+		<line>Flap / droop / tail: 15/10/10, 30/20/20, 45/25/25.</line>
+		<line>Automatic blowing starts at the second droop step. Check both gauges.</line>
+		<line>At 4,100 lb fuel: 132 KIAS blown, full brake; 150 KIAS unblown.</line>
+		<line>For autotrim, hold t, centre the stick, then release t.</line>
+		<line>Cycle v to Instrument Panel View for a clear view of the dials.</line>
+	</help>
+</PropertyList>

@@ -8,7 +8,28 @@
       </drive>
       <wind>
          <name>Slipstream</name><mode>looped</mode><path>Sounds/wind.wav</path>
+         <property>velocities/airspeed-kt</property>
          <volume><property>velocities/airspeed-kt</property><factor>.00068</factor><max>.32</max></volume>
       </wind>
+      <!-- Begin dev/jet_sound.py -->
+      <engine>
+         <name>Run down 1</name><mode>once</mode><path>Sounds/exhaust_shutdown.wav</path>
+         <condition><and><not><property>fdm/jsbsim/test/firing</property></not><greater-than><property>fdm/jsbsim/test/output</property><value>0.004</value></greater-than></and></condition>
+         <volume><factor>.15</factor></volume>
+         <pitch><factor>0.9322</factor></pitch>
+      </engine>
+      <engine>
+         <name>Compressor 1</name><mode>looped</mode><path>Sounds/turbojet_fan.wav</path>
+         <condition><and><greater-than><property>fdm/jsbsim/test/output</property><value>0.01</value></greater-than></and></condition>
+         <volume><property>fdm/jsbsim/test/output</property><factor>0.18</factor><offset>0.025</offset></volume>
+         <pitch><property>fdm/jsbsim/test/output</property><factor>0.801668</factor><offset>0.298295</offset></pitch>
+      </engine>
+      <engine>
+         <name>Jet exhaust 1</name><mode>looped</mode><path>Sounds/exhaust_loop.wav</path>
+         <condition><and><property>fdm/jsbsim/test/firing</property><greater-than><property>fdm/jsbsim/test/output</property><value>0.12</value></greater-than></and></condition>
+         <volume><property>fdm/jsbsim/test/output</property><factor>0.125</factor><offset>-0.015</offset></volume>
+         <pitch><property>fdm/jsbsim/test/output</property><factor>0.335582</factor><offset>0.494051</offset></pitch>
+      </engine>
+      <!-- End dev/jet_sound.py -->
    </fx>
 </PropertyList>

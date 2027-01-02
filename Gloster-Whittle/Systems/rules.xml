@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+
+<PropertyList>
+
+  <property-rule n="100">
+    <path>Aircraft/Gloster-Whittle/Systems/glass-rain.xml</path>
+  </property-rule>
+
+  <pitot>
+    <name>pitot</name>
+    <number>0</number>
+  </pitot>
+
+  <static>
+    <name>static</name>
+    <number>0</number>
+    <tau>1</tau>
+  </static>
+
+  <!-- jet.nas supplies the gyros. -->
+</PropertyList>

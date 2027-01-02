@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PropertyList>
+   <!-- Equivalent suction for the stock gyro instruments. -->
+   <filter>
+      <type>gain</type>
+      <input>/systems/electrical/volts</input>
+      <gain>0.25</gain>
+      <u_min>0</u_min>
+      <u_max>5</u_max>
+      <output>/systems/vacuum/suction-inhg</output>
+   </filter>
+</PropertyList>

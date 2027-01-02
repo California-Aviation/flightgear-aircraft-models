@@ -87,4 +87,5 @@
    <animation><type>rotate</type><object-name>Column</object-name><property>controls/flight/aileron</property><factor>17</factor><offset-deg>0</offset-deg><center><x-m>4.33000</x-m><y-m>0.00000</y-m><z-m>0.15300</z-m></center><axis><x>-1</x><y>0</y><z>0</z></axis></animation>
    <animation><type>rotate</type><object-name>Throttle 0</object-name><property>controls/engines/engine[0]/throttle</property><factor>-52</factor><offset-deg>0</offset-deg><center><x-m>4.30100</x-m><y-m>-0.34600</y-m><z-m>0.42500</z-m></center><axis><x>0</x><y>1</y><z>0</z></axis></animation>
    <animation><type>rotate</type><object-name>Throttle 1</object-name><property>controls/engines/engine[1]/throttle</property><factor>-52</factor><offset-deg>0</offset-deg><center><x-m>4.30100</x-m><y-m>-0.27800</y-m><z-m>0.42500</z-m></center><axis><x>0</x><y>1</y><z>0</z></axis></animation>
+   <model><path>jet-exhaust.xml</path></model>
 </PropertyList>

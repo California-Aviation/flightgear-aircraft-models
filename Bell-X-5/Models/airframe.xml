@@ -32,4 +32,5 @@
    <animation><type>rotate</type><object-name>LBF x100</object-name><property>fdm/jsbsim/test/thrust-lb</property><interpolation><entry><ind>0</ind><dep>-138</dep></entry><entry><ind>5000.0</ind><dep>138</dep></entry></interpolation><center><x-m>1.76300</x-m><y-m>0.10800</y-m><z-m>0.61400</z-m></center><axis><x>-1</x><y>0</y><z>0</z></axis></animation>
    <animation><type>rotate</type><object-name>SWEEP</object-name><property>fdm/jsbsim/test/sweep-deg</property><interpolation><entry><ind>0</ind><dep>-138</dep></entry><entry><ind>60.0</ind><dep>138</dep></entry></interpolation><center><x-m>1.76300</x-m><y-m>0.21600</y-m><z-m>0.61400</z-m></center><axis><x>-1</x><y>0</y><z>0</z></axis></animation>
    <animation><type>material</type><object-name>Panel</object-name><emission><red>.69</red><green>.86</green><blue>.75</blue></emission></animation>
+   <model><path>jet-exhaust.xml</path></model>
 </PropertyList>

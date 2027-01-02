@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+
+<!-- 323 Sqdn Royal Netherlands Air Force -->
+<PropertyList>
+
+  <sim>
+
+    <model>
+      <livery>
+        <name    type="string">RNAF-Y9-3</name>
+        <texture type="string">Liveries/2048x2048/RNAF-Y9-3.png</texture>
+        <specular>
+          <red   type="float"> 0.03 </red>
+          <green type="float"> 0.03 </green>
+          <blue  type="float"> 0.03 </blue>
+        </specular>
+      </livery>
+    </model>
+
+  </sim>
+
+</PropertyList>

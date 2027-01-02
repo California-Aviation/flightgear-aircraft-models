@@ -30,4 +30,5 @@
    <animation><type>rotate</type><object-name>LBF x100</object-name><property>fdm/jsbsim/test/thrust-lb</property><interpolation><entry><ind>0</ind><dep>-138</dep></entry><entry><ind>4000.0</ind><dep>138</dep></entry></interpolation><center><x-m>1.32800</x-m><y-m>0.10800</y-m><z-m>0.48400</z-m></center><axis><x>-1</x><y>0</y><z>0</z></axis></animation>
    <animation><type>rotate</type><object-name>BRAKE %</object-name><property>fdm/jsbsim/test/split</property><interpolation><entry><ind>0</ind><dep>-138</dep></entry><entry><ind>1.0</ind><dep>138</dep></entry></interpolation><center><x-m>1.32800</x-m><y-m>0.21600</y-m><z-m>0.48400</z-m></center><axis><x>-1</x><y>0</y><z>0</z></axis></animation>
    <animation><type>material</type><object-name>Panel</object-name><emission><red>.69</red><green>.86</green><blue>.75</blue></emission></animation>
+   <model><path>jet-exhaust.xml</path></model>
 </PropertyList>

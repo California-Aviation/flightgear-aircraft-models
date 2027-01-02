@@ -22,4 +22,5 @@
    <animation><type>select</type><object-name>Gear 1</object-name><condition><greater-than><property>gear/gear[1]/position-norm</property><value>0.03</value></greater-than></condition></animation>
    <animation><type>rotate</type><object-name>Gear 2</object-name><property>gear/gear[2]/position-norm</property><factor>91</factor><offset-deg>-91</offset-deg><center><x-m>8.85000</x-m><y-m>2.98920</y-m><z-m>-0.10000</z-m></center><axis><x>1</x><y>0</y><z>0</z></axis></animation>
    <animation><type>select</type><object-name>Gear 2</object-name><condition><greater-than><property>gear/gear[2]/position-norm</property><value>0.03</value></greater-than></condition></animation>
+   <model><path>jet-exhaust.xml</path></model>
 </PropertyList>

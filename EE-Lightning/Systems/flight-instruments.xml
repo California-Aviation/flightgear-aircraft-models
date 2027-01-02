@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PropertyList>
+   <!-- The gyro supply is set by the aircraft; do not install the stock piston vacuum pump. -->
+   <electrical><path>Aircraft/Generic/generic-electrical.xml</path></electrical>
+   <pitot/>
+   <static><tau>1</tau></static>
+</PropertyList>

@@ -1,0 +1,82 @@
+English/Français
+
+[English]
+----------
+
+A little history
+================
+
+Gloster Meteor
+==============
+
+Manufacturer                  :
+Type                          :
+Year                          :
+Powerplant                    :
+Wingspan                      :
+Length                        :
+Height                        :
+weight                        :
+Cruise speed                  :
+Range                         :
+Crew                          :
+
+Some useful keys:
+=================
+
+Thanks
+======
+
+===============
+BARANGER Emmanuel
+May,      04, 2010
+January,  18, 2020
+April,    29, 2024
+March,    19, 2025
+November, 19, 2025
+November, 20, 2025
+
+http://helijah.free.fr/flightgear/hangar.htm
+http://embaranger.free.fr
+embaranger@gmail.com
+
+[Français]
+----------
+
+Un peu d'histoire
+=================
+
+Gloster Meteor
+==============
+
+Constructeur                  :
+Type                          :
+Année                         :
+Moteur                        :
+Envergure                     :
+Longueur                      :
+Hauteur                       :
+Poids à vide                  :
+Vitesse de croisière          :
+Autonomie                     :
+Equipage                      :
+
+
+Quelques touches utiles :
+=========================
+
+Remerciements
+=============
+
+===============
+BARANGER Emmanuel
+04 Mai      2010
+18 Janvier  2020
+29 Avril    2024
+19 Mars     2025
+19 Novembre 2025
+20 Novembre 2025
+
+http://helijah.free.fr/flightgear/hangar.htm
+http://embaranger.free.fr
+embaranger@gmail.com

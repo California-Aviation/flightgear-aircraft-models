@@ -1,0 +1,48 @@
+<?xml version="1.0"?>
+<PropertyList>
+  <checklist>
+    <title>E.28/39 - Start and taxi</title>
+    <auto-tutorial type="bool">false</auto-tutorial>
+    <item><name>Brake / throttle</name><value>Check set / idle</value></item>
+    <item><name>Fuel and Payload</name><value>648 lb full; short flight</value></item>
+    <item><name>Canopy / controls</name><value>Closed (d) / free</value></item>
+    <item><name>Start W.1</name><value>s once; wait 10 s</value></item>
+    <item><name>Idle / gear</name><value>4000 rpm / 3 green</value></item>
+    <item><name>Gyros / altimeter</name><value>Check / set</value></item>
+    <item><name>Taxi</name><value>B off; b to brake</value></item>
+  </checklist>
+  <checklist>
+    <title>E.28/39 - Takeoff and climb</title>
+    <auto-tutorial type="bool">false</auto-tutorial>
+    <item><name>ASI reads mph</name><value>Outer scale x10</value></item>
+    <item><name>Flaps / trim</name><value>] once / neutral</value></item>
+    <item><name>Hold on brakes</name><value>Full; 16500 rpm</value></item>
+    <item><name>B off; rotate</name><value>85 mph; ease to +7 deg</value></item>
+    <item><name>Positive climb</name><value>g; check gear up</value></item>
+    <item><name>110 mph</name><value>[ up; check pitch</value></item>
+    <item><name>Climb</name><value>150 mph; trim</value></item>
+    <item><name>Fuel</name><value>Check often; stay local</value></item>
+  </checklist>
+  <checklist>
+    <title>E.28/39 - Descent and landing</title>
+    <auto-tutorial type="bool">false</auto-tutorial>
+    <item><name>Descent</name><value>Reduce power early</value></item>
+    <item><name>130 mph</name><value>G; check 3 green</value></item>
+    <item><name>120 mph</name><value>] once; retrim</value></item>
+    <item><name>On final</name><value>] twice more; full</value></item>
+    <item><name>Target</name><value>100 mph / 87 kt</value></item>
+    <item><name>Heavy, full flap</name><value>Try 12500 rpm; adjust</value></item>
+    <item><name>Flare</name><value>Idle; mains first</value></item>
+    <item><name>Rollout</name><value>Nose down gently; b</value></item>
+  </checklist>
+  <checklist>
+    <title>E.28/39 - Go-around / stop</title>
+    <auto-tutorial type="bool">false</auto-tutorial>
+    <item><name>Go around early</name><value>Full; allow spool-up</value></item>
+    <item><name>Hold 100 mph</name><value>Confirm climb; g</value></item>
+    <item><name>105-110 mph</name><value>[ in stages; retrim</value></item>
+    <item><name>After landing</name><value>Flaps up; taxi slowly</value></item>
+    <item><name>Parked</name><value>B set; idle</value></item>
+    <item><name>Stop W.1</name><value>} once; rpm falling</value></item>
+  </checklist>
+</PropertyList>

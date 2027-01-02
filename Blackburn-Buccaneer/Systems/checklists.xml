@@ -1,0 +1,93 @@
+<?xml version="1.0"?>
+<PropertyList>
+   <checklist>
+      <title>Start and taxi</title>
+      <auto-tutorial type="bool">false</auto-tutorial>
+      <item><name>Wings / canopy</name><value>Spread / F close</value></item>
+      <item><name>Parking brake / throttles</name><value>Set / idle</value></item>
+      <item><name>Start both Speys</name><value>s once; wait 10 s</value></item>
+      <item><name>LP / HP / jet pipe</name><value>57 / 58% / 300 C</value></item>
+      <item><name>Gyros / fuel full</name><value>Allow 35 s / 12.9 klb</value></item>
+      <item><name>Taxi</name><value>B release; idle to 10%; b brake</value></item>
+   </checklist>
+   <checklist>
+      <title>Runway takeoff</title>
+      <auto-tutorial type="bool">false</auto-tutorial>
+      <item><name>Full fuel, clean</name><value>43,500 lb; sea level</value></item>
+      <item><name>Flap / droop / tail</name><value>[ then ] : 15/10/10</value></item>
+      <item><name>Airbrake / blowing</name><value>In / zero psi</value></item>
+      <item><name>Both throttles / release B</name><value>100%; HP 100% (~7 s)</value></item>
+      <item><name>Roll: LP / HP / JPT</name><value>98 / 103% / 750 C</value></item>
+      <item><name>Rotate 145-150 KIAS</name><value>Ease to 6-8 deg; lift ~168</value></item>
+   </checklist>
+   <checklist>
+      <title>Blown takeoff</title>
+      <auto-tutorial type="bool">false</auto-tutorial>
+      <item><name>Full fuel / airbrake in</name><value>30/20/20; blow automatic</value></item>
+      <item><name>Both throttles / release B</name><value>100%; HP 100%; blow rising</value></item>
+      <item><name>Roll: LP / HP / JPT</name><value>98 / 102% / 740 C; 69 psi</value></item>
+      <item><name>Rotate 139 KIAS</name><value>6-8 deg up; lift ~142</value></item>
+      <item><name>Climbing / gear up</name><value>g; keep blow to 170 KIAS</value></item>
+      <item><name>170 then 195 KIAS</name><value>15/10/10 then clean; 8 deg up</value></item>
+   </checklist>
+   <checklist>
+      <title>Climb and cruise</title>
+      <auto-tutorial type="bool">false</auto-tutorial>
+      <item><name>Positive climb</name><value>g up; 8-10 deg nose up</value></item>
+      <item><name>190 KIAS</name><value>} then { to clean</value></item>
+      <item><name>Climb 230-240 KIAS</name><value>100%; 14-15 deg up</value></item>
+      <item><name>LP / HP / JPT</name><value>96 / 100% / 710 C</value></item>
+      <item><name>5,000 ft / 300 KIAS</name><value>~42%; 2 deg up; trim</value></item>
+      <item><name>LP / HP / JPT</name><value>72 / 74% / 315 C</value></item>
+   </checklist>
+   <checklist>
+      <title>Approach</title>
+      <auto-tutorial type="bool">false</auto-tutorial>
+      <item><name>Fuel / weight</name><value>4,100 lb / ~34,600 lb</value></item>
+      <item><name>190 KIAS / 30% power</name><value>G down; Ctrl-B full out</value></item>
+      <item><name>Flap / droop / tail</name><value>[ then ] for each step</value></item>
+      <item><name>190 to 180 KIAS</name><value>15/10/10 then 30/20/20</value></item>
+      <item><name>Second step</name><value>60%; check blow rising</value></item>
+      <item><name>170 KIAS / 3-4 deg up</name><value>45/25/25; trim for final</value></item>
+   </checklist>
+   <checklist>
+      <title>Blown landing</title>
+      <auto-tutorial type="bool">false</auto-tutorial>
+      <item><name>45/25/25 / full brake</name><value>132 KIAS; 35 psi both</value></item>
+      <item><name>Both throttles / pitch</name><value>60%; 2 deg up</value></item>
+      <item><name>LP / HP / JPT</name><value>80 / 83% / 445 C</value></item>
+      <item><name>On slope</name><value>~700 ft/min; 5 deg AoA</value></item>
+      <item><name>Flare at 25 ft</name><value>Idle; 4-5 deg up</value></item>
+      <item><name>Touchdown ~121 KIAS</name><value>Lower nose; b wheel brakes</value></item>
+   </checklist>
+   <checklist>
+      <title>Go-around</title>
+      <auto-tutorial type="bool">false</auto-tutorial>
+      <item><name>From blown final</name><value>100%; Ctrl-B brake in</value></item>
+      <item><name>Pitch / gear</name><value>8 deg up; g on climb</value></item>
+      <item><name>LP / HP / JPT rising</name><value>96 / 101% / 720 C</value></item>
+      <item><name>160 KIAS</name><value>Two } and { steps to 15/10/10</value></item>
+      <item><name>Blowing decays</name><value>Hold attitude; check climb</value></item>
+      <item><name>190 KIAS</name><value>} then { to clean; accelerate</value></item>
+   </checklist>
+   <checklist>
+      <title>Unblown final</title>
+      <auto-tutorial type="bool">false</auto-tutorial>
+      <item><name>No blow / low pressure</name><value>Go around; reconfigure</value></item>
+      <item><name>Two engines / 4,100 lb fuel</name><value>Blowing off; zero psi</value></item>
+      <item><name>45/25/25 / full brake</name><value>150 KIAS</value></item>
+      <item><name>Both throttles / pitch</name><value>69%; 1-2 deg up</value></item>
+      <item><name>LP / HP / JPT</name><value>84 / 87% / 505 C</value></item>
+      <item><name>Descent</name><value>~520 ft/min; trim to suit</value></item>
+   </checklist>
+   <checklist>
+      <title>After landing</title>
+      <auto-tutorial type="bool">false</auto-tutorial>
+      <item><name>Airbrake</name><value>Ctrl-B in from full</value></item>
+      <item><name>Droop / flap</name><value>} and { three times each</value></item>
+      <item><name>Blow pressure</name><value>Zero both sides</value></item>
+      <item><name>Park / both throttles</name><value>B set / idle</value></item>
+      <item><name>Cut both Speys</name><value>S; LP and HP to zero</value></item>
+      <item><name>Canopy / wing fold</name><value>f open / Buccaneer menu</value></item>
+   </checklist>
+</PropertyList>

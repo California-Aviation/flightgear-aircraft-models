@@ -874,20 +874,4 @@ Handley page Victor tanker K2        </description>
             </function>
         </axis>
     </aerodynamics>
-
-    <output name="JSBout.csv" type="CSV" rate="100">
-        <simulation> OFF </simulation>
-        <atmosphere> OFF </atmosphere>
-        <massprops> OFF </massprops>
-        <aerosurfaces> OFF </aerosurfaces>
-        <rates> OFF </rates>
-        <velocities> OFF </velocities>
-        <forces> OFF </forces>
-        <moments> OFF </moments>
-        <position> OFF </position>
-        <coefficients> OFF </coefficients>
-        <ground_reactions> OFF </ground_reactions>
-        <fcs> OFF </fcs>
-        <propulsion> OFF </propulsion>
-    </output>
 </fdm_config>

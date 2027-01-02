@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+
+<PropertyList   include="Systems/whittle-base.xml">
+
+  <sim>
+    <description>Gloster E.28/39 Whittle</description>
+    <author>Emmanuel BARANGER (3D/FDM)</author>
+
+    <aircraft-version>1.6</aircraft-version>
+    <status>alpha</status>
+    <minimum-fg-version>2020.3</minimum-fg-version>
+
+    <flight-model>yasim</flight-model>
+    <aero>Systems/whittle-yasim</aero>
+    <checklists include="Systems/checklists.xml"/>
+    <jet>
+      <count type="int">1</count>
+      <idle-rpm>4000</idle-rpm>
+      <max-rpm>16500</max-rpm>
+      <max-jpt-c>595</max-jpt-c>
+    </jet>
+
+    <rating>
+      <FDM      type="int"> 3 </FDM>
+      <systems  type="int"> 2 </systems>
+      <cockpit  type="int"> 2 </cockpit>
+      <model    type="int"> 4 </model>
+    </rating>
+
+    <previews>
+      <preview>
+        <type>exterior</type>
+        <splash type="bool">true</splash>
+        <path>Previews/whittle-0.png.png</path>
+      </preview>
+      <preview>
+        <type>interior</type>
+        <splash type="bool">true</splash>
+        <path>Previews/whittle-1.png</path>
+      </preview>
+      <preview>
+        <type>exterior</type>
+        <splash type="bool">true</splash>
+        <path>Previews/whittle-2.png</path>
+      </preview>
+      <preview>
+        <type>exterior</type>
+        <splash type="bool">true</splash>
+        <path>Previews/whittle-3.png</path>
+      </preview>
+      <preview>
+        <type>exterior</type>
+        <splash type="bool">true</splash>
+        <path>Previews/whittle-4.png</path>
+      </preview>
+      <preview>
+        <type>exterior</type>
+        <splash type="bool">true</splash>
+        <path>Previews/whittle-5.png</path>
+      </preview>
+    </previews>
+
+    <tags>
+      <tag>gloster</tag>
+      <tag>experimental</tag>
+      <tag>prototype</tag>
+      <tag>1940s</tag>
+      <tag>retractable-gear</tag>
+      <tag>jet</tag>
+      <tag>single-engine</tag>
+      <tag>compositor</tag>
+      <tag>HDR</tag>
+    </tags>
+
+  </sim>
+
+</PropertyList>

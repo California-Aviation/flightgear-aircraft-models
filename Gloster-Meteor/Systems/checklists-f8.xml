@@ -1,0 +1,49 @@
+<?xml version="1.0"?>
+<PropertyList>
+  <checklist>
+    <title>F.8 - Start and taxi</title>
+    <auto-tutorial type="bool">false</auto-tutorial>
+    <item><name>Brake / levers</name><value>Check set / both idle</value></item>
+    <item><name>Fuel, full internal</name><value>325 imp gal / 2600 lb</value></item>
+    <item><name>Canopy / controls</name><value>Closed (d) / free</value></item>
+    <item><name>Derwent 8s</name><value>s once; wait 20 s</value></item>
+    <item><name>Left then right</name><value>3000 rpm at idle</value></item>
+    <item><name>Gear / gyros</name><value>3 green / spun up</value></item>
+    <item><name>Taxi</name><value>B off; b to brake</value></item>
+  </checklist>
+  <checklist>
+    <title>F.8 - Takeoff and climb</title>
+    <auto-tutorial type="bool">false</auto-tutorial>
+    <item><name>ASI in knots</name><value>Trim neutral</value></item>
+    <item><name>Flaps / dive brakes</name><value>Up / in</value></item>
+    <item><name>Brake check</name><value>Both 12000 rpm</value></item>
+    <item><name>B off; full</name><value>14700 rpm / JPT &lt;680 C</value></item>
+    <item><name>From 80 kt</name><value>Ease nose up to 9 deg</value></item>
+    <item><name>Positive climb</name><value>g before 175 kt</value></item>
+    <item><name>Climb clean</name><value>Build to 285 kt</value></item>
+    <item><name>Full power</name><value>15 min; max M 0.82</value></item>
+  </checklist>
+  <checklist>
+    <title>F.8 - Descent and landing</title>
+    <auto-tutorial type="bool">false</auto-tutorial>
+    <item><name>Go-around fuel</name><value>Keep 40 imp gal / 320 lb</value></item>
+    <item><name>Reduce power</name><value>Ctrl+B as needed</value></item>
+    <item><name>Below 165 kt</name><value>G; check 3 green</value></item>
+    <item><name>Below 150 kt</name><value>] in stages to full</value></item>
+    <item><name>Last turn</name><value>130-140 kt; brakes in</value></item>
+    <item><name>Final</name><value>120 kt; retrim</value></item>
+    <item><name>Threshold, light</name><value>110 kt; ease to idle</value></item>
+    <item><name>Rollout</name><value>Mains first; b to brake</value></item>
+  </checklist>
+  <checklist>
+    <title>F.8 - Go-around / shutdown</title>
+    <auto-tutorial type="bool">false</auto-tutorial>
+    <item><name>Go-around</name><value>Dive brakes in</value></item>
+    <item><name>Both levers full</name><value>Allow for spool-up</value></item>
+    <item><name>Positive climb</name><value>g; [ in stages</value></item>
+    <item><name>155 kt</name><value>Climb away clean</value></item>
+    <item><name>After landing</name><value>Flaps up; taxi slowly</value></item>
+    <item><name>Parked</name><value>B set; idle 3000 rpm</value></item>
+    <item><name>Stop both</name><value>} once; rpm falling</value></item>
+  </checklist>
+</PropertyList>

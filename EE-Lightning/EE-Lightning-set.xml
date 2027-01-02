@@ -3,14 +3,16 @@
    <sim>
       <description>English Electric / BAC Lightning F.6</description>
       <long-description>The late Lightning, with two vertically staggered Avons, a nose shock cone, cranked swept wings and a deep ventral tank. Historical flying model with provisional handling.</long-description>
-      <aircraft-version>0.2.0</aircraft-version>
+      <aircraft-version>0.3.0</aircraft-version>
       <minimum-fg-version>2020.3</minimum-fg-version>
       <status>early development</status>
       <tags><tag>jet</tag></tags>
       <flight-model>yasim</flight-model>
       <aero>EE-Lightning-yasim</aero>
-      <model><path>Aircraft/EE-Lightning/Models/airframe.xml</path></model>
+      <model><path>Aircraft/EE-Lightning/Models/airframe.xml</path><material><instruments><factor type="double">0.55</factor></instruments></material></model>
       <sound><path>Aircraft/EE-Lightning/Sounds/engine.xml</path></sound>
+      <systems><path>Aircraft/EE-Lightning/Systems/flight-instruments.xml</path><property-rule n="100"><name>Gyro inverter</name><path>Aircraft/EE-Lightning/Systems/gyro-inverter.xml</path></property-rule></systems>
+      <previews><preview><type>cockpit</type><path>Previews/panel.jpg</path></preview></previews>
        <flaps><setting n="0">0</setting><setting n="1">0.5</setting><setting n="2">1</setting></flaps>
        <view n="0">
          <internal type="bool">true</internal>
@@ -21,11 +23,24 @@
             <y-offset-m type="double">1.41</y-offset-m>
             <z-offset-m type="double">4.15</z-offset-m>
             <ground-level-nearplane-m type="double">0.05</ground-level-nearplane-m>
-            <default-field-of-view-deg type="double">75</default-field-of-view-deg>
-            <pitch-offset-deg type="double">-12</pitch-offset-deg>
+            <default-field-of-view-deg type="double">78</default-field-of-view-deg>
+            <pitch-offset-deg type="double">-15</pitch-offset-deg>
          </config>
       </view>
-       
+       <view n="100">
+         <name>Instrument Panel View</name><type>lookfrom</type><enabled type="bool">true</enabled>
+         <internal type="bool">true</internal>
+         <config>
+            <from-model type="bool">true</from-model>
+            <from-model-idx type="int">0</from-model-idx>
+            <x-offset-m type="double">0</x-offset-m>
+            <y-offset-m type="double">1.41</y-offset-m>
+            <z-offset-m type="double">4.15</z-offset-m>
+            <ground-level-nearplane-m type="double">0.05</ground-level-nearplane-m>
+            <default-field-of-view-deg type="double">51</default-field-of-view-deg>
+            <pitch-offset-deg type="double">-31</pitch-offset-deg>
+         </config>
+      </view>
        <view n="1"><config><target-z-offset-m type="double">8.42</target-z-offset-m></config></view>
       <view n="2"><config><target-z-offset-m type="double">8.42</target-z-offset-m></config></view>
       <view n="5"><config><target-z-offset-m type="double">8.42</target-z-offset-m></config></view>
@@ -40,6 +55,8 @@
    </sim>
    <consumables><fuel><tank n="0"><name>Ventral</name></tank><tank n="1"><name>Port wing</name></tank><tank n="2"><name>Starboard wing</name></tank></fuel></consumables>
    <controls>
+      <engines><engine n="0"><master-bat type="bool">true</master-bat></engine></engines>
+      <circuit-breakers><turn-coordinator type="bool">true</turn-coordinator></circuit-breakers>
       <flight>
          <elevator-trim type="double">-0.14</elevator-trim>
          <aileron-trim type="double">0</aileron-trim>

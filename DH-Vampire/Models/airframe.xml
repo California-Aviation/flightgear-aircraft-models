@@ -61,4 +61,5 @@
    <animation><type>rotate</type><object-name>Outer main door 2</object-name><property>gear/gear[2]/position-norm</property><interpolation><entry><ind>0</ind><dep>0</dep></entry><entry><ind>0.1</ind><dep>88</dep></entry><entry><ind>1</ind><dep>88</dep></entry></interpolation><center><x-m>3.83940</x-m><y-m>2.96000</y-m><z-m>0.00945</z-m></center><axis><x>0.60337</x><y>0.0</y><z>0.05116</z></axis></animation>
    <animation><type>rotate</type><object-name>Gear 2</object-name><property>gear/gear[2]/position-norm</property><interpolation><entry><ind>0</ind><dep>80</dep></entry><entry><ind>0.18</ind><dep>80</dep></entry><entry><ind>0.91</ind><dep>0</dep></entry><entry><ind>1</ind><dep>0</dep></entry></interpolation><center><x-m>4.13000</x-m><y-m>1.77000</y-m><z-m>0.04000</z-m></center><axis><x>1</x><y>0</y><z>0</z></axis></animation>
    <animation><type>select</type><object-name>Gear 2</object-name><condition><greater-than><property>gear/gear[2]/position-norm</property><value>0.14</value></greater-than></condition></animation>
+   <model><path>jet-exhaust.xml</path></model>
 </PropertyList>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+
+<PropertyList>
+
+  <fx>
+
+    <!-- Engine 1 -->
+    <engine>
+      <name>turbine0</name>
+      <path>running.wav</path>
+      <mode>looped</mode>
+      <condition>
+        <property>velocities/true-airspeed-kt</property>
+      </condition>
+      <volume>
+        <property>velocities/true-airspeed-kt</property>
+        <factor>0.00167</factor>
+        <min>0.05</min>
+      </volume>
+      <reference-dist>100</reference-dist>
+      <max-dist>3000</max-dist>
+    </engine>
+
+    <engine>
+      <name>whine0</name>
+      <path>whine.wav</path>
+      <mode>looped</mode>
+      <condition>
+        <property>velocities/true-airspeed-kt</property>
+      </condition>
+      <volume>
+        <property>velocities/true-airspeed-kt</property>
+        <factor>0.00167</factor>
+        <min>0.05</min>
+      </volume>
+      <reference-dist>100</reference-dist>
+      <max-dist>3000</max-dist>
+    </engine>
+
+    <!-- Engine 2 -->
+    <engine>
+      <name>turbine1</name>
+      <path>running.wav</path>
+      <mode>looped</mode>
+      <condition>
+        <property>velocities/true-airspeed-kt</property>
+      </condition>
+      <volume>
+        <property>velocities/true-airspeed-kt</property>
+        <factor>0.00167</factor>
+        <min>0.05</min>
+      </volume>
+      <reference-dist>100</reference-dist>
+      <max-dist>3000</max-dist>
+    </engine>
+
+    <engine>
+      <name>whine1</name>
+      <path>whine.wav</path>
+      <mode>looped</mode>
+      <condition>
+        <property>velocities/true-airspeed-kt</property>
+      </condition>
+      <volume>
+        <property>velocities/true-airspeed-kt</property>
+        <factor>0.00167</factor>
+        <min>0.05</min>
+      </volume>
+      <reference-dist>100</reference-dist>
+      <max-dist>3000</max-dist>
+    </engine>
+
+  </fx>
+
+</PropertyList>

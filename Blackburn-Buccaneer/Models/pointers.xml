@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<PropertyList>
+   <path>pointers.ac</path>
+   <animation>
+      <type>rotate</type><object-name>Mach</object-name>
+      <property>velocities/mach</property><factor>270</factor>
+      <offset-deg>-135</offset-deg><min-deg>-135</min-deg><max-deg>135</max-deg>
+      <center><x-m>3.395</x-m><y-m>-0.179</y-m><z-m>0.781</z-m></center>
+      <axis><x>-1</x><y>0</y><z>0</z></axis>
+   </animation>
+   <animation>
+      <type>rotate</type><object-name>Turn</object-name>
+      <property>instrumentation/turn-indicator/indicated-turn-rate</property><factor>45</factor>
+      <offset-deg>0</offset-deg><min-deg>-135</min-deg><max-deg>135</max-deg>
+      <center><x-m>3.395</x-m><y-m>-0.086</y-m><z-m>0.789</z-m></center>
+      <axis><x>-1</x><y>0</y><z>0</z></axis>
+   </animation>
+   <animation>
+      <type>rotate</type><object-name>Airbrake</object-name>
+      <property>surface-positions/speedbrake-pos-norm</property><factor>270</factor>
+      <offset-deg>-135</offset-deg><min-deg>-135</min-deg><max-deg>135</max-deg>
+      <center><x-m>3.395</x-m><y-m>0.211</y-m><z-m>0.716</z-m></center>
+      <axis><x>-1</x><y>0</y><z>0</z></axis>
+   </animation>
+   <animation>
+      <type>rotate</type><object-name>Main fuel</object-name>
+      <property>consumables/fuel/total-fuel-lbs</property><factor>0.0192857143</factor>
+      <offset-deg>-135</offset-deg><min-deg>-135</min-deg><max-deg>135</max-deg>
+      <center><x-m>3.395</x-m><y-m>0.283</y-m><z-m>0.716</z-m></center>
+      <axis><x>-1</x><y>0</y><z>0</z></axis>
+   </animation>
+</PropertyList>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+
+<PropertyList>
+
+  <model>
+    <path>flame.xml</path>
+    <condition>
+      <!-- <not><property>/controls/engines/engine[0]/cutoff</property></not> -->
+      <not><property>sim/multiplay/generic/bool[0]</property></not>
+    </condition>
+    <offsets>
+      <x-m>  3.670 </x-m>
+      <y-m>  0.000 </y-m>
+      <z-m> -0.215 </z-m>
+    </offsets>
+    <overlay>
+      <animation n="100">
+        <type>scale</type>
+        <property>constants/zero</property>
+        <x-offset> 0.8 </x-offset>
+        <y-offset> 0.5 </y-offset>
+        <z-offset> 0.5 </z-offset>
+      </animation>
+    </overlay>
+  </model>
+
+</PropertyList>
+

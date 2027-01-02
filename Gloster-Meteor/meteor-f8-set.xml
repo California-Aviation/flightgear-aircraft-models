@@ -1,0 +1,41 @@
+<?xml version="1.0"?>
+<PropertyList include="Systems/gloster-meteor-base.xml">
+  <sim>
+    <description>Gloster Meteor F.8</description>
+    <variant-of>gloster-meteor</variant-of>
+    <author>Emmanuel BARANGER (original Meteor); local F.8 conversion</author>
+    <aircraft-version>0.1</aircraft-version>
+    <status>alpha</status>
+    <minimum-fg-version>2020.3</minimum-fg-version>
+    <flight-model>yasim</flight-model>
+    <aero>Systems/meteor-f8-yasim</aero>
+    <checklists include="Systems/checklists-f8.xml"/>
+    <help include="Systems/help-f8.xml"/>
+    <jet>
+      <count type="int">2</count>
+      <idle-rpm>3000</idle-rpm>
+      <max-rpm>14700</max-rpm>
+      <max-jpt-c>650</max-jpt-c>
+    </jet>
+    <model>
+      <path>Aircraft/Gloster-Meteor/Models/meteor-f8.xml</path>
+      <livery><name type="string">RAF - VZ413</name></livery>
+    </model>
+    <view n="0"><config><z-offset-m archive="y">-4.562</z-offset-m></config></view>
+    <previews>
+      <preview>
+        <type>exterior</type>
+        <splash type="bool">true</splash>
+        <path>Previews/meteor-f8.jpg</path>
+      </preview>
+    </previews>
+    <tags>
+      <tag>gloster</tag><tag>fighter</tag><tag>1950s</tag><tag>jet</tag>
+      <tag>twin-engine</tag><tag>retractable-gear</tag>
+    </tags>
+  </sim>
+  <consumables><fuel>
+    <tank n="0"><level-lbs archive="y">1300</level-lbs></tank>
+    <tank n="1"><level-lbs archive="y">1300</level-lbs></tank>
+  </fuel></consumables>
+</PropertyList>

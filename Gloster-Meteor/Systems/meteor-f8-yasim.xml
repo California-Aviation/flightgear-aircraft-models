@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+
+<!-- Gloster Meteor      : BARANGER Emmanuel (   2010)
+                 Updated : BARANGER Emmanuel (   2012)
+                 Updated : BARANGER Emmanuel (   2015)
+                 Updated : BARANGER Emmanuel (   2020)
+                 Updated : BARANGER Emmanuel (04/2024)
+                 Updated : BARANGER Emmanuel (03/2025)
+
+     Sources             : http://en.wikipedia.org/wiki/Gloster_Meteor
+
+     F.8, clean with full internal fuel. 10684 lb empty plus an estimated
+     1006 lb equipment and service load. See README.md for test conditions.
+-->
+<airplane mass="11690" version="2018.1" mtow-lbs="15700">
+
+  <approach speed="115" aoa="6" fuel="0.4">
+    <control-setting axis="/controls/engines/engine[0]/throttle-lever" value="0.18"/>
+    <control-setting axis="/controls/engines/engine[1]/throttle-lever" value="0.18"/>
+    <control-setting axis="/controls/flight/flaps"               value="1"/>
+    <control-setting axis="/controls/gear/gear-down"             value="1"/>
+    <solve-weight    idx="0"                                     weight="170"/>
+  </approach>
+
+  <cruise speed="521" alt="10000" fuel="0.5">
+    <control-setting axis="/controls/engines/engine[0]/throttle-lever" value="1"/>
+    <control-setting axis="/controls/engines/engine[1]/throttle-lever" value="1"/>
+    <control-setting axis="/controls/flight/flaps"               value="0"/>
+    <control-setting axis="/controls/gear/gear-down"             value="0"/>
+    <solve-weight    idx="0"                                     weight="170"/>
+  </cruise>
+
+  <cockpit x="4.490" y="0.0" z="0.492"/>
+
+  <!-- Fuselage -->
+  <fuselage ax=" 7.034" ay=" 0.000" az="-0.446" bx=" 6.935" by=" 0.000" bz="-0.446" width="0.341" taper="0.20" midpoint="1"/>
+  <fuselage ax=" 6.935" ay=" 0.000" az="-0.446" bx=" 6.769" by=" 0.000" bz="-0.442" width="0.509" taper="0.68" midpoint="1"/>
+  <fuselage ax=" 6.769" ay=" 0.000" az="-0.442" bx=" 6.455" by=" 0.000" bz="-0.421" width="0.741" taper="0.68" midpoint="1"/>
+  <fuselage ax=" 6.455" ay=" 0.000" az="-0.421" bx=" 6.005" by=" 0.000" bz="-0.385" width="0.952" taper="0.78" midpoint="1"/>
+  <fuselage ax=" 6.005" ay=" 0.000" az="-0.385" bx=" 5.452" by=" 0.000" bz="-0.340" width="1.100" taper="0.87" midpoint="1"/>
+  <fuselage ax=" 5.452" ay=" 0.000" az="-0.340" bx=" 4.156" by=" 0.000" bz="-0.340" width="1.258" taper="0.87" midpoint="1"/>
+  <fuselage ax=" 4.156" ay=" 0.000" az="-0.340" bx="-0.012" by=" 0.000" bz="-0.207" width="1.258" taper="1.00" midpoint="1"/>
+  <fuselage ax="-0.012" ay=" 0.000" az="-0.207" bx="-1.713" by=" 0.000" bz="-0.056" width="1.258" taper="0.80" midpoint="0"/>
+  <fuselage ax="-1.713" ay=" 0.000" az="-0.056" bx="-3.926" by=" 0.000" bz=" 0.061" width="1.006" taper="0.70" midpoint="0"/>
+  <fuselage ax="-3.926" ay=" 0.000" az=" 0.061" bx="-4.807" by=" 0.000" bz=" 0.130" width="0.704" taper="0.60" midpoint="0"/>
+  <fuselage ax="-4.807" ay=" 0.000" az=" 0.130" bx="-5.124" by=" 0.000" bz=" 0.183" width="0.422" taper="0.50" midpoint="0"/>
+  <fuselage ax="-5.124" ay=" 0.000" az=" 0.183" bx="-5.287" by=" 0.000" bz=" 0.230" width="0.211" taper="0.30" midpoint="0"/>
+
+  <!-- Cockpit -->
+  <fuselage ax=" 5.483" ay=" 0.000" az=" 0.145" bx=" 4.866" by=" 0.000" bz=" 0.252" width="0.711" taper="0.20" midpoint="1"/>
+  <fuselage ax=" 4.866" ay=" 0.000" az=" 0.252" bx=" 4.471" by=" 0.000" bz=" 0.323" width="0.711" taper="1.00" midpoint="1"/>
+  <fuselage ax=" 4.471" ay=" 0.000" az=" 0.323" bx=" 3.888" by=" 0.000" bz=" 0.190" width="0.711" taper="1.00" midpoint="1"/>
+  <fuselage ax=" 3.888" ay=" 0.000" az=" 0.190" bx=" 3.233" by=" 0.000" bz=" 0.246" width="0.711" taper="0.20" midpoint="0"/>
+
+
+  <!-- Long nacelles, early small inlets. Left engine -->
+  <fuselage ax=" 3.734" ay=" 2.356" az="-0.654" bx=" 3.307" by=" 2.356" bz="-0.654" width="1.076" taper="0.75" midpoint="1"/>
+  <fuselage ax=" 3.307" ay=" 2.356" az="-0.654" bx=" 2.356" by=" 2.356" bz="-0.654" width="1.148" taper="0.94" midpoint="1"/>
+  <fuselage ax=" 2.356" ay=" 2.356" az="-0.654" bx=" 1.860" by=" 2.356" bz="-0.654" width="1.180" taper="0.97" midpoint="1"/>
+  <fuselage ax=" 1.860" ay=" 2.356" az="-0.654" bx=" 1.133" by=" 2.356" bz="-0.654" width="1.180" taper="0.94" midpoint="0"/>
+  <fuselage ax=" 1.133" ay=" 2.356" az="-0.654" bx="-0.495" by=" 2.356" bz="-0.654" width="1.110" taper="0.66" midpoint="0"/>
+  <fuselage ax="-0.495" ay=" 2.356" az="-0.654" bx="-1.254" by=" 2.356" bz="-0.654" width="0.735" taper="0.69" midpoint="0"/>
+  <fuselage ax="-1.254" ay=" 2.356" az="-0.654" bx="-1.508" by=" 2.356" bz="-0.654" width="0.510" taper="0.89" midpoint="0"/>
+
+  <!-- Right engine -->
+  <fuselage ax=" 3.734" ay="-2.356" az="-0.654" bx=" 3.307" by="-2.356" bz="-0.654" width="1.076" taper="0.75" midpoint="1"/>
+  <fuselage ax=" 3.307" ay="-2.356" az="-0.654" bx=" 2.356" by="-2.356" bz="-0.654" width="1.148" taper="0.94" midpoint="1"/>
+  <fuselage ax=" 2.356" ay="-2.356" az="-0.654" bx=" 1.860" by="-2.356" bz="-0.654" width="1.180" taper="0.97" midpoint="1"/>
+  <fuselage ax=" 1.860" ay="-2.356" az="-0.654" bx=" 1.133" by="-2.356" bz="-0.654" width="1.180" taper="0.94" midpoint="0"/>
+  <fuselage ax=" 1.133" ay="-2.356" az="-0.654" bx="-0.495" by="-2.356" bz="-0.654" width="1.110" taper="0.66" midpoint="0"/>
+  <fuselage ax="-0.495" ay="-2.356" az="-0.654" bx="-1.254" by="-2.356" bz="-0.654" width="0.735" taper="0.69" midpoint="0"/>
+  <fuselage ax="-1.254" ay="-2.356" az="-0.654" bx="-1.508" by="-2.356" bz="-0.654" width="0.510" taper="0.89" midpoint="0"/>
+
+  <wing x="1.182" y="0" z="-0.662"
+        chord  = "3.751"
+        length = "2.344"
+        taper  = "0.84"
+        sweep  = "0"
+        camber = "0.005">
+        <stall     aoa="11" width="3"    peak="1.3"/>
+        <flap0   start="0.24" end="0.82" lift="1.46" drag="1.5"/>
+        <spoiler start="0.38" end="0.70" lift="0.70" drag="10"/>
+
+        <control-input  control="SPOILER" axis="/controls/flight/speedbrake"/>
+        <control-input  control="FLAP0"   axis="/controls/flight/flaps"/>
+
+        <control-output control="SPOILER" prop="/surface-positions/speedbrake-pos-norm"/>
+        <control-output control="FLAP0"   prop="/surface-positions/flap-pos-norm"/>
+
+        <control-speed  control="FLAP0"   transition-time="3"/>
+        <control-speed  control="SPOILER" transition-time="3"/>
+  </wing>
+
+  <wing append   = "1"
+        length   = "3.348"
+        taper    = "0.56"
+        sweep    = "-5"
+        dihedral = "5"
+        camber   = "0.005">
+        <stall     aoa="12" width="3"    peak="1.3"/>
+        <!-- YASim applies each flap channel to the entire assembled wing. -->
+        <flap1   start="0.32" end="0.97" lift="1.35" drag="1.2"/>
+
+        <control-input  control="FLAP1" axis="/controls/flight/aileron"      split="true" square="true"/>
+        <control-input  control="FLAP1" axis="/controls/flight/aileron-trim" split="true"/>
+
+        <control-output control="FLAP1" prop="/surface-positions/left-aileron-pos-norm"  side="left"/>
+        <control-output control="FLAP1" prop="/surface-positions/right-aileron-pos-norm" side="right"/>
+  </wing>
+
+  <hstab x="-5.384" y="0" z="1.112"
+         chord  = "1.706"
+         length = "2.34"
+         taper  = "0.60"
+         sweep  = "2">
+         <stall   aoa="18" width="1" peak="1.5"/>
+         <flap0 start="0.18" end="1" lift="2.5" drag="1.2"/>
+
+         <control-input  control="FLAP0" axis="/controls/flight/elevator" square="false"/>
+         <control-input  control="FLAP0" axis="/controls/flight/elevator-trim"/>
+
+         <control-output control="FLAP0" prop="/surface-positions/elevator-pos-norm"/>
+  </hstab>
+
+  <vstab x="-5.042" y="0" z="-0.06"
+        chord  = "2.50"
+        length = "2.10"
+        taper  = "0.53"
+        sweep  = "20">
+        <stall   aoa="16" width="1" peak="1.5"/>
+        <flap0 start="0"    end="1" lift="1.2" drag="1.2"/>
+
+        <control-input  control="FLAP0" axis="/controls/flight/rudder"      invert="true"/>
+        <control-input  control="FLAP0" axis="/controls/flight/rudder-trim" invert="true"/>
+
+        <control-output control="FLAP0" prop="/surface-positions/rudder-pos-norm"/>
+  </vstab>
+
+  <!-- Engines   source            : http://en.wikipedia.org/wiki/Rolls-Royce_Derwent
+
+                 name              : Rolls-Royce Derwent 8
+                 type              : Turbojet
+                 rating            : 3500 lbf at 14700 rpm
+  -->
+  <jet x="1.74" y="2.356" z="-0.59"
+       n1-idle = "30"
+       n1-max  = "90"
+       n2-idle = "35"
+       n2-max  = "95"
+       egt     = "850"
+       tsfc    = "1.05"
+       mass    = "1250"
+       thrust  = "3500">
+       <actionpt x="-1.508" y="2.356" z="-0.654"/>
+       <control-input control="THROTTLE" axis="/controls/engines/engine[0]/throttle-lever"/>
+  </jet>
+
+  <jet x="1.74" y="-2.356" z="-0.59"
+       n1-idle = "30"
+       n1-max  = "90"
+       n2-idle = "35"
+       n2-max  = "95"
+       egt     = "850"
+       tsfc    = "1.05"
+       mass    = "1250"
+       thrust  = "3500">
+       <actionpt x="-1.508" y="-2.356" z="-0.654"/>
+       <control-input control="THROTTLE" axis="/controls/engines/engine[1]/throttle-lever"/>
+  </jet>
+
+  <!-- nose -->
+  <gear x="6.339" y="0" z="-1.971"
+        compression = "0.30"
+        spring      = "4"
+        stiction    = "1">
+        <control-input  control="STEER"  axis="/controls/flight/rudder" src0="-1.0" src1="1.0" dst0="-0.8" dst1="0.8"/>
+        <control-input  control="EXTEND" axis="/controls/gear/gear-down"/>
+
+        <control-output control="EXTEND" prop="/gear/gear[0]/position-norm"/>
+
+        <control-speed  control="EXTEND" transition-time="9"/>
+  </gear>
+
+  <!-- left main -->
+  <gear x="1.639" y="1.587" z="-1.962"
+        compression = "0.30"
+        spring      = "4"
+        stiction    = "1">
+        <control-input  control="BRAKE"  axis="/controls/gear/brake-left"/>
+        <control-input  control="BRAKE"  axis="/controls/gear/brake-parking"/>
+        <control-input  control="EXTEND" axis="/controls/gear/gear-down"/>
+
+        <control-output control="EXTEND" prop="/gear/gear[1]/position-norm"/>
+
+        <control-speed  control="EXTEND" transition-time="9"/>
+  </gear>
+
+  <!-- right main -->
+  <gear x="1.639" y="-1.587" z="-1.962"
+        compression = "0.30"
+        spring      = "4"
+        stiction    = "1">
+        <control-input  control="BRAKE"  axis="/controls/gear/brake-right"/>
+        <control-input  control="BRAKE"  axis="/controls/gear/brake-parking"/>
+        <control-input  control="EXTEND" axis="/controls/gear/gear-down"/>
+
+        <control-output control="EXTEND" prop="/gear/gear[2]/position-norm"/>
+
+        <control-speed  control="EXTEND" transition-time="9"/>
+  </gear>
+
+  <weight x="4.295" y="0" z="0.094" mass-prop="/yasim/gloster-meteor/pilot-lb"/>
+
+  <!-- 325 imperial gallons at 8 lb/gal. Estimated compartment centres. -->
+  <tank x="2.65" y="0" z="-0.30" jet="true" capacity="1300"/>
+  <tank x="1.35" y="0" z="-0.30" jet="true" capacity="1300"/>
+
+  <!-- Forward equipment distribution within the fixed mass. -->
+  <ballast x="5.90" y="0.000" z="-0.620" mass="2490"/>
+
+</airplane>

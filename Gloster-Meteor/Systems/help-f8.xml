@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<PropertyList include="help.xml">
+  <title>Gloster Meteor F.8</title>
+  <line n="1">ASI: knots. See Help - Aircraft Checklists.</line>
+  <line n="2">Fuel: imperial gallons. Keep 40 gal for a go-around.</line>
+</PropertyList>

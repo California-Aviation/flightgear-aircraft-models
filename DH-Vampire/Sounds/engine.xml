@@ -7,5 +7,25 @@
          <volume><property>engines/engine[0]/n1</property><factor>0.004</factor><min>.10</min><max>.40</max></volume>
          <pitch><property>engines/engine[0]/n1</property><factor>0.009</factor><min>.40</min><max>1.25</max></pitch>
       </engine>
+      <!-- Begin dev/jet_sound.py -->
+      <engine>
+         <name>Starter 1</name><mode>looped</mode><path>Sounds/starter_loop.wav</path>
+         <condition><and><greater-than><property>sim/vampire/rpm</property><value>31.0</value></greater-than><not><property>sim/vampire/ready</property></not></and></condition>
+         <volume><property>sim/vampire/rpm</property><factor>7.74194e-05</factor><offset>0.1</offset></volume>
+         <pitch><property>sim/vampire/rpm</property><factor>0.000241935</factor><offset>0.43</offset></pitch>
+      </engine>
+      <engine>
+         <name>Compressor 1</name><mode>looped</mode><path>Sounds/turbojet_fan.wav</path>
+         <condition><and><greater-than><property>sim/vampire/rpm</property><value>100.0</value></greater-than></and></condition>
+         <volume><property>sim/vampire/rpm</property><factor>1.8e-05</factor><offset>0.025</offset></volume>
+         <pitch><property>sim/vampire/rpm</property><factor>8.91038e-05</factor><offset>0.331549</offset></pitch>
+      </engine>
+      <engine>
+         <name>Jet exhaust 1</name><mode>looped</mode><path>Sounds/exhaust_loop.wav</path>
+         <condition><and><property>engines/engine[0]/running</property><not><property>engines/engine[0]/out-of-fuel</property></not><greater-than><property>controls/engines/engine[0]/vampire-throttle</property><value>0.12</value></greater-than></and></condition>
+         <volume><property>controls/engines/engine[0]/vampire-throttle</property><factor>0.125</factor><offset>-0.015</offset></volume>
+         <pitch><property>controls/engines/engine[0]/vampire-throttle</property><factor>0.372993</factor><offset>0.549128</offset></pitch>
+      </engine>
+      <!-- End dev/jet_sound.py -->
    </fx>
 </PropertyList>

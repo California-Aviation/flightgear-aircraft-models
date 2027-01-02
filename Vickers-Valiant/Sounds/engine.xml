@@ -25,5 +25,79 @@
          <volume><property>engines/engine[3]/n1</property><factor>0.004</factor><min>.10</min><max>.40</max></volume>
          <pitch><property>engines/engine[3]/n1</property><factor>0.009</factor><min>.40</min><max>1.25</max></pitch>
       </engine>
+      <!-- Begin dev/jet_sound.py -->
+      <engine>
+         <name>Starter 1</name><mode>looped</mode><path>Sounds/starter_loop.wav</path>
+         <condition><and><greater-than><property>sim/valiant/engine[0]/rpm</property><value>44.0</value></greater-than><not><property>sim/valiant/engine[0]/running</property></not></and></condition>
+         <volume><property>sim/valiant/engine[0]/rpm</property><factor>2.72727e-05</factor><offset>0.1</offset></volume>
+         <pitch><property>sim/valiant/engine[0]/rpm</property><factor>0.000170455</factor><offset>0.43</offset></pitch>
+      </engine>
+      <engine>
+         <name>Compressor 1</name><mode>looped</mode><path>Sounds/turbojet_fan.wav</path>
+         <condition><and><greater-than><property>sim/valiant/engine[0]/rpm</property><value>82.0</value></greater-than></and></condition>
+         <volume><property>sim/valiant/engine[0]/rpm</property><factor>1.09756e-05</factor><offset>0.025</offset></volume>
+         <pitch><property>sim/valiant/engine[0]/rpm</property><factor>0.000100989</factor><offset>0.308133</offset></pitch>
+      </engine>
+      <engine>
+         <name>Jet exhaust 1</name><mode>looped</mode><path>Sounds/exhaust_loop.wav</path>
+         <condition><and><property>engines/engine[0]/running</property><not><property>engines/engine[0]/out-of-fuel</property></not><greater-than><property>controls/engines/engine[0]/avon-throttle</property><value>0.12</value></greater-than></and></condition>
+         <volume><property>controls/engines/engine[0]/avon-throttle</property><factor>0.0625</factor><offset>-0.0075</offset></volume>
+         <pitch><property>controls/engines/engine[0]/avon-throttle</property><factor>0.34665</factor><offset>0.510345</offset></pitch>
+      </engine>
+      <engine>
+         <name>Starter 2</name><mode>looped</mode><path>Sounds/starter_loop.wav</path>
+         <condition><and><greater-than><property>sim/valiant/engine[1]/rpm</property><value>44.0</value></greater-than><not><property>sim/valiant/engine[1]/running</property></not></and></condition>
+         <volume><property>sim/valiant/engine[1]/rpm</property><factor>2.72727e-05</factor><offset>0.1</offset></volume>
+         <pitch><property>sim/valiant/engine[1]/rpm</property><factor>0.000170455</factor><offset>0.43</offset></pitch>
+      </engine>
+      <engine>
+         <name>Compressor 2</name><mode>looped</mode><path>Sounds/turbojet_fan.wav</path>
+         <condition><and><greater-than><property>sim/valiant/engine[1]/rpm</property><value>82.0</value></greater-than></and></condition>
+         <volume><property>sim/valiant/engine[1]/rpm</property><factor>1.09756e-05</factor><offset>0.025</offset></volume>
+         <pitch><property>sim/valiant/engine[1]/rpm</property><factor>0.0001012</factor><offset>0.308779</offset></pitch>
+      </engine>
+      <engine>
+         <name>Jet exhaust 2</name><mode>looped</mode><path>Sounds/exhaust_loop.wav</path>
+         <condition><and><property>engines/engine[1]/running</property><not><property>engines/engine[1]/out-of-fuel</property></not><greater-than><property>controls/engines/engine[1]/avon-throttle</property><value>0.12</value></greater-than></and></condition>
+         <volume><property>controls/engines/engine[1]/avon-throttle</property><factor>0.0625</factor><offset>-0.0075</offset></volume>
+         <pitch><property>controls/engines/engine[1]/avon-throttle</property><factor>0.347376</factor><offset>0.511415</offset></pitch>
+      </engine>
+      <engine>
+         <name>Starter 3</name><mode>looped</mode><path>Sounds/starter_loop.wav</path>
+         <condition><and><greater-than><property>sim/valiant/engine[2]/rpm</property><value>44.0</value></greater-than><not><property>sim/valiant/engine[2]/running</property></not></and></condition>
+         <volume><property>sim/valiant/engine[2]/rpm</property><factor>2.72727e-05</factor><offset>0.1</offset></volume>
+         <pitch><property>sim/valiant/engine[2]/rpm</property><factor>0.000170455</factor><offset>0.43</offset></pitch>
+      </engine>
+      <engine>
+         <name>Compressor 3</name><mode>looped</mode><path>Sounds/turbojet_fan.wav</path>
+         <condition><and><greater-than><property>sim/valiant/engine[2]/rpm</property><value>82.0</value></greater-than></and></condition>
+         <volume><property>sim/valiant/engine[2]/rpm</property><factor>1.09756e-05</factor><offset>0.025</offset></volume>
+         <pitch><property>sim/valiant/engine[2]/rpm</property><factor>0.000102103</factor><offset>0.311533</offset></pitch>
+      </engine>
+      <engine>
+         <name>Jet exhaust 3</name><mode>looped</mode><path>Sounds/exhaust_loop.wav</path>
+         <condition><and><property>engines/engine[2]/running</property><not><property>engines/engine[2]/out-of-fuel</property></not><greater-than><property>controls/engines/engine[2]/avon-throttle</property><value>0.12</value></greater-than></and></condition>
+         <volume><property>controls/engines/engine[2]/avon-throttle</property><factor>0.0625</factor><offset>-0.0075</offset></volume>
+         <pitch><property>controls/engines/engine[2]/avon-throttle</property><factor>0.350475</factor><offset>0.515976</offset></pitch>
+      </engine>
+      <engine>
+         <name>Starter 4</name><mode>looped</mode><path>Sounds/starter_loop.wav</path>
+         <condition><and><greater-than><property>sim/valiant/engine[3]/rpm</property><value>44.0</value></greater-than><not><property>sim/valiant/engine[3]/running</property></not></and></condition>
+         <volume><property>sim/valiant/engine[3]/rpm</property><factor>2.72727e-05</factor><offset>0.1</offset></volume>
+         <pitch><property>sim/valiant/engine[3]/rpm</property><factor>0.000170455</factor><offset>0.43</offset></pitch>
+      </engine>
+      <engine>
+         <name>Compressor 4</name><mode>looped</mode><path>Sounds/turbojet_fan.wav</path>
+         <condition><and><greater-than><property>sim/valiant/engine[3]/rpm</property><value>82.0</value></greater-than></and></condition>
+         <volume><property>sim/valiant/engine[3]/rpm</property><factor>1.09756e-05</factor><offset>0.025</offset></volume>
+         <pitch><property>sim/valiant/engine[3]/rpm</property><factor>0.000103715</factor><offset>0.316453</offset></pitch>
+      </engine>
+      <engine>
+         <name>Jet exhaust 4</name><mode>looped</mode><path>Sounds/exhaust_loop.wav</path>
+         <condition><and><property>engines/engine[3]/running</property><not><property>engines/engine[3]/out-of-fuel</property></not><greater-than><property>controls/engines/engine[3]/avon-throttle</property><value>0.12</value></greater-than></and></condition>
+         <volume><property>controls/engines/engine[3]/avon-throttle</property><factor>0.0625</factor><offset>-0.0075</offset></volume>
+         <pitch><property>controls/engines/engine[3]/avon-throttle</property><factor>0.356009</factor><offset>0.524124</offset></pitch>
+      </engine>
+      <!-- End dev/jet_sound.py -->
    </fx>
 </PropertyList>

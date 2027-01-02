@@ -73,4 +73,5 @@
    <animation><type>rotate</type><object-name>Strut 2</object-name><object-name>Wheel 2</object-name><property>gear/gear[2]/position-norm</property><factor>-86</factor><offset-deg>86</offset-deg><center><x-m>8.10000</x-m><y-m>5.27520</y-m><z-m>-0.75020</z-m></center><axis><x>0</x><y>1</y><z>0</z></axis></animation>
    <animation><type>select</type><object-name>Strut 2</object-name><condition><greater-than><property>gear/gear[2]/position-norm</property><value>0.035</value></greater-than></condition></animation>
    <animation><type>select</type><object-name>Wheel 2</object-name><condition><greater-than><property>gear/gear[2]/position-norm</property><value>0.035</value></greater-than></condition></animation>
+   <model><path>jet-exhaust.xml</path></model>
 </PropertyList>

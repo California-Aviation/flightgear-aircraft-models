@@ -7,5 +7,25 @@
          <volume><property>engines/engine[0]/n1</property><factor>0.004</factor><min>.10</min><max>.40</max></volume>
          <pitch><property>engines/engine[0]/n1</property><factor>0.009</factor><min>.40</min><max>1.25</max></pitch>
       </engine>
+      <!-- Begin dev/jet_sound.py -->
+      <engine>
+         <name>Compressor 1</name><mode>looped</mode><path>Sounds/turbojet_fan.wav</path>
+         <condition><and><greater-than><property>engines/engine[0]/n1</property><value>1.0</value></greater-than></and></condition>
+         <volume><property>engines/engine[0]/n1</property><factor>0.0018</factor><offset>0.025</offset></volume>
+         <pitch><property>engines/engine[0]/n1</property><factor>0.00867224</factor><offset>0.322688</offset></pitch>
+      </engine>
+      <engine>
+         <name>Jet exhaust 1</name><mode>looped</mode><path>Sounds/exhaust_loop.wav</path>
+         <condition><and><property>engines/engine[0]/running</property><not><property>engines/engine[0]/out-of-fuel</property></not><greater-than><property>controls/engines/engine[0]/throttle</property><value>0.12</value></greater-than></and></condition>
+         <volume><property>controls/engines/engine[0]/throttle</property><factor>0.125</factor><offset>-0.015</offset></volume>
+         <pitch><property>controls/engines/engine[0]/throttle</property><factor>0.363024</factor><offset>0.534452</offset></pitch>
+      </engine>
+      <engine>
+         <name>Reheat 1</name><mode>looped</mode><path>Sounds/rumble.wav</path>
+         <condition><and><property>engines/engine[0]/running</property><not><property>engines/engine[0]/out-of-fuel</property></not><greater-than><property>controls/engines/engine[0]/throttle</property><value>0.93</value></greater-than></and></condition>
+         <volume><property>controls/engines/engine[0]/throttle</property><factor>4.57143</factor><offset>-4.25143</offset></volume>
+         <pitch><factor>0.7563</factor></pitch>
+      </engine>
+      <!-- End dev/jet_sound.py -->
    </fx>
 </PropertyList>

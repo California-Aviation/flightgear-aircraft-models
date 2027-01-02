@@ -234,6 +234,14 @@
         </volume>
       </click>
 
+      <!-- Begin dev/jet_sound.py -->
+      <engine>
+         <name>Starter 1</name><mode>looped</mode><path>Sounds/starter_loop.wav</path>
+         <condition><and><greater-than><property>engines/engine[0]/avon-n1</property><value>0.55</value></greater-than><not><property>engines/engine[0]/running</property></not></and></condition>
+         <volume><property>engines/engine[0]/avon-n1</property><factor>0.00436364</factor><offset>0.1</offset></volume>
+         <pitch><property>engines/engine[0]/avon-n1</property><factor>0.0136364</factor><offset>0.43</offset></pitch>
+      </engine>
+      <!-- End dev/jet_sound.py -->
 </fx>
  
 </PropertyList>

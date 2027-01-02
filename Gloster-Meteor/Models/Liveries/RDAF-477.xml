@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+
+<!-- 723 Sqn Royal Danish Air Force -->
+<PropertyList>
+
+  <sim>
+
+    <model>
+      <livery>
+        <name    type="string">RDAF - 477</name>
+        <texture type="string">Liveries/2048x2048/RDAF-477.png</texture>
+        <specular>
+          <red   type="float"> 0.03 </red>
+          <green type="float"> 0.03 </green>
+          <blue  type="float"> 0.03 </blue>
+        </specular>
+      </livery>
+    </model>
+
+  </sim>
+
+</PropertyList>

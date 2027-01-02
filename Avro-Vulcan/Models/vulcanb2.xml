@@ -1441,6 +1441,7 @@
     <texture-prop>texture</texture-prop>
   </animation>
 
+   <model><path>jet-exhaust.xml</path></model>
 </PropertyList>
 
 

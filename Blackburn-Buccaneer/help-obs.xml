@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<PropertyList>
+	<help>
+		<title>Blackburn Buccaneer S.2 - Observer</title>
+		<key>
+			<name>u/U</name>
+			<desc>seat up/down</desc>
+		</key>
+		<key>
+			<name>Ctrl-U</name>
+			<desc>seat default</desc>
+		</key>
+
+		<line>Observer station only. Use buccaneer for solo flight.</line>
+		<line>At 4,100 lb fuel: 132 KIAS blown, 150 KIAS unblown.</line>
+		<line>-----------------------------------------------------------</line>
+		<line> To use the Back Seat View select a Buccaneer pilot in the</line>
+		<line> Buccaneer->Select MP-Pilot dialog or set</line>
+		<line> /sim/remote/pilot-callsign to the Buccaneer multiplayer</line>
+		<line> callsign you wish to link with. The other player must</line>
+		<line> similarly select your multiplayer callsign to give you any control.</line>
+		<line> </line>
+		<line>-----------------------------------------------------------</line>
+
+	</help>
+</PropertyList>

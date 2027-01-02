@@ -147,4 +147,5 @@
       </particle>
       <program><fluid>air</fluid><gravity>false</gravity><wind>true</wind></program>
    </particlesystem>
+   <model><path>jet-exhaust.xml</path></model>
 </PropertyList>

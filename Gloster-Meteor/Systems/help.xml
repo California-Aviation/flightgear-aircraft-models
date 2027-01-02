@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+
+<PropertyList>
+
+  <title>Gloster Meteor F.3</title>
+  <line>______________________________________________</line>
+  <key><name>s</name><desc>Start both engines; wait 20 seconds</desc></key>
+  <key><name>Ctrl+B</name><desc>Toggle dive brakes</desc></key>
+  <key><name>[ / ]</name><desc>Flaps up / down in thirds</desc></key>
+  <line>ASI: tens of mph. See Help - Aircraft Checklists.</line>
+  <key>
+    <name>}</name>
+    <desc>AutoStart/AutoStop</desc>
+  </key>
+  <key>
+    <name>d</name>
+    <desc>Open/Close canopy</desc>
+  </key>
+  <key>
+    <name>r</name>
+    <desc>MasterArm On/Off</desc>
+  </key>
+  <key>
+    <name>e</name>
+    <desc>Guns fire</desc>
+  </key>
+  <key>
+    <name>shift+q (Q)</name>
+    <desc>Reset view</desc>
+  </key>
+
+</PropertyList>

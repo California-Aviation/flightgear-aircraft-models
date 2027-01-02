@@ -1,0 +1,4 @@
+<?xml version="1.0"?>
+<PropertyList include="all-panels.xml">
+  <model n="0"><path>panel-f8.xml</path></model>
+</PropertyList>
